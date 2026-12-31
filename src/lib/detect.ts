@@ -1,4 +1,4 @@
-import type { Opening, Wall } from '../types';
+import type { Opening, OpeningType, Wall } from '../types';
 import { clamp } from './format';
 import { isDoorLike, isWindowLike, makeOpening, uid } from './geometry';
 
@@ -27,7 +27,13 @@ interface MergedSegment {
   gaps: { a: number; b: number }[];
 }
 
-function findBands(mask: (x: number, y: number) => boolean, primary: number, secondary: number, minLen: number, maxThick: number): PixelSegment[] {
+function findBands(
+  mask: (x: number, y: number) => boolean,
+  primary: number,
+  secondary: number,
+  minLen: number,
+  maxThick: number,
+): PixelSegment[] {
   let active: Band[] = [];
   const finished: Band[] = [];
 
@@ -55,7 +61,10 @@ function findBands(mask: (x: number, y: number) => boolean, primary: number, sec
         if (band.lastRow < run - 1) continue;
         const overlap = Math.min(r.end, band.end) - Math.max(r.start, band.start);
         const minLength = Math.min(r.end - r.start, band.end - band.start);
-        if (overlap > bestOverlap && overlap >= minLength * 0.55) {
+        const maxLength = Math.max(r.end - r.start, band.end - band.start);
+        // The run must cover a fair part of the band. This stops a band from turning a corner
+        // onto a perpendicular wall, which would make it look too thick.
+        if (overlap > bestOverlap && overlap >= minLength * 0.55 && overlap >= maxLength * 0.25) {
           bestOverlap = overlap;
           match = band;
         }
@@ -98,6 +107,63 @@ function findBands(mask: (x: number, y: number) => boolean, primary: number, sec
       c: b.centerSum / b.rows,
       thick: b.maxPos - b.minPos + 1,
     }));
+}
+
+/**
+ * Bands that lie on top of each other along the line are pieces of one wall
+ * (symbol lines can split a wall into several thin bands). Join them into one
+ * line and measure the full thickness from the outer edges.
+ */
+function mergeOverlapping(segments: PixelSegment[]): PixelSegment[] {
+  type Group = { a: number; b: number; lo: number; hi: number };
+  const groups: Group[] = [];
+  const sorted = [...segments].sort((x, y) => x.a - y.a || y.b - x.b);
+  for (const seg of sorted) {
+    const lo = seg.c - (seg.thick - 1) / 2;
+    const hi = seg.c + (seg.thick - 1) / 2;
+    let merged: Group | null = null;
+    for (const g of groups) {
+      const overlap = Math.min(seg.b, g.b) - Math.max(seg.a, g.a);
+      const minLength = Math.min(seg.b - seg.a, g.b - g.a);
+      const posGap = Math.max(lo, g.lo) - Math.min(hi, g.hi);
+      if (overlap >= minLength * 0.6 && posGap <= 2.5) {
+        merged = g;
+        break;
+      }
+    }
+    if (merged) {
+      merged.a = Math.min(merged.a, seg.a);
+      merged.b = Math.max(merged.b, seg.b);
+      merged.lo = Math.min(merged.lo, lo);
+      merged.hi = Math.max(merged.hi, hi);
+    } else {
+      groups.push({ a: seg.a, b: seg.b, lo, hi });
+    }
+  }
+  // A merge can make two groups compatible; repeat until nothing changes.
+  let changed = true;
+  while (changed) {
+    changed = false;
+    outer: for (let i = 0; i < groups.length; i += 1) {
+      for (let j = i + 1; j < groups.length; j += 1) {
+        const g = groups[i];
+        const h = groups[j];
+        const overlap = Math.min(g.b, h.b) - Math.max(g.a, h.a);
+        const minLength = Math.min(g.b - g.a, h.b - h.a);
+        const posGap = Math.max(g.lo, h.lo) - Math.min(g.hi, h.hi);
+        if (overlap >= minLength * 0.6 && posGap <= 2.5) {
+          g.a = Math.min(g.a, h.a);
+          g.b = Math.max(g.b, h.b);
+          g.lo = Math.min(g.lo, h.lo);
+          g.hi = Math.max(g.hi, h.hi);
+          groups.splice(j, 1);
+          changed = true;
+          break outer;
+        }
+      }
+    }
+  }
+  return groups.map((g) => ({ a: g.a, b: g.b, c: (g.lo + g.hi) / 2, thick: g.hi - g.lo + 1 }));
 }
 
 function joinCollinear(segments: PixelSegment[], tolerance: number, maxGap: number, minGap: number): MergedSegment[] {
@@ -155,21 +221,75 @@ function regionInk(mask: Uint8Array, w: number, h: number, x0: number, y0: numbe
   return total > 0 ? count / total : 0;
 }
 
-type OpeningTypeLike =
-  | 'door'
-  | 'double'
-  | 'french'
-  | 'sliding'
-  | 'barn-door'
-  | 'closet-door'
-  | 'fence-door'
-  | 'opening'
-  | 'window'
-  | 'sliding-window'
-  | 'vertical-window'
-  | 'fixed-window'
-  | 'bath-window'
-  | 'panel';
+function inkNear(dark: Uint8Array, cw: number, ch: number, x: number, y: number): boolean {
+  const ix = Math.round(x);
+  const iy = Math.round(y);
+  for (let dy = -1; dy <= 1; dy += 1) {
+    const py = iy + dy;
+    if (py < 0 || py >= ch) continue;
+    for (let dx = -1; dx <= 1; dx += 1) {
+      const px = ix + dx;
+      if (px < 0 || px >= cw) continue;
+      if (dark[py * cw + px] === 1) return true;
+    }
+  }
+  return false;
+}
+
+/**
+ * Looks for a door swing symbol (a quarter-circle arc and/or a door leaf line)
+ * next to a gap. Returns the best arc coverage and leaf coverage, 0..1.
+ */
+function swingEvidence(
+  dark: Uint8Array,
+  cw: number,
+  ch: number,
+  orientation: 'h' | 'v',
+  line: MergedSegment,
+  gap: { a: number; b: number },
+): { arc: number; leaf: number } {
+  const width = gap.b - gap.a;
+  if (width < 10) return { arc: 0, leaf: 0 };
+  const isH = orientation === 'h';
+  const arcRadii = [0.45, 0.5, 0.55, 0.75, 0.85, 0.95, 1.02];
+  const arcSamples = 18;
+  const leafSamples = 12;
+  let bestArc = 0;
+  let bestLeaf = 0;
+
+  for (const hingeAtStart of [true, false]) {
+    const hinge = hingeAtStart ? gap.a : gap.b;
+    const dir = hingeAtStart ? 1 : -1;
+    for (const side of [-1, 1]) {
+      // Door leaf: straight line from the hinge into the room.
+      let leafHits = 0;
+      for (let k = 0; k < leafSamples; k += 1) {
+        const t = width * (0.15 + (0.35 * k) / (leafSamples - 1));
+        const perp = side * t;
+        const x = isH ? hinge : line.c + perp;
+        const y = isH ? line.c + perp : hinge;
+        if (inkNear(dark, cw, ch, x, y)) leafHits += 1;
+      }
+      bestLeaf = Math.max(bestLeaf, leafHits / leafSamples);
+
+      // Door swing arc: quarter circle centered on the hinge.
+      for (const rf of arcRadii) {
+        const r = width * rf;
+        let hits = 0;
+        for (let k = 0; k < arcSamples; k += 1) {
+          const theta = ((10 + (76 * k) / (arcSamples - 1)) * Math.PI) / 180;
+          const along = hinge + dir * Math.cos(theta) * r;
+          const perp = line.c + side * Math.sin(theta) * r;
+          const x = isH ? along : perp;
+          const y = isH ? perp : along;
+          if (inkNear(dark, cw, ch, x, y)) hits += 1;
+        }
+        bestArc = Math.max(bestArc, hits / arcSamples);
+      }
+    }
+  }
+  return { arc: bestArc, leaf: bestLeaf };
+}
 
 function classifyGap(
   dark: Uint8Array,
@@ -179,39 +299,27 @@ function classifyGap(
   line: MergedSegment,
   gap: { a: number; b: number },
   cmPerPx: number,
-): OpeningTypeLike {
+): OpeningType {
   const gapWidthPx = gap.b - gap.a;
   const gapCm = gapWidthPx * cmPerPx;
-  let windowInk = 0;
-  let doorInk = 0;
-  if (orientation === 'h') {
-    windowInk = regionInk(dark, cw, ch, gap.a + 1, line.c - 8, gap.b - 1, line.c + 8);
-    const depth = Math.min(gapWidthPx + 20, 180);
-    doorInk = Math.max(
-      regionInk(dark, cw, ch, gap.a - 4, line.c + 2, gap.b + 4, line.c + 2 + depth),
-      regionInk(dark, cw, ch, gap.a - 4, line.c - 2 - depth, gap.b + 4, line.c - 2),
-    );
-  } else {
-    windowInk = regionInk(dark, cw, ch, line.c - 8, gap.a + 1, line.c + 8, gap.b - 1);
-    const depth = Math.min(gapWidthPx + 20, 180);
-    doorInk = Math.max(
-      regionInk(dark, cw, ch, line.c + 2, gap.a - 4, line.c + 2 + depth, gap.b + 4),
-      regionInk(dark, cw, ch, line.c - 2 - depth, gap.a - 4, line.c - 2, gap.b + 4),
-    );
-  }
+  const half = line.thick / 2 + 1;
+  // Ink inside the wall band across the gap: a window has parallel glass lines, a door opening is empty.
+  const bandInk =
+    orientation === 'h'
+      ? regionInk(dark, cw, ch, gap.a + 1, line.c - half, gap.b - 1, line.c + half)
+      : regionInk(dark, cw, ch, line.c - half, gap.a + 1, line.c + half, gap.b - 1);
 
-
-  // Window symbol present -> window.
-  if (windowInk >= 0.04 && windowInk <= 0.6 && doorInk < 0.12) {
-    return gapCm >= 160 ? 'sliding-window' : 'window';
-  }
-  // Door swing present -> door.
-  if (doorInk >= 0.05) {
+  const { arc, leaf } = swingEvidence(dark, cw, ch, orientation, line, gap);
+  const hinged = arc >= 0.5 || (leaf >= 0.6 && arc >= 0.2);
+  if (hinged) {
+    if (gapCm >= 130 && arc >= 0.5) return 'double';
     return gapCm >= 160 ? 'sliding' : 'door';
+  }
+  if (bandInk >= 0.16 && gapCm >= 40) {
+    return gapCm >= 160 ? 'sliding-window' : 'window';
   }
   // Width-based fallback heuristic.
   if (gapCm < 110) return 'door';
-  if (gapCm >= 110 && gapCm < 190) return 'opening';
   return 'opening';
 }
 
@@ -220,7 +328,7 @@ export function detectWallsFromImage(
   widthCm: number,
   threshold = 115,
 ): { walls: Wall[]; openings: Opening[] } {
-  const maxSide = 1000;
+  const maxSide = 1600;
   const scale = Math.min(1, maxSide / Math.max(image.naturalWidth, image.naturalHeight));
   const cw = Math.max(1, Math.round(image.naturalWidth * scale));
   const ch = Math.max(1, Math.round(image.naturalHeight * scale));
@@ -249,21 +357,20 @@ export function detectWallsFromImage(
   const vertical = (run: number, pos: number) => dark[pos * cw + run] === 1;
 
   const cmPerPx = widthCm / cw;
-  const minLen = Math.max(24, Math.round(Math.max(cw, ch) * 0.055));
-  const maxThick = Math.max(8, Math.round(Math.max(cw, ch) * 0.024));
+  const base = Math.max(cw, ch);
+  // Short walls count: keep runs from about 25 cm on. A thickness gate keeps text and symbols out.
+  const minLen = Math.max(12, Math.round(base * 0.014));
+  const maxThick = Math.max(10, Math.round(base * 0.03));
+  const minThick = Math.max(2, Math.round(base * 0.0027));
+  const centerTol = Math.max(3, Math.round(base * 0.004));
 
-  const horiz = joinCollinear(
-    findBands(horizontal, ch, cw, minLen, maxThick),
-    Math.max(4, maxThick * 0.55),
-    Math.round(155 / cmPerPx),
-    Math.round(30 / cmPerPx),
-  );
-  const vert = joinCollinear(
-    findBands(vertical, cw, ch, minLen, maxThick),
-    Math.max(4, maxThick * 0.55),
-    Math.round(155 / cmPerPx),
-    Math.round(30 / cmPerPx),
-  );
+  const maxGapPx = Math.round(240 / cmPerPx);
+  const minGapPx = Math.round(30 / cmPerPx);
+  // Join band fragments into full wall thickness first, drop lines that are still too thin
+  // (text, door leaves, glass lines), then join wall pieces across openings.
+  const solid = (segments: PixelSegment[]) => mergeOverlapping(segments).filter((line) => line.thick >= minThick);
+  const horiz = joinCollinear(solid(findBands(horizontal, ch, cw, minLen, maxThick)), centerTol, maxGapPx, minGapPx);
+  const vert = joinCollinear(solid(findBands(vertical, cw, ch, minLen, maxThick)), centerTol, maxGapPx, minGapPx);
 
   type Candidate = {
     orientation: 'h' | 'v';
@@ -279,52 +386,61 @@ export function detectWallsFromImage(
   for (const c of candidates) {
     const duplicate = kept.some((k) => {
       if (k.orientation !== c.orientation) return false;
-      if (Math.abs(k.line.c - c.line.c) > Math.max(5, Math.min(k.line.thick, c.line.thick) * 0.9)) return false;
+      if (Math.abs(k.line.c - c.line.c) > Math.max(6, Math.min(k.line.thick, c.line.thick) * 0.9)) return false;
       const overlap = Math.min(k.line.b, c.line.b) - Math.max(k.line.a, c.line.a);
       const minLength = Math.min(k.line.b - k.line.a, c.line.b - c.line.a);
       return overlap > minLength * 0.65;
     });
     if (!duplicate) kept.push(c);
-    if (kept.length >= 80) break;
+    if (kept.length >= 140) break;
   }
 
   function rescanGaps(orientation: 'h' | 'v', line: MergedSegment): { a: number; b: number }[] {
-    const minGapPx = Math.max(2, Math.round(28 / cmPerPx));
-    const maxGapPx = Math.round(300 / cmPerPx);
-    const out: { a: number; b: number }[] = [];
+    const gapMinPx = Math.max(2, Math.round(28 / cmPerPx));
+    const gapMaxPx = Math.round(340 / cmPerPx);
+    const raw: { a: number; b: number }[] = [];
     let gapStart: number | null = null;
     const center = Math.round(line.c);
-    const thickThreshold = 4; // thin marks (<=3px) are treated as empty
+    const half = Math.max(1, Math.floor((line.thick - 1) / 2));
     for (let i = line.a; i <= line.b + 1; i += 1) {
-      let wallPixels = 0;
+      let inked = 0;
+      let total = 0;
       if (i <= line.b) {
-        if (orientation === 'h') {
-          const y0 = Math.max(0, center - 2);
-          const y1 = Math.min(ch - 1, center + 2);
-          for (let y = y0; y <= y1; y += 1) {
-            if (dark[y * cw + i] === 1) wallPixels += 1;
-          }
-        } else {
-          const x0 = Math.max(0, center - 2);
-          const x1 = Math.min(cw - 1, center + 2);
-          for (let x = x0; x <= x1; x += 1) {
-            if (i >= 0 && i < ch && dark[i * cw + x] === 1) wallPixels += 1;
+        for (let d = -half - 1; d <= half + 1; d += 1) {
+          const c = center + d;
+          if (orientation === 'h') {
+            if (c < 0 || c >= ch) continue;
+            total += 1;
+            if (dark[c * cw + i] === 1) inked += 1;
+          } else {
+            if (c < 0 || c >= cw) continue;
+            total += 1;
+            if (dark[i * cw + c] === 1) inked += 1;
           }
         }
       }
-      const hasWall = wallPixels >= thickThreshold;
+      // A solid wall fills most of its cross-section. Window glass lines and door openings do not.
+      const hasWall = total > 0 && inked / total >= 0.74;
       if (i <= line.b && !hasWall) {
         if (gapStart === null) gapStart = i;
       } else {
         if (gapStart !== null) {
-          const gEnd = i;
+          const gEnd = Math.min(i, line.b);
           const gLen = gEnd - gapStart;
-          if (gLen >= minGapPx && gLen <= maxGapPx) {
-            out.push({ a: gapStart, b: gEnd });
+          if (gLen >= gapMinPx && gLen <= gapMaxPx) {
+            raw.push({ a: gapStart, b: gEnd });
           }
           gapStart = null;
         }
       }
+    }
+    // Merge gaps split by a very thin island (for example where a double-door arc touches the wall).
+    const thinIsland = Math.max(2, Math.round(18 / cmPerPx));
+    const out: { a: number; b: number }[] = [];
+    for (const g of raw) {
+      const prev = out[out.length - 1];
+      if (prev && g.a - prev.b <= thinIsland && g.b - prev.a <= gapMaxPx) prev.b = g.b;
+      else out.push({ ...g });
     }
     return out;
   }
@@ -354,19 +470,19 @@ export function detectWallsFromImage(
     walls.push(wall);
     const len = end - start;
     const gapsToUse = rescanGaps(orientation, line);
-    const finalGaps = gapsToUse.length > 0 ? gapsToUse : line.gaps;
-    for (const gap of finalGaps) {
+    for (const gap of gapsToUse) {
       const gapStart = gap.a * cmPerPx;
       const gapEnd = gap.b * cmPerPx;
-      const width = clamp(snap(gapEnd - gapStart), 35, Math.min(160, len - 10));
+      const width = clamp(snap(gapEnd - gapStart), 35, Math.min(240, len - 10));
       const pos = clamp(snap((gapStart + gapEnd) / 2 - start), width / 2, len - width / 2);
       if (len - width >= 20) {
         const type = classifyGap(dark, cw, ch, orientation, line, gap, cmPerPx);
+        const isWindow = isWindowLike(type);
         openings.push(
-          makeOpening(wallId, type as any, pos, {
+          makeOpening(wallId, type, pos, {
             width,
-            height: type === 'window' || type === 'sliding-window' ? 120 : 210,
-            sill: type === 'window' || type === 'sliding-window' ? 90 : 0,
+            height: isWindow ? 120 : 210,
+            sill: isWindow ? 90 : 0,
           }),
         );
       }
