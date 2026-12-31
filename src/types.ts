@@ -1,1 +1,133 @@
-ZXhwb3J0IHR5cGUgVW5pdHMgPSAnaW1wZXJpYWwnIHwgJ21ldHJpYyc7CmV4cG9ydCB0eXBlIEFyZWFVbml0ID0gJ3NxZnQnIHwgJ20yJzsKZXhwb3J0IHR5cGUgVmlld0tleSA9ICdwbGFuJyB8ICczZCcgfCAnZmxvb3JpbmcnOwoKZXhwb3J0IHR5cGUgV2FsbEtpbmQgPSAnd2FsbCcgfCAnZmVuY2UnOwoKZXhwb3J0IHR5cGUgT3BlbmluZ1R5cGUgPQogIHwgJ2Rvb3InCiAgfCAnZG91YmxlJwogIHwgJ2ZyZW5jaCcKICB8ICdzbGlkaW5nJwogIHwgJ2Jhcm4tZG9vcicKICB8ICdjbG9zZXQtZG9vcicKICB8ICdmZW5jZS1kb29yJwogIHwgJ29wZW5pbmcnCiAgfCAnd2luZG93JwogIHwgJ3NsaWRpbmctd2luZG93JwogIHwgJ3ZlcnRpY2FsLXdpbmRvdycKICB8ICdmaXhlZC13aW5kb3cnCiAgfCAnYmF0aC13aW5kb3cnCiAgfCAncGFuZWwnOwoKZXhwb3J0IHR5cGUgVG9vbEtleSA9CiAgfCAnc2VsZWN0JwogIHwgJ3dhbGwnCiAgfCAnZmVuY2UnCiAgfCAnZG9vcicKICB8ICdkb3VibGUnCiAgfCAnZnJlbmNoJwogIHwgJ3NsaWRpbmcnCiAgfCAnYmFybi1kb29yJwogIHwgJ2Nsb3NldC1kb29yJwogIHwgJ2ZlbmNlLWRvb3InCiAgfCAnb3BlbmluZycKICB8ICd3aW5kb3cnCiAgfCAnc2xpZGluZy13aW5kb3cnCiAgfCAndmVydGljYWwtd2luZG93JwogIHwgJ2ZpeGVkLXdpbmRvdycKICB8ICdiYXRoLXdpbmRvdycKICB8ICdwYW5lbCcKICB8ICdwYW4nOwoKZXhwb3J0IGludGVyZmFjZSBQb2ludCB7CiAgeDogbnVtYmVyOwogIHk6IG51bWJlcjsKfQoKLyoqIEFsbCBjb29yZGluYXRlcyBhbmQgc2l6ZXMgYXJlIHN0b3JlZCBpbiBjZW50aW1ldGVycy4gKi8KZXhwb3J0IGludGVyZmFjZSBXYWxsIHsKICBpZDogc3RyaW5nOwogIHgxOiBudW1iZXI7CiAgeTE6IG51bWJlcjsKICB4MjogbnVtYmVyOwogIHkyOiBudW1iZXI7CiAgdGhpY2tuZXNzOiBudW1iZXI7CiAgaGVpZ2h0OiBudW1iZXI7CiAgY29sb3I6IHN0cmluZzsKICBraW5kOiBXYWxsS2luZDsKfQoKZXhwb3J0IGludGVyZmFjZSBPcGVuaW5nIHsKICBpZDogc3RyaW5nOwogIHdhbGxJZDogc3RyaW5nOwogIC8qKiBEaXN0YW5jZSBpbiBjbSBmcm9tIHRoZSBzdGFydCBvZiB0aGUgd2FsbCB0byB0aGUgY2VudGVyIG9mIHRoZSBvcGVuaW5nLiAqLwogIHBvczogbnVtYmVyOwogIHdpZHRoOiBudW1iZXI7CiAgaGVpZ2h0OiBudW1iZXI7CiAgc2lsbDogbnVtYmVyOwogIHR5cGU6IE9wZW5pbmdUeXBlOwogIGhpbmdlRmxpcD86IGJvb2xlYW47CiAgc3dpbmdGbGlwPzogYm9vbGVhbjsKICBzbGlkZVJpZ2h0PzogYm9vbGVhbjsKICAvKiogQXJjaGVkIHRvcCBmb3IgYW4gb3BlbiBwYXNzYWdlLiAqLwogIGFyY2hlZD86IGJvb2xlYW47Cn0KCmV4cG9ydCBpbnRlcmZhY2UgRnVybml0dXJlSXRlbSB7CiAgaWQ6IHN0cmluZzsKICBjYXRhbG9nSWQ6IHN0cmluZzsKICB4OiBudW1iZXI7CiAgeTogbnVtYmVyOwogIC8qKiBDbG9ja3dpc2Ugcm90YXRpb24gaW4gZGVncmVlcyBpbiBwbGFuIHZpZXcuIDAgbWVhbnMgdGhlIGZyb250IGZhY2VzIGRvd24uICovCiAgcm90YXRpb246IG51bWJlcjsKICB3aWR0aDogbnVtYmVyOwogIGRlcHRoOiBudW1iZXI7CiAgaGVpZ2h0OiBudW1iZXI7CiAgY29sb3I6IHN0cmluZzsKfQoKZXhwb3J0IGludGVyZmFjZSBSb29tIHsKICBpZDogc3RyaW5nOwogIG5hbWU6IHN0cmluZzsKICBwb2x5Z29uOiBQb2ludFtdOwogIGFyZWFNMjogbnVtYmVyOwogIGNlbnRyb2lkOiBQb2ludDsKICBmbG9vcmluZ0lkOiBzdHJpbmc7Cn0KCmV4cG9ydCBpbnRlcmZhY2UgUGxhbkltYWdlIHsKICBzcmM6IHN0cmluZzsKICB3aWR0aENtOiBudW1iZXI7CiAgaGVpZ2h0Q206IG51bWJlcjsKICBvcGFjaXR5OiBudW1iZXI7CiAgdmlzaWJsZTogYm9vbGVhbjsKfQoKZXhwb3J0IGludGVyZmFjZSBQcm9qZWN0IHsKICBpZDogc3RyaW5nOwogIG5hbWU6IHN0cmluZzsKICBhZGRyZXNzOiBzdHJpbmc7CiAgdW5pdHM6IFVuaXRzOwogIGFyZWFVbml0OiBBcmVhVW5pdDsKICAvKiogV2hpY2ggY29tcGFzcyBkaXJlY3Rpb24gdGhlIHRvcCBvZiB0aGUgcGxhbiBmYWNlcywgaW4gZGVncmVlcy4gMCA9IG5vcnRoLiAqLwogIG5vcnRoOiBudW1iZXI7CiAgcGxhbjogUGxhbkltYWdlIHwgbnVsbDsKICB3YWxsczogV2FsbFtdOwogIG9wZW5pbmdzOiBPcGVuaW5nW107CiAgZnVybml0dXJlOiBGdXJuaXR1cmVJdGVtW107CiAgcm9vbXM6IFJvb21bXTsKfQoKZXhwb3J0IHR5cGUgU2VsZWN0aW9uS2luZCA9ICd3YWxsJyB8ICdvcGVuaW5nJyB8ICdmdXJuaXR1cmUnIHwgJ3Jvb20nOwoKZXhwb3J0IGludGVyZmFjZSBTZWxlY3Rpb24gewogIGtpbmQ6IFNlbGVjdGlvbktpbmQ7CiAgaWQ6IHN0cmluZzsKfQoKZXhwb3J0IGludGVyZmFjZSBUb2FzdE1lc3NhZ2UgewogIGlkOiBudW1iZXI7CiAgdGV4dDogc3RyaW5nOwogIHRvbmU/OiAnaW5mbycgfCAnc3VjY2VzcycgfCAnd2Fybic7Cn0K
+export type Units = 'imperial' | 'metric';
+export type AreaUnit = 'sqft' | 'm2';
+export type ViewKey = 'plan' | '3d' | 'flooring';
+
+export type WallKind = 'wall' | 'fence';
+
+export type OpeningType =
+  | 'door'
+  | 'double'
+  | 'french'
+  | 'sliding'
+  | 'barn-door'
+  | 'closet-door'
+  | 'fence-door'
+  | 'opening'
+  | 'window'
+  | 'sliding-window'
+  | 'vertical-window'
+  | 'fixed-window'
+  | 'bath-window'
+  | 'panel';
+
+export type ToolKey =
+  | 'select'
+  | 'wall'
+  | 'fence'
+  | 'door'
+  | 'double'
+  | 'french'
+  | 'sliding'
+  | 'barn-door'
+  | 'closet-door'
+  | 'fence-door'
+  | 'opening'
+  | 'window'
+  | 'sliding-window'
+  | 'vertical-window'
+  | 'fixed-window'
+  | 'bath-window'
+  | 'panel'
+  | 'pan';
+
+export interface Point {
+  x: number;
+  y: number;
+}
+
+/** All coordinates and sizes are stored in centimeters. */
+export interface Wall {
+  id: string;
+  x1: number;
+  y1: number;
+  x2: number;
+  y2: number;
+  thickness: number;
+  height: number;
+  color: string;
+  kind: WallKind;
+}
+
+export interface Opening {
+  id: string;
+  wallId: string;
+  /** Distance in cm from the start of the wall to the center of the opening. */
+  pos: number;
+  width: number;
+  height: number;
+  sill: number;
+  type: OpeningType;
+  hingeFlip?: boolean;
+  swingFlip?: boolean;
+  slideRight?: boolean;
+  /** Arched top for an open passage. */
+  arched?: boolean;
+}
+
+export interface FurnitureItem {
+  id: string;
+  catalogId: string;
+  x: number;
+  y: number;
+  /** Clockwise rotation in degrees in plan view. 0 means the front faces down. */
+  rotation: number;
+  width: number;
+  depth: number;
+  height: number;
+  color: string;
+}
+
+export interface Room {
+  id: string;
+  name: string;
+  polygon: Point[];
+  areaM2: number;
+  centroid: Point;
+  flooringId: string;
+}
+
+export interface PlanImage {
+  src: string;
+  widthCm: number;
+  heightCm: number;
+  opacity: number;
+  visible: boolean;
+}
+
+export interface Project {
+  id: string;
+  name: string;
+  address: string;
+  units: Units;
+  areaUnit: AreaUnit;
+  /** Which compass direction the top of the plan faces, in degrees. 0 = north. */
+  north: number;
+  plan: PlanImage | null;
+  walls: Wall[];
+  openings: Opening[];
+  furniture: FurnitureItem[];
+  rooms: Room[];
+}
+
+export type SelectionKind = 'wall' | 'opening' | 'furniture' | 'room';
+
+export interface Selection {
+  kind: SelectionKind;
+  id: string;
+}
+
+export interface ToastMessage {
+  id: number;
+  text: string;
+  tone?: 'info' | 'success' | 'warn';
+}

@@ -1,1 +1,154 @@
-aW1wb3J0IHR5cGUgeyBGdXJuaXR1cmVJdGVtIH0gZnJvbSAnLi4vdHlwZXMnOwppbXBvcnQgeyB1aWQgfSBmcm9tICcuLi9saWIvZ2VvbWV0cnknOwoKZXhwb3J0IHR5cGUgRnVybml0dXJlQ2F0ZWdvcnkgPSAnTGl2aW5nJyB8ICdEaW5pbmcnIHwgJ0tpdGNoZW4nIHwgJ0JlZHJvb20nIHwgJ0JhdGgnIHwgJ09mZmljZScgfCAnVXRpbGl0eScgfCAnRGVjb3InOwoKZXhwb3J0IHR5cGUgRnVybml0dXJlTW9kZWwgPQogIHwgJ3NvZmEnCiAgfCAnc2VjdGlvbmFsJwogIHwgJ2FybWNoYWlyJwogIHwgJ2NvZmZlZS10YWJsZScKICB8ICdjb2ZmZWUtdGFibGUtcm91bmQnCiAgfCAnbWVkaWEtY29uc29sZScKICB8ICdib29rc2hlbGYnCiAgfCAnZmlyZXBsYWNlJwogIHwgJ2J1aWx0aW4tZmlyZXBsYWNlJwogIHwgJ3BsYW50JwogIHwgJ2Zsb29yLWxhbXAnCiAgfCAncnVnJwogIHwgJ2RpbmluZy10YWJsZScKICB8ICdkaW5pbmctY2hhaXInCiAgfCAnc2lkZWJvYXJkJwogIHwgJ2tpdGNoZW4tcnVuJwogIHwgJ2tpdGNoZW4taXNsYW5kJwogIHwgJ2ZyaWRnZScKICB8ICdyYW5nZScKICB8ICd2YW5pdHknCiAgfCAndG9pbGV0JwogIHwgJ2JhdGh0dWInCiAgfCAnc2hvd2VyJwogIHwgJ2JlZCcKICB8ICduaWdodHN0YW5kJwogIHwgJ3dhcmRyb2JlJwogIHwgJ2RyZXNzZXInCiAgfCAnZGVzaycKICB8ICdvZmZpY2UtY2hhaXInCiAgfCAnd2FzaGVyLWRyeWVyJwogIHwgJ3dhdGVyLWhlYXRlcic7CgpleHBvcnQgaW50ZXJmYWNlIENhdGFsb2dJdGVtIHsKICBpZDogc3RyaW5nOwogIG5hbWU6IHN0cmluZzsKICBjYXRlZ29yeTogRnVybml0dXJlQ2F0ZWdvcnk7CiAgbW9kZWw6IEZ1cm5pdHVyZU1vZGVsOwogIHdpZHRoOiBudW1iZXI7CiAgZGVwdGg6IG51bWJlcjsKICBoZWlnaHQ6IG51bWJlcjsKICBjb2xvcjogc3RyaW5nOwogIHBhbGV0dGU6IHN0cmluZ1tdOwp9CgpleHBvcnQgY29uc3QgRlVSTklUVVJFX0NBVEVHT1JJRVM6IChGdXJuaXR1cmVDYXRlZ29yeSB8ICdBbGwnKVtdID0gWwogICdBbGwnLAogICdMaXZpbmcnLAogICdEaW5pbmcnLAogICdLaXRjaGVuJywKICAnQmVkcm9vbScsCiAgJ0JhdGgnLAogICdPZmZpY2UnLAogICdVdGlsaXR5JywKICAnRGVjb3InLApdOwoKZXhwb3J0IGNvbnN0IENPTE9SX1BBTEVUVEU6IHsgbmFtZTogc3RyaW5nOyB2YWx1ZTogc3RyaW5nIH1bXSA9IFsKICB7IG5hbWU6ICdDaGFsaycsIHZhbHVlOiAnI0YzRUZFNycgfSwKICB7IG5hbWU6ICdPYXRtZWFsJywgdmFsdWU6ICcjRTREN0MzJyB9LAogIHsgbmFtZTogJ1dhcm0gc2FuZCcsIHZhbHVlOiAnI0M5Qjc5QycgfSwKICB7IG5hbWU6ICdQYWxlIHNhZ2UnLCB2YWx1ZTogJyNCN0M0QjYnIH0sCiAgeyBuYW1lOiAnRXVjYWx5cHR1cycsIHZhbHVlOiAnIzhCOUE4RScgfSwKICB7IG5hbWU6ICdCbHVlIGdyYXknLCB2YWx1ZTogJyM4RkE2QjInIH0sCiAgeyBuYW1lOiAnU2xhdGUgYmx1ZScsIHZhbHVlOiAnIzVFN0Y4QycgfSwKICB7IG5hbWU6ICdUZXJyYWNvdHRhJywgdmFsdWU6ICcjRDk4QTYzJyB9LAogIHsgbmFtZTogJ0NsYXknLCB2YWx1ZTogJyNCODY1NDUnIH0sCiAgeyBuYW1lOiAnV2FsbnV0JywgdmFsdWU6ICcjOEI2QTRFJyB9LAogIHsgbmFtZTogJ09haycsIHZhbHVlOiAnI0I1OEE1RScgfSwKICB7IG5hbWU6ICdHcmFwaGl0ZScsIHZhbHVlOiAnIzVCNjQ2NScgfSwKXTsKCmNvbnN0IE5FVVRSQUxTID0gWycjRjNFRkU3JywgJyNFNEQ3QzMnLCAnI0M5Qjc5QycsICcjQjdDNEI2JywgJyM4QjlBOEUnLCAnIzhGQTZCMicsICcjNUU3RjhDJywgJyNEOThBNjMnXTsKY29uc3QgVVBIT0xTVEVSWSA9IFsnI0U0RDdDMycsICcjQjdDNEI2JywgJyM4QjlBOEUnLCAnIzhGQTZCMicsICcjNUU3RjhDJywgJyNEOThBNjMnLCAnI0I4NjU0NScsICcjNUI2NDY1J107CmNvbnN0IFdPT0RTID0gWycjRDlDQkI4JywgJyNCNThBNUUnLCAnIzhCNkE0RScsICcjQTk4MjVFJywgJyNFNEQ3QzMnLCAnI0I3QzRCNicsICcjOEZBNkIyJywgJyM1QjY0NjUnXTsKY29uc3QgQ0FCSU5FVFMgPSBbJyNGM0VGRTcnLCAnI0U0RDdDMycsICcjQjdDNEI2JywgJyM4QjlBOEUnLCAnIzhGQTZCMicsICcjNUU3RjhDJywgJyNCNThBNUUnLCAnIzVCNjQ2NSddOwpjb25zdCBGSVhUVVJFUyA9IFsnI0Y3RjVGMCcsICcjRTREN0MzJywgJyNDOUI3OUMnLCAnI0I3QzRCNicsICcjOEZBNkIyJywgJyNDOUNERDAnXTsKCmV4cG9ydCBjb25zdCBGVVJOSVRVUkVfQ0FUQUxPRzogQ2F0YWxvZ0l0ZW1bXSA9IFsKICAvLyBMaXZpbmcKICB7IGlkOiAnc29mYS0zc2VhdCcsIG5hbWU6ICczLXNlYXQgc29mYScsIGNhdGVnb3J5OiAnTGl2aW5nJywgbW9kZWw6ICdzb2ZhJywgd2lkdGg6IDIyMCwgZGVwdGg6IDkyLCBoZWlnaHQ6IDgyLCBjb2xvcjogJyM4QjlBOEUnLCBwYWxldHRlOiBVUEhPTFNURVJZIH0sCiAgeyBpZDogJ3NlY3Rpb25hbCcsIG5hbWU6ICdMLXNoYXBlZCBzZWN0aW9uYWwnLCBjYXRlZ29yeTogJ0xpdmluZycsIG1vZGVsOiAnc2VjdGlvbmFsJywgd2lkdGg6IDI4MCwgZGVwdGg6IDE5MCwgaGVpZ2h0OiA4NCwgY29sb3I6ICcjQzlCNzlDJywgcGFsZXR0ZTogVVBIT0xTVEVSWSB9LAogIHsgaWQ6ICdhcm1jaGFpcicsIG5hbWU6ICdMb3VuZ2UgY2hhaXInLCBjYXRlZ29yeTogJ0xpdmluZycsIG1vZGVsOiAnYXJtY2hhaXInLCB3aWR0aDogODgsIGRlcHRoOiA4OCwgaGVpZ2h0OiA4MiwgY29sb3I6ICcjRDk4QTYzJywgcGFsZXR0ZTogVVBIT0xTVEVSWSB9LAogIHsgaWQ6ICdjb2ZmZWUtdGFibGUtcm91bmQnLCBuYW1lOiAnUm91bmQgY29mZmVlIHRhYmxlJywgY2F0ZWdvcnk6ICdMaXZpbmcnLCBtb2RlbDogJ2NvZmZlZS10YWJsZS1yb3VuZCcsIHdpZHRoOiA5MCwgZGVwdGg6IDkwLCBoZWlnaHQ6IDM4LCBjb2xvcjogJyNCNThBNUUnLCBwYWxldHRlOiBXT09EUyB9LAogIHsgaWQ6ICdjb2ZmZWUtdGFibGUnLCBuYW1lOiAnQ29mZmVlIHRhYmxlJywgY2F0ZWdvcnk6ICdMaXZpbmcnLCBtb2RlbDogJ2NvZmZlZS10YWJsZScsIHdpZHRoOiAxMjAsIGRlcHRoOiA2NSwgaGVpZ2h0OiA0MCwgY29sb3I6ICcjQTk4MjVFJywgcGFsZXR0ZTogV09PRFMgfSwKICB7IGlkOiAnbWVkaWEtY29uc29sZScsIG5hbWU6ICdUViBjb25zb2xlICsgNjUiIFRWJywgY2F0ZWdvcnk6ICdMaXZpbmcnLCBtb2RlbDogJ21lZGlhLWNvbnNvbGUnLCB3aWR0aDogMTgwLCBkZXB0aDogNDUsIGhlaWdodDogMTc1LCBjb2xvcjogJyM4QjZBNEUnLCBwYWxldHRlOiBXT09EUyB9LAogIHsgaWQ6ICdib29rc2hlbGYnLCBuYW1lOiAnQm9va3NoZWxmJywgY2F0ZWdvcnk6ICdMaXZpbmcnLCBtb2RlbDogJ2Jvb2tzaGVsZicsIHdpZHRoOiAxMDAsIGRlcHRoOiAzNCwgaGVpZ2h0OiAyMDAsIGNvbG9yOiAnI0I1OEE1RScsIHBhbGV0dGU6IFdPT0RTIH0sCiAgeyBpZDogJ2ZpcmVwbGFjZScsIG5hbWU6ICdGaXJlcGxhY2UnLCBjYXRlZ29yeTogJ0xpdmluZycsIG1vZGVsOiAnZmlyZXBsYWNlJywgd2lkdGg6IDE1MCwgZGVwdGg6IDM4LCBoZWlnaHQ6IDExNSwgY29sb3I6ICcjRTREN0MzJywgcGFsZXR0ZTogTkVVVFJBTFMgfSwKICB7IGlkOiAnYnVpbHRpbi1maXJlcGxhY2UnLCBuYW1lOiAnQnVpbHQtaW4gYnJpY2sgZmlyZXBsYWNlJywgY2F0ZWdvcnk6ICdMaXZpbmcnLCBtb2RlbDogJ2J1aWx0aW4tZmlyZXBsYWNlJywgd2lkdGg6IDE2MCwgZGVwdGg6IDQyLCBoZWlnaHQ6IDI0MCwgY29sb3I6ICcjQTg1QjQzJywgcGFsZXR0ZTogWycjQTg1QjQzJywgJyM4RTRBMzYnLCAnI0M0N0E1QScsICcjNkUzQTJDJywgJyNCMDY1NDgnLCAnI0VGRTlERSddIH0sCiAgLy8gRGluaW5nCiAgeyBpZDogJ2RpbmluZy10YWJsZScsIG5hbWU6ICdEaW5pbmcgdGFibGUgKDYgc2VhdHMpJywgY2F0ZWdvcnk6ICdEaW5pbmcnLCBtb2RlbDogJ2RpbmluZy10YWJsZScsIHdpZHRoOiAxOTAsIGRlcHRoOiA5NSwgaGVpZ2h0OiA3NiwgY29sb3I6ICcjQTk4MjVFJywgcGFsZXR0ZTogV09PRFMgfSwKICB7IGlkOiAnZGluaW5nLWNoYWlyJywgbmFtZTogJ0RpbmluZyBjaGFpcicsIGNhdGVnb3J5OiAnRGluaW5nJywgbW9kZWw6ICdkaW5pbmctY2hhaXInLCB3aWR0aDogNDgsIGRlcHRoOiA1MiwgaGVpZ2h0OiA4OCwgY29sb3I6ICcjOEI2QTRFJywgcGFsZXR0ZTogV09PRFMgfSwKICB7IGlkOiAnc2lkZWJvYXJkJywgbmFtZTogJ1NpZGVib2FyZCcsIGNhdGVnb3J5OiAnRGluaW5nJywgbW9kZWw6ICdzaWRlYm9hcmQnLCB3aWR0aDogMTYwLCBkZXB0aDogNDUsIGhlaWdodDogODAsIGNvbG9yOiAnI0E5ODI1RScsIHBhbGV0dGU6IFdPT0RTIH0sCiAgLy8gS2l0Y2hlbgogIHsgaWQ6ICdraXRjaGVuLXJ1bicsIG5hbWU6ICdTaW5rIGNvdW50ZXIgcnVuJywgY2F0ZWdvcnk6ICdLaXRjaGVuJywgbW9kZWw6ICdraXRjaGVuLXJ1bicsIHdpZHRoOiAyNDAsIGRlcHRoOiA2NSwgaGVpZ2h0OiA5MiwgY29sb3I6ICcjOEI5QThFJywgcGFsZXR0ZTogQ0FCSU5FVFMgfSwKICB7IGlkOiAna2l0Y2hlbi1pc2xhbmQnLCBuYW1lOiAnS2l0Y2hlbiBpc2xhbmQnLCBjYXRlZ29yeTogJ0tpdGNoZW4nLCBtb2RlbDogJ2tpdGNoZW4taXNsYW5kJywgd2lkdGg6IDIwMCwgZGVwdGg6IDk1LCBoZWlnaHQ6IDkyLCBjb2xvcjogJyM1RTdGOEMnLCBwYWxldHRlOiBDQUJJTkVUUyB9LAogIHsgaWQ6ICdmcmlkZ2UnLCBuYW1lOiAnRnJlbmNoLWRvb3IgZnJpZGdlJywgY2F0ZWdvcnk6ICdLaXRjaGVuJywgbW9kZWw6ICdmcmlkZ2UnLCB3aWR0aDogOTIsIGRlcHRoOiA3MiwgaGVpZ2h0OiAxODAsIGNvbG9yOiAnI0M5Q0REMCcsIHBhbGV0dGU6IEZJWFRVUkVTIH0sCiAgeyBpZDogJ3JhbmdlJywgbmFtZTogJ1NsaWRlLWluIHJhbmdlJywgY2F0ZWdvcnk6ICdLaXRjaGVuJywgbW9kZWw6ICdyYW5nZScsIHdpZHRoOiA3NiwgZGVwdGg6IDY4LCBoZWlnaHQ6IDkyLCBjb2xvcjogJyNDOUNERDAnLCBwYWxldHRlOiBGSVhUVVJFUyB9LAogIC8vIEJlZHJvb20KICB7IGlkOiAnYmVkLXF1ZWVuJywgbmFtZTogJ1F1ZWVuIGJlZCcsIGNhdGVnb3J5OiAnQmVkcm9vbScsIG1vZGVsOiAnYmVkJywgd2lkdGg6IDE2MCwgZGVwdGg6IDIxMCwgaGVpZ2h0OiAxMDUsIGNvbG9yOiAnI0U0RDdDMycsIHBhbGV0dGU6IFVQSE9MU1RFUlkgfSwKICB7IGlkOiAnYmVkLWtpbmcnLCBuYW1lOiAnS2luZyBiZWQnLCBjYXRlZ29yeTogJ0JlZHJvb20nLCBtb2RlbDogJ2JlZCcsIHdpZHRoOiAyMDAsIGRlcHRoOiAyMTAsIGhlaWdodDogMTA1LCBjb2xvcjogJyM4QjlBOEUnLCBwYWxldHRlOiBVUEhPTFNURVJZIH0sCiAgeyBpZDogJ2JlZC10d2luJywgbmFtZTogJ1R3aW4gYmVkJywgY2F0ZWdvcnk6ICdCZWRyb29tJywgbW9kZWw6ICdiZWQnLCB3aWR0aDogMTAwLCBkZXB0aDogMjAwLCBoZWlnaHQ6IDk4LCBjb2xvcjogJyM4RkE2QjInLCBwYWxldHRlOiBVUEhPTFNURVJZIH0sCiAgeyBpZDogJ25pZ2h0c3RhbmQnLCBuYW1lOiAnTmlnaHRzdGFuZCcsIGNhdGVnb3J5OiAnQmVkcm9vbScsIG1vZGVsOiAnbmlnaHRzdGFuZCcsIHdpZHRoOiA1MCwgZGVwdGg6IDQyLCBoZWlnaHQ6IDU1LCBjb2xvcjogJyNBOTgyNUUnLCBwYWxldHRlOiBXT09EUyB9LAogIHsgaWQ6ICd3YXJkcm9iZScsIG5hbWU6ICdXYXJkcm9iZScsIGNhdGVnb3J5OiAnQmVkcm9vbScsIG1vZGVsOiAnd2FyZHJvYmUnLCB3aWR0aDogMTgwLCBkZXB0aDogNjAsIGhlaWdodDogMjIwLCBjb2xvcjogJyNFNEQ3QzMnLCBwYWxldHRlOiBDQUJJTkVUUyB9LAogIHsgaWQ6ICdkcmVzc2VyJywgbmFtZTogJ0RyZXNzZXInLCBjYXRlZ29yeTogJ0JlZHJvb20nLCBtb2RlbDogJ2RyZXNzZXInLCB3aWR0aDogMTQwLCBkZXB0aDogNDgsIGhlaWdodDogODIsIGNvbG9yOiAnI0E5ODI1RScsIHBhbGV0dGU6IFdPT0RTIH0sCiAgLy8gQmF0aAogIHsgaWQ6ICd2YW5pdHknLCBuYW1lOiAnQmF0aCB2YW5pdHknLCBjYXRlZ29yeTogJ0JhdGgnLCBtb2RlbDogJ3Zhbml0eScsIHdpZHRoOiA5MCwgZGVwdGg6IDU1LCBoZWlnaHQ6IDg4LCBjb2xvcjogJyNFNEQ3QzMnLCBwYWxldHRlOiBDQUJJTkVUUyB9LAogIHsgaWQ6ICd0b2lsZXQnLCBuYW1lOiAnVG9pbGV0JywgY2F0ZWdvcnk6ICdCYXRoJywgbW9kZWw6ICd0b2lsZXQnLCB3aWR0aDogNDIsIGRlcHRoOiA2OCwgaGVpZ2h0OiA3OCwgY29sb3I6ICcjRjdGNUYwJywgcGFsZXR0ZTogRklYVFVSRVMgfSwKICB7IGlkOiAnYmF0aHR1YicsIG5hbWU6ICdCYXRodHViJywgY2F0ZWdvcnk6ICdCYXRoJywgbW9kZWw6ICdiYXRodHViJywgd2lkdGg6IDE3MCwgZGVwdGg6IDc2LCBoZWlnaHQ6IDU4LCBjb2xvcjogJyNGN0Y1RjAnLCBwYWxldHRlOiBGSVhUVVJFUyB9LAogIHsgaWQ6ICdzaG93ZXInLCBuYW1lOiAnV2Fsay1pbiBzaG93ZXInLCBjYXRlZ29yeTogJ0JhdGgnLCBtb2RlbDogJ3Nob3dlcicsIHdpZHRoOiAxMDAsIGRlcHRoOiAxMDAsIGhlaWdodDogMjEwLCBjb2xvcjogJyNFNEQ3QzMnLCBwYWxldHRlOiBORVVUUkFMUyB9LAogIC8vIE9mZmljZQogIHsgaWQ6ICdkZXNrJywgbmFtZTogJ0Rlc2snLCBjYXRlZ29yeTogJ09mZmljZScsIG1vZGVsOiAnZGVzaycsIHdpZHRoOiAxNDAsIGRlcHRoOiA3MCwgaGVpZ2h0OiA3NSwgY29sb3I6ICcjQTk4MjVFJywgcGFsZXR0ZTogV09PRFMgfSwKICB7IGlkOiAnb2ZmaWNlLWNoYWlyJywgbmFtZTogJ09mZmljZSBjaGFpcicsIGNhdGVnb3J5OiAnT2ZmaWNlJywgbW9kZWw6ICdvZmZpY2UtY2hhaXInLCB3aWR0aDogNjIsIGRlcHRoOiA2MiwgaGVpZ2h0OiAxMDAsIGNvbG9yOiAnIzVCNjQ2NScsIHBhbGV0dGU6IFVQSE9MU1RFUlkgfSwKICAvLyBVdGlsaXR5CiAgeyBpZDogJ3dhc2hlci1kcnllcicsIG5hbWU6ICdTdGFja2VkIHdhc2hlciArIGRyeWVyJywgY2F0ZWdvcnk6ICdVdGlsaXR5JywgbW9kZWw6ICd3YXNoZXItZHJ5ZXInLCB3aWR0aDogNzAsIGRlcHRoOiA3NSwgaGVpZ2h0OiAxOTAsIGNvbG9yOiAnI0M5Q0REMCcsIHBhbGV0dGU6IEZJWFRVUkVTIH0sCiAgeyBpZDogJ3dhdGVyLWhlYXRlcicsIG5hbWU6ICdXYXRlciBoZWF0ZXInLCBjYXRlZ29yeTogJ1V0aWxpdHknLCBtb2RlbDogJ3dhdGVyLWhlYXRlcicsIHdpZHRoOiA1OCwgZGVwdGg6IDU4LCBoZWlnaHQ6IDE1MCwgY29sb3I6ICcjQzlDREQwJywgcGFsZXR0ZTogRklYVFVSRVMgfSwKICAvLyBEZWNvcgogIHsgaWQ6ICdwbGFudC1sYXJnZScsIG5hbWU6ICdGaWRkbGUtbGVhZiBmaWcnLCBjYXRlZ29yeTogJ0RlY29yJywgbW9kZWw6ICdwbGFudCcsIHdpZHRoOiA1NSwgZGVwdGg6IDU1LCBoZWlnaHQ6IDE2MCwgY29sb3I6ICcjNkU4RjZCJywgcGFsZXR0ZTogWycjNkU4RjZCJywgJyM4QjlBOEUnLCAnIzU1N0E1QScsICcjQjdDNEI2J10gfSwKICB7IGlkOiAncGxhbnQtc21hbGwnLCBuYW1lOiAnU25ha2UgcGxhbnQnLCBjYXRlZ29yeTogJ0RlY29yJywgbW9kZWw6ICdwbGFudCcsIHdpZHRoOiAzNiwgZGVwdGg6IDM2LCBoZWlnaHQ6IDc1LCBjb2xvcjogJyM1NTdBNUEnLCBwYWxldHRlOiBbJyM2RThGNkInLCAnIzhCOUE4RScsICcjNTU3QTVBJywgJyNCN0M0QjYnXSB9LAogIHsgaWQ6ICdmbG9vci1sYW1wJywgbmFtZTogJ0Zsb29yIGxhbXAnLCBjYXRlZ29yeTogJ0RlY29yJywgbW9kZWw6ICdmbG9vci1sYW1wJywgd2lkdGg6IDQyLCBkZXB0aDogNDIsIGhlaWdodDogMTY1LCBjb2xvcjogJyNFNEQ3QzMnLCBwYWxldHRlOiBORVVUUkFMUyB9LAogIHsgaWQ6ICdydWcnLCBuYW1lOiAnV292ZW4gYXJlYSBydWcnLCBjYXRlZ29yeTogJ0RlY29yJywgbW9kZWw6ICdydWcnLCB3aWR0aDogMjQwLCBkZXB0aDogMTYwLCBoZWlnaHQ6IDIsIGNvbG9yOiAnI0M5Qjc5QycsIHBhbGV0dGU6IFsnI0U0RDdDMycsICcjQzlCNzlDJywgJyNCN0M0QjYnLCAnIzhGQTZCMicsICcjRDk4QTYzJywgJyM4QjZBNEUnXSB9LAogIHsgaWQ6ICdydW5uZXInLCBuYW1lOiAnSGFsbCBydW5uZXInLCBjYXRlZ29yeTogJ0RlY29yJywgbW9kZWw6ICdydWcnLCB3aWR0aDogMjgwLCBkZXB0aDogNzUsIGhlaWdodDogMiwgY29sb3I6ICcjQjg2NTQ1JywgcGFsZXR0ZTogWycjQjg2NTQ1JywgJyM4QjlBOEUnLCAnIzhGQTZCMicsICcjQzlCNzlDJywgJyM4QjZBNEUnXSB9LApdOwoKZXhwb3J0IGZ1bmN0aW9uIGdldENhdGFsb2dJdGVtKGlkOiBzdHJpbmcpOiBDYXRhbG9nSXRlbSB7CiAgcmV0dXJuIEZVUk5JVFVSRV9DQVRBTE9HLmZpbmQoKGl0ZW0pID0+IGl0ZW0uaWQgPT09IGlkKSA/PyBGVVJOSVRVUkVfQ0FUQUxPR1swXTsKfQoKZXhwb3J0IGZ1bmN0aW9uIGNyZWF0ZUZ1cm5pdHVyZUl0ZW0oCiAgY2F0YWxvZ0lkOiBzdHJpbmcsCiAgeDogbnVtYmVyLAogIHk6IG51bWJlciwKICByb3RhdGlvbiA9IDAsCiAgb3ZlcnJpZGVzOiBQYXJ0aWFsPEZ1cm5pdHVyZUl0ZW0+ID0ge30sCik6IEZ1cm5pdHVyZUl0ZW0gewogIGNvbnN0IGRlZiA9IGdldENhdGFsb2dJdGVtKGNhdGFsb2dJZCk7CiAgcmV0dXJuIHsKICAgIGlkOiB1aWQoJ2YnKSwKICAgIGNhdGFsb2dJZDogZGVmLmlkLAogICAgeCwKICAgIHksCiAgICByb3RhdGlvbiwKICAgIHdpZHRoOiBkZWYud2lkdGgsCiAgICBkZXB0aDogZGVmLmRlcHRoLAogICAgaGVpZ2h0OiBkZWYuaGVpZ2h0LAogICAgY29sb3I6IGRlZi5jb2xvciwKICAgIC4uLm92ZXJyaWRlcywKICB9Owp9Cg==
+import type { FurnitureItem } from '../types';
+import { uid } from '../lib/geometry';
+
+export type FurnitureCategory = 'Living' | 'Dining' | 'Kitchen' | 'Bedroom' | 'Bath' | 'Office' | 'Utility' | 'Decor';
+
+export type FurnitureModel =
+  | 'sofa'
+  | 'sectional'
+  | 'armchair'
+  | 'coffee-table'
+  | 'coffee-table-round'
+  | 'media-console'
+  | 'bookshelf'
+  | 'fireplace'
+  | 'builtin-fireplace'
+  | 'plant'
+  | 'floor-lamp'
+  | 'rug'
+  | 'dining-table'
+  | 'dining-chair'
+  | 'sideboard'
+  | 'kitchen-run'
+  | 'kitchen-island'
+  | 'fridge'
+  | 'range'
+  | 'vanity'
+  | 'toilet'
+  | 'bathtub'
+  | 'shower'
+  | 'bed'
+  | 'nightstand'
+  | 'wardrobe'
+  | 'dresser'
+  | 'desk'
+  | 'office-chair'
+  | 'washer-dryer'
+  | 'water-heater';
+
+export interface CatalogItem {
+  id: string;
+  name: string;
+  category: FurnitureCategory;
+  model: FurnitureModel;
+  width: number;
+  depth: number;
+  height: number;
+  color: string;
+  palette: string[];
+}
+
+export const FURNITURE_CATEGORIES: (FurnitureCategory | 'All')[] = [
+  'All',
+  'Living',
+  'Dining',
+  'Kitchen',
+  'Bedroom',
+  'Bath',
+  'Office',
+  'Utility',
+  'Decor',
+];
+
+export const COLOR_PALETTE: { name: string; value: string }[] = [
+  { name: 'Chalk', value: '#F3EFE7' },
+  { name: 'Oatmeal', value: '#E4D7C3' },
+  { name: 'Warm sand', value: '#C9B79C' },
+  { name: 'Pale sage', value: '#B7C4B6' },
+  { name: 'Eucalyptus', value: '#8B9A8E' },
+  { name: 'Blue gray', value: '#8FA6B2' },
+  { name: 'Slate blue', value: '#5E7F8C' },
+  { name: 'Terracotta', value: '#D98A63' },
+  { name: 'Clay', value: '#B86545' },
+  { name: 'Walnut', value: '#8B6A4E' },
+  { name: 'Oak', value: '#B58A5E' },
+  { name: 'Graphite', value: '#5B6465' },
+];
+
+const NEUTRALS = ['#F3EFE7', '#E4D7C3', '#C9B79C', '#B7C4B6', '#8B9A8E', '#8FA6B2', '#5E7F8C', '#D98A63'];
+const UPHOLSTERY = ['#E4D7C3', '#B7C4B6', '#8B9A8E', '#8FA6B2', '#5E7F8C', '#D98A63', '#B86545', '#5B6465'];
+const WOODS = ['#D9CBB8', '#B58A5E', '#8B6A4E', '#A9825E', '#E4D7C3', '#B7C4B6', '#8FA6B2', '#5B6465'];
+const CABINETS = ['#F3EFE7', '#E4D7C3', '#B7C4B6', '#8B9A8E', '#8FA6B2', '#5E7F8C', '#B58A5E', '#5B6465'];
+const FIXTURES = ['#F7F5F0', '#E4D7C3', '#C9B79C', '#B7C4B6', '#8FA6B2', '#C9CDD0'];
+
+export const FURNITURE_CATALOG: CatalogItem[] = [
+  // Living
+  { id: 'sofa-3seat', name: '3-seat sofa', category: 'Living', model: 'sofa', width: 220, depth: 92, height: 82, color: '#8B9A8E', palette: UPHOLSTERY },
+  { id: 'sectional', name: 'L-shaped sectional', category: 'Living', model: 'sectional', width: 280, depth: 190, height: 84, color: '#C9B79C', palette: UPHOLSTERY },
+  { id: 'armchair', name: 'Lounge chair', category: 'Living', model: 'armchair', width: 88, depth: 88, height: 82, color: '#D98A63', palette: UPHOLSTERY },
+  { id: 'coffee-table-round', name: 'Round coffee table', category: 'Living', model: 'coffee-table-round', width: 90, depth: 90, height: 38, color: '#B58A5E', palette: WOODS },
+  { id: 'coffee-table', name: 'Coffee table', category: 'Living', model: 'coffee-table', width: 120, depth: 65, height: 40, color: '#A9825E', palette: WOODS },
+  { id: 'media-console', name: 'TV console + 65" TV', category: 'Living', model: 'media-console', width: 180, depth: 45, height: 175, color: '#8B6A4E', palette: WOODS },
+  { id: 'bookshelf', name: 'Bookshelf', category: 'Living', model: 'bookshelf', width: 100, depth: 34, height: 200, color: '#B58A5E', palette: WOODS },
+  { id: 'fireplace', name: 'Fireplace', category: 'Living', model: 'fireplace', width: 150, depth: 38, height: 115, color: '#E4D7C3', palette: NEUTRALS },
+  { id: 'builtin-fireplace', name: 'Built-in brick fireplace', category: 'Living', model: 'builtin-fireplace', width: 160, depth: 42, height: 240, color: '#A85B43', palette: ['#A85B43', '#8E4A36', '#C47A5A', '#6E3A2C', '#B06548', '#EFE9DE'] },
+  // Dining
+  { id: 'dining-table', name: 'Dining table (6 seats)', category: 'Dining', model: 'dining-table', width: 190, depth: 95, height: 76, color: '#A9825E', palette: WOODS },
+  { id: 'dining-chair', name: 'Dining chair', category: 'Dining', model: 'dining-chair', width: 48, depth: 52, height: 88, color: '#8B6A4E', palette: WOODS },
+  { id: 'sideboard', name: 'Sideboard', category: 'Dining', model: 'sideboard', width: 160, depth: 45, height: 80, color: '#A9825E', palette: WOODS },
+  // Kitchen
+  { id: 'kitchen-run', name: 'Sink counter run', category: 'Kitchen', model: 'kitchen-run', width: 240, depth: 65, height: 92, color: '#8B9A8E', palette: CABINETS },
+  { id: 'kitchen-island', name: 'Kitchen island', category: 'Kitchen', model: 'kitchen-island', width: 200, depth: 95, height: 92, color: '#5E7F8C', palette: CABINETS },
+  { id: 'fridge', name: 'French-door fridge', category: 'Kitchen', model: 'fridge', width: 92, depth: 72, height: 180, color: '#C9CDD0', palette: FIXTURES },
+  { id: 'range', name: 'Slide-in range', category: 'Kitchen', model: 'range', width: 76, depth: 68, height: 92, color: '#C9CDD0', palette: FIXTURES },
+  // Bedroom
+  { id: 'bed-queen', name: 'Queen bed', category: 'Bedroom', model: 'bed', width: 160, depth: 210, height: 105, color: '#E4D7C3', palette: UPHOLSTERY },
+  { id: 'bed-king', name: 'King bed', category: 'Bedroom', model: 'bed', width: 200, depth: 210, height: 105, color: '#8B9A8E', palette: UPHOLSTERY },
+  { id: 'bed-twin', name: 'Twin bed', category: 'Bedroom', model: 'bed', width: 100, depth: 200, height: 98, color: '#8FA6B2', palette: UPHOLSTERY },
+  { id: 'nightstand', name: 'Nightstand', category: 'Bedroom', model: 'nightstand', width: 50, depth: 42, height: 55, color: '#A9825E', palette: WOODS },
+  { id: 'wardrobe', name: 'Wardrobe', category: 'Bedroom', model: 'wardrobe', width: 180, depth: 60, height: 220, color: '#E4D7C3', palette: CABINETS },
+  { id: 'dresser', name: 'Dresser', category: 'Bedroom', model: 'dresser', width: 140, depth: 48, height: 82, color: '#A9825E', palette: WOODS },
+  // Bath
+  { id: 'vanity', name: 'Bath vanity', category: 'Bath', model: 'vanity', width: 90, depth: 55, height: 88, color: '#E4D7C3', palette: CABINETS },
+  { id: 'toilet', name: 'Toilet', category: 'Bath', model: 'toilet', width: 42, depth: 68, height: 78, color: '#F7F5F0', palette: FIXTURES },
+  { id: 'bathtub', name: 'Bathtub', category: 'Bath', model: 'bathtub', width: 170, depth: 76, height: 58, color: '#F7F5F0', palette: FIXTURES },
+  { id: 'shower', name: 'Walk-in shower', category: 'Bath', model: 'shower', width: 100, depth: 100, height: 210, color: '#E4D7C3', palette: NEUTRALS },
+  // Office
+  { id: 'desk', name: 'Desk', category: 'Office', model: 'desk', width: 140, depth: 70, height: 75, color: '#A9825E', palette: WOODS },
+  { id: 'office-chair', name: 'Office chair', category: 'Office', model: 'office-chair', width: 62, depth: 62, height: 100, color: '#5B6465', palette: UPHOLSTERY },
+  // Utility
+  { id: 'washer-dryer', name: 'Stacked washer + dryer', category: 'Utility', model: 'washer-dryer', width: 70, depth: 75, height: 190, color: '#C9CDD0', palette: FIXTURES },
+  { id: 'water-heater', name: 'Water heater', category: 'Utility', model: 'water-heater', width: 58, depth: 58, height: 150, color: '#C9CDD0', palette: FIXTURES },
+  // Decor
+  { id: 'plant-large', name: 'Fiddle-leaf fig', category: 'Decor', model: 'plant', width: 55, depth: 55, height: 160, color: '#6E8F6B', palette: ['#6E8F6B', '#8B9A8E', '#557A5A', '#B7C4B6'] },
+  { id: 'plant-small', name: 'Snake plant', category: 'Decor', model: 'plant', width: 36, depth: 36, height: 75, color: '#557A5A', palette: ['#6E8F6B', '#8B9A8E', '#557A5A', '#B7C4B6'] },
+  { id: 'floor-lamp', name: 'Floor lamp', category: 'Decor', model: 'floor-lamp', width: 42, depth: 42, height: 165, color: '#E4D7C3', palette: NEUTRALS },
+  { id: 'rug', name: 'Woven area rug', category: 'Decor', model: 'rug', width: 240, depth: 160, height: 2, color: '#C9B79C', palette: ['#E4D7C3', '#C9B79C', '#B7C4B6', '#8FA6B2', '#D98A63', '#8B6A4E'] },
+  { id: 'runner', name: 'Hall runner', category: 'Decor', model: 'rug', width: 280, depth: 75, height: 2, color: '#B86545', palette: ['#B86545', '#8B9A8E', '#8FA6B2', '#C9B79C', '#8B6A4E'] },
+];
+
+export function getCatalogItem(id: string): CatalogItem {
+  return FURNITURE_CATALOG.find((item) => item.id === id) ?? FURNITURE_CATALOG[0];
+}
+
+export function createFurnitureItem(
+  catalogId: string,
+  x: number,
+  y: number,
+  rotation = 0,
+  overrides: Partial<FurnitureItem> = {},
+): FurnitureItem {
+  const def = getCatalogItem(catalogId);
+  return {
+    id: uid('f'),
+    catalogId: def.id,
+    x,
+    y,
+    rotation,
+    width: def.width,
+    depth: def.depth,
+    height: def.height,
+    color: def.color,
+    ...overrides,
+  };
+}

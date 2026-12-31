@@ -1,1 +1,251 @@
-aW1wb3J0IHR5cGUgewogIEFyZWFVbml0LAogIEZ1cm5pdHVyZUl0ZW0sCiAgT3BlbmluZywKICBPcGVuaW5nVHlwZSwKICBQbGFuSW1hZ2UsCiAgUG9pbnQsCiAgUHJvamVjdCwKICBSb29tLAogIFVuaXRzLAogIFdhbGwsCn0gZnJvbSAnLi4vdHlwZXMnOwppbXBvcnQgeyBGTE9PUklOR19QUk9EVUNUUywgREVGQVVMVF9GTE9PUklOR19JRCB9IGZyb20gJy4uL2RhdGEvcHJvZHVjdHMnOwppbXBvcnQgeyBGVVJOSVRVUkVfQ0FUQUxPRyB9IGZyb20gJy4uL2RhdGEvY2F0YWxvZyc7CmltcG9ydCB7IE9QRU5JTkdfVFlQRV9MSVNULCB1aWQsIHdhbGxMZW5ndGggfSBmcm9tICcuL2dlb21ldHJ5JzsKaW1wb3J0IHsgY2xhbXAgfSBmcm9tICcuL2Zvcm1hdCc7CmltcG9ydCB7IGRldGVjdFJhd1Jvb21zLCByZWNvbmNpbGVSb29tcyB9IGZyb20gJy4vcm9vbXMnOwoKY29uc3QgU1RPUkFHRV9LRVkgPSAncGxhbjNkLnJlbW9kZWwtc3R1ZGlvLnByb2plY3QudjEnOwoKZnVuY3Rpb24gaXNSZWNvcmQodmFsdWU6IHVua25vd24pOiB2YWx1ZSBpcyBSZWNvcmQ8c3RyaW5nLCB1bmtub3duPiB7CiAgcmV0dXJuIHR5cGVvZiB2YWx1ZSA9PT0gJ29iamVjdCcgJiYgdmFsdWUgIT09IG51bGwgJiYgIUFycmF5LmlzQXJyYXkodmFsdWUpOwp9CgpmdW5jdGlvbiBudW0odmFsdWU6IHVua25vd24sIGZhbGxiYWNrOiBudW1iZXIpOiBudW1iZXIgewogIHJldHVybiB0eXBlb2YgdmFsdWUgPT09ICdudW1iZXInICYmIE51bWJlci5pc0Zpbml0ZSh2YWx1ZSkgPyB2YWx1ZSA6IGZhbGxiYWNrOwp9CgpmdW5jdGlvbiB0ZXh0KHZhbHVlOiB1bmtub3duLCBmYWxsYmFjazogc3RyaW5nLCBtYXhMZW5ndGg6IG51bWJlcik6IHN0cmluZyB7CiAgaWYgKHR5cGVvZiB2YWx1ZSAhPT0gJ3N0cmluZycpIHJldHVybiBmYWxsYmFjazsKICByZXR1cm4gdmFsdWUuc2xpY2UoMCwgbWF4TGVuZ3RoKTsKfQoKZnVuY3Rpb24gY29sb3IodmFsdWU6IHVua25vd24sIGZhbGxiYWNrOiBzdHJpbmcpOiBzdHJpbmcgewogIHJldHVybiB0eXBlb2YgdmFsdWUgPT09ICdzdHJpbmcnICYmIC9eI1swLTlhLWZBLUZdezZ9JC8udGVzdCh2YWx1ZSkgPyB2YWx1ZSA6IGZhbGxiYWNrOwp9CgpmdW5jdGlvbiBzaG9ydElkKHZhbHVlOiB1bmtub3duLCBwcmVmaXg6IHN0cmluZyk6IHN0cmluZyB7CiAgcmV0dXJuIHR5cGVvZiB2YWx1ZSA9PT0gJ3N0cmluZycgJiYgdmFsdWUubGVuZ3RoID4gMCAmJiB2YWx1ZS5sZW5ndGggPD0gODAgPyB2YWx1ZSA6IHVpZChwcmVmaXgpOwp9CgpmdW5jdGlvbiBub3JtYWxpemVXYWxsKHJhdzogdW5rbm93bik6IFdhbGwgfCBudWxsIHsKICBpZiAoIWlzUmVjb3JkKHJhdykpIHJldHVybiBudWxsOwogIGNvbnN0IHgxID0gY2xhbXAobnVtKHJhdy54MSwgTmFOKSwgLTIwMDAwMCwgMjAwMDAwKTsKICBjb25zdCB5MSA9IGNsYW1wKG51bShyYXcueTEsIE5hTiksIC0yMDAwMDAsIDIwMDAwMCk7CiAgY29uc3QgeDIgPSBjbGFtcChudW0ocmF3LngyLCBOYU4pLCAtMjAwMDAwLCAyMDAwMDApOwogIGNvbnN0IHkyID0gY2xhbXAobnVtKHJhdy55MiwgTmFOKSwgLTIwMDAwMCwgMjAwMDAwKTsKICBpZiAoIVt4MSwgeTEsIHgyLCB5Ml0uZXZlcnkoTnVtYmVyLmlzRmluaXRlKSkgcmV0dXJuIG51bGw7CiAgaWYgKE1hdGguaHlwb3QoeDIgLSB4MSwgeTIgLSB5MSkgPCAxKSByZXR1cm4gbnVsbDsKICByZXR1cm4gewogICAgaWQ6IHNob3J0SWQocmF3LmlkLCAnd2FsbCcpLAogICAgeDEsCiAgICB5MSwKICAgIHgyLAogICAgeTIsCiAgICB0aGlja25lc3M6IGNsYW1wKG51bShyYXcudGhpY2tuZXNzLCAxNiksIDQsIDYwKSwKICAgIGhlaWdodDogY2xhbXAobnVtKHJhdy5oZWlnaHQsIDI3MCksIDQwLCA1MDApLAogICAgY29sb3I6IGNvbG9yKHJhdy5jb2xvciwgJyNFRkU5REUnKSwKICAgIGtpbmQ6IHJhdy5raW5kID09PSAnZmVuY2UnID8gJ2ZlbmNlJyA6ICd3YWxsJywKICB9Owp9CgpmdW5jdGlvbiBub3JtYWxpemVPcGVuaW5nKHJhdzogdW5rbm93biwgd2FsbElkczogU2V0PHN0cmluZz4pOiBPcGVuaW5nIHwgbnVsbCB7CiAgaWYgKCFpc1JlY29yZChyYXcpKSByZXR1cm4gbnVsbDsKICBjb25zdCB3YWxsSWQgPSB0eXBlb2YgcmF3LndhbGxJZCA9PT0gJ3N0cmluZycgPyByYXcud2FsbElkIDogJyc7CiAgaWYgKCF3YWxsSWRzLmhhcyh3YWxsSWQpKSByZXR1cm4gbnVsbDsKICBjb25zdCB0eXBlID0gT1BFTklOR19UWVBFX0xJU1QuaW5jbHVkZXMocmF3LnR5cGUgYXMgT3BlbmluZ1R5cGUpID8gKHJhdy50eXBlIGFzIE9wZW5pbmdUeXBlKSA6ICdkb29yJzsKICByZXR1cm4gewogICAgaWQ6IHNob3J0SWQocmF3LmlkLCAnb3AnKSwKICAgIHdhbGxJZCwKICAgIHBvczogY2xhbXAobnVtKHJhdy5wb3MsIDApLCAwLCAyMDAwMDApLAogICAgd2lkdGg6IGNsYW1wKG51bShyYXcud2lkdGgsIDkwKSwgMjAsIDkwMCksCiAgICBoZWlnaHQ6IGNsYW1wKG51bShyYXcuaGVpZ2h0LCAyMTApLCAyMCwgNDAwKSwKICAgIHNpbGw6IGNsYW1wKG51bShyYXcuc2lsbCwgMCksIDAsIDMwMCksCiAgICB0eXBlLAogICAgaGluZ2VGbGlwOiByYXcuaGluZ2VGbGlwID09PSB0cnVlLAogICAgc3dpbmdGbGlwOiByYXcuc3dpbmdGbGlwID09PSB0cnVlLAogICAgc2xpZGVSaWdodDogcmF3LnNsaWRlUmlnaHQgPT09IHRydWUsCiAgICBhcmNoZWQ6IHJhdy5hcmNoZWQgPT09IHRydWUsCiAgfTsKfQoKZnVuY3Rpb24gbm9ybWFsaXplRnVybml0dXJlKHJhdzogdW5rbm93bik6IEZ1cm5pdHVyZUl0ZW0gfCBudWxsIHsKICBpZiAoIWlzUmVjb3JkKHJhdykpIHJldHVybiBudWxsOwogIGNvbnN0IGNhdGFsb2dJZCA9IHR5cGVvZiByYXcuY2F0YWxvZ0lkID09PSAnc3RyaW5nJyA/IHJhdy5jYXRhbG9nSWQgOiAnJzsKICBpZiAoIUZVUk5JVFVSRV9DQVRBTE9HLnNvbWUoKGMpID0+IGMuaWQgPT09IGNhdGFsb2dJZCkpIHJldHVybiBudWxsOwogIGNvbnN0IGRlZiA9IEZVUk5JVFVSRV9DQVRBTE9HLmZpbmQoKGMpID0+IGMuaWQgPT09IGNhdGFsb2dJZCkhOwogIHJldHVybiB7CiAgICBpZDogc2hvcnRJZChyYXcuaWQsICdmJyksCiAgICBjYXRhbG9nSWQsCiAgICB4OiBjbGFtcChudW0ocmF3LngsIDApLCAtMjAwMDAwLCAyMDAwMDApLAogICAgeTogY2xhbXAobnVtKHJhdy55LCAwKSwgLTIwMDAwMCwgMjAwMDAwKSwKICAgIHJvdGF0aW9uOiAoKG51bShyYXcucm90YXRpb24sIDApICUgMzYwKSArIDM2MCkgJSAzNjAsCiAgICB3aWR0aDogY2xhbXAobnVtKHJhdy53aWR0aCwgZGVmLndpZHRoKSwgNSwgMTIwMCksCiAgICBkZXB0aDogY2xhbXAobnVtKHJhdy5kZXB0aCwgZGVmLmRlcHRoKSwgNSwgMTIwMCksCiAgICBoZWlnaHQ6IGNsYW1wKG51bShyYXcuaGVpZ2h0LCBkZWYuaGVpZ2h0KSwgMSwgNDAwKSwKICAgIGNvbG9yOiBjb2xvcihyYXcuY29sb3IsIGRlZi5jb2xvciksCiAgfTsKfQoKZnVuY3Rpb24gbm9ybWFsaXplUm9vbShyYXc6IHVua25vd24sIHZhbGlkRmxvb3JJZHM6IFNldDxzdHJpbmc+KTogUm9vbSB8IG51bGwgewogIGlmICghaXNSZWNvcmQocmF3KSkgcmV0dXJuIG51bGw7CiAgaWYgKCFBcnJheS5pc0FycmF5KHJhdy5wb2x5Z29uKSB8fCByYXcucG9seWdvbi5sZW5ndGggPCAzIHx8IHJhdy5wb2x5Z29uLmxlbmd0aCA+IDMwMCkgcmV0dXJuIG51bGw7CiAgY29uc3QgcG9seWdvbjogUG9pbnRbXSA9IFtdOwogIGZvciAoY29uc3QgcCBvZiByYXcucG9seWdvbikgewogICAgaWYgKCFpc1JlY29yZChwKSkgcmV0dXJuIG51bGw7CiAgICBjb25zdCB4ID0gbnVtKHAueCwgTmFOKTsKICAgIGNvbnN0IHkgPSBudW0ocC55LCBOYU4pOwogICAgaWYgKCFOdW1iZXIuaXNGaW5pdGUoeCkgfHwgIU51bWJlci5pc0Zpbml0ZSh5KSkgcmV0dXJuIG51bGw7CiAgICBwb2x5Z29uLnB1c2goeyB4LCB5IH0pOwogIH0KICBjb25zdCBhcmVhTTIgPSBjbGFtcChudW0ocmF3LmFyZWFNMiwgMCksIDAsIDEwMDAwMCk7CiAgaWYgKGFyZWFNMiA8PSAwKSByZXR1cm4gbnVsbDsKICBjb25zdCBjZW50cm9pZFJhdyA9IGlzUmVjb3JkKHJhdy5jZW50cm9pZCkgPyByYXcuY2VudHJvaWQgOiB7fTsKICByZXR1cm4gewogICAgaWQ6IHNob3J0SWQocmF3LmlkLCAncm9vbScpLAogICAgbmFtZTogdGV4dChyYXcubmFtZSwgJ1Jvb20nLCA2MCksCiAgICBwb2x5Z29uLAogICAgYXJlYU0yLAogICAgY2VudHJvaWQ6IHsgeDogbnVtKGNlbnRyb2lkUmF3LngsIDApLCB5OiBudW0oY2VudHJvaWRSYXcueSwgMCkgfSwKICAgIGZsb29yaW5nSWQ6IHR5cGVvZiByYXcuZmxvb3JpbmdJZCA9PT0gJ3N0cmluZycgJiYgdmFsaWRGbG9vcklkcy5oYXMocmF3LmZsb29yaW5nSWQpID8gcmF3LmZsb29yaW5nSWQgOiBERUZBVUxUX0ZMT09SSU5HX0lELAogIH07Cn0KCmZ1bmN0aW9uIG5vcm1hbGl6ZVBsYW5JbWFnZShyYXc6IHVua25vd24pOiBQbGFuSW1hZ2UgfCBudWxsIHsKICBpZiAoIWlzUmVjb3JkKHJhdykpIHJldHVybiBudWxsOwogIGlmICh0eXBlb2YgcmF3LnNyYyAhPT0gJ3N0cmluZycgfHwgIXJhdy5zcmMuc3RhcnRzV2l0aCgnZGF0YTppbWFnZS8nKSkgcmV0dXJuIG51bGw7CiAgaWYgKHJhdy5zcmMubGVuZ3RoID4gOF8wMDBfMDAwKSByZXR1cm4gbnVsbDsKICByZXR1cm4gewogICAgc3JjOiByYXcuc3JjLAogICAgd2lkdGhDbTogY2xhbXAobnVtKHJhdy53aWR0aENtLCAxMDAwKSwgMTAwLCAyMDAwMCksCiAgICBoZWlnaHRDbTogY2xhbXAobnVtKHJhdy5oZWlnaHRDbSwgNzAwKSwgMTAwLCAyMDAwMCksCiAgICBvcGFjaXR5OiBjbGFtcChudW0ocmF3Lm9wYWNpdHksIDAuNiksIDAuMDUsIDEpLAogICAgdmlzaWJsZTogcmF3LnZpc2libGUgIT09IGZhbHNlLAogIH07Cn0KCmV4cG9ydCBmdW5jdGlvbiBub3JtYWxpemVQcm9qZWN0KHJhdzogdW5rbm93bik6IFByb2plY3QgfCBudWxsIHsKICBpZiAoIWlzUmVjb3JkKHJhdykpIHJldHVybiBudWxsOwogIGNvbnN0IHVuaXRzOiBVbml0cyA9IHJhdy51bml0cyA9PT0gJ21ldHJpYycgPyAnbWV0cmljJyA6ICdpbXBlcmlhbCc7CiAgY29uc3QgYXJlYVVuaXQ6IEFyZWFVbml0ID0gcmF3LmFyZWFVbml0ID09PSAnbTInID8gJ20yJyA6ICdzcWZ0JzsKICBjb25zdCB3YWxscyA9IChBcnJheS5pc0FycmF5KHJhdy53YWxscykgPyByYXcud2FsbHMuc2xpY2UoMCwgNjAwKSA6IFtdKQogICAgLm1hcChub3JtYWxpemVXYWxsKQogICAgLmZpbHRlcigodyk6IHcgaXMgV2FsbCA9PiB3ICE9PSBudWxsKTsKICBpZiAod2FsbHMubGVuZ3RoID09PSAwKSByZXR1cm4gbnVsbDsKICBjb25zdCB3YWxsSWRzID0gbmV3IFNldCh3YWxscy5tYXAoKHcpID0+IHcuaWQpKTsKICBjb25zdCBvcGVuaW5ncyA9IChBcnJheS5pc0FycmF5KHJhdy5vcGVuaW5ncykgPyByYXcub3BlbmluZ3Muc2xpY2UoMCwgNjAwKSA6IFtdKQogICAgLm1hcCgobykgPT4gbm9ybWFsaXplT3BlbmluZyhvLCB3YWxsSWRzKSkKICAgIC5maWx0ZXIoKG8pOiBvIGlzIE9wZW5pbmcgPT4gbyAhPT0gbnVsbCk7CiAgY29uc3Qgd2FsbEJ5SWQgPSBuZXcgTWFwKHdhbGxzLm1hcCgodykgPT4gW3cuaWQsIHddKSk7CiAgZm9yIChjb25zdCBvIG9mIG9wZW5pbmdzKSB7CiAgICBjb25zdCB3ID0gd2FsbEJ5SWQuZ2V0KG8ud2FsbElkKSE7CiAgICBjb25zdCBsZW4gPSB3YWxsTGVuZ3RoKHcpOwogICAgby5wb3MgPSBjbGFtcChvLnBvcywgTWF0aC5taW4oby53aWR0aCAvIDIsIGxlbiAvIDIpLCBNYXRoLm1heChsZW4gLSBvLndpZHRoIC8gMiwgbGVuIC8gMikpOwogIH0KICBjb25zdCBmdXJuaXR1cmUgPSAoQXJyYXkuaXNBcnJheShyYXcuZnVybml0dXJlKSA/IHJhdy5mdXJuaXR1cmUuc2xpY2UoMCwgMTUwMCkgOiBbXSkKICAgIC5tYXAobm9ybWFsaXplRnVybml0dXJlKQogICAgLmZpbHRlcigoZik6IGYgaXMgRnVybml0dXJlSXRlbSA9PiBmICE9PSBudWxsKTsKCiAgY29uc3QgdmFsaWRGbG9vcklkcyA9IG5ldyBTZXQoRkxPT1JJTkdfUFJPRFVDVFMubWFwKChwKSA9PiBwLmlkKSk7CiAgY29uc3Qgc3RvcmVkUm9vbXMgPSAoQXJyYXkuaXNBcnJheShyYXcucm9vbXMpID8gcmF3LnJvb21zLnNsaWNlKDAsIDMwMCkgOiBbXSkKICAgIC5tYXAoKHIpID0+IG5vcm1hbGl6ZVJvb20ociwgdmFsaWRGbG9vcklkcykpCiAgICAuZmlsdGVyKChyKTogciBpcyBSb29tID0+IHIgIT09IG51bGwpOwogIGNvbnN0IHJvb21zID0gcmVjb25jaWxlUm9vbXMoc3RvcmVkUm9vbXMsIGRldGVjdFJhd1Jvb21zKHdhbGxzKSk7CgogIGNvbnN0IG5vcnRoID0gKChudW0ocmF3Lm5vcnRoLCAwKSAlIDM2MCkgKyAzNjApICUgMzYwOwoKICByZXR1cm4gewogICAgaWQ6IHNob3J0SWQocmF3LmlkLCAncHJvamVjdCcpLAogICAgbmFtZTogdGV4dChyYXcubmFtZSwgJ1VudGl0bGVkIHJlbW9kZWwnLCAxMjApLAogICAgYWRkcmVzczogdGV4dChyYXcuYWRkcmVzcywgJycsIDMwMCksCiAgICB1bml0cywKICAgIGFyZWFVbml0LAogICAgbm9ydGgsCiAgICBwbGFuOiBub3JtYWxpemVQbGFuSW1hZ2UocmF3LnBsYW4pLAogICAgd2FsbHMsCiAgICBvcGVuaW5ncywKICAgIGZ1cm5pdHVyZSwKICAgIHJvb21zLAogIH07Cn0KCmV4cG9ydCBmdW5jdGlvbiBjcmVhdGVFbXB0eVByb2plY3QobmFtZSA9ICdVbnRpdGxlZCByZW1vZGVsJyk6IFByb2plY3QgewogIHJldHVybiB7CiAgICBpZDogdWlkKCdwcm9qZWN0JyksCiAgICBuYW1lLAogICAgYWRkcmVzczogJycsCiAgICB1bml0czogJ2ltcGVyaWFsJywKICAgIGFyZWFVbml0OiAnc3FmdCcsCiAgICBub3J0aDogMCwKICAgIHBsYW46IG51bGwsCiAgICB3YWxsczogW10sCiAgICBvcGVuaW5nczogW10sCiAgICBmdXJuaXR1cmU6IFtdLAogICAgcm9vbXM6IFtdLAogIH07Cn0KCmV4cG9ydCBmdW5jdGlvbiBsb2FkU3RvcmVkUHJvamVjdCgpOiBQcm9qZWN0IHwgbnVsbCB7CiAgdHJ5IHsKICAgIGNvbnN0IHJhdyA9IHdpbmRvdy5sb2NhbFN0b3JhZ2UuZ2V0SXRlbShTVE9SQUdFX0tFWSk7CiAgICBpZiAoIXJhdykgcmV0dXJuIG51bGw7CiAgICByZXR1cm4gbm9ybWFsaXplUHJvamVjdChKU09OLnBhcnNlKHJhdykpOwogIH0gY2F0Y2ggewogICAgcmV0dXJuIG51bGw7CiAgfQp9CgpleHBvcnQgZnVuY3Rpb24gc2F2ZVN0b3JlZFByb2plY3QocHJvamVjdDogUHJvamVjdCk6IHZvaWQgewogIHRyeSB7CiAgICB3aW5kb3cubG9jYWxTdG9yYWdlLnNldEl0ZW0oU1RPUkFHRV9LRVksIEpTT04uc3RyaW5naWZ5KHByb2plY3QpKTsKICB9IGNhdGNoIHsKICAgIC8vIEJyb3dzZXIgc3RvcmFnZSBjYW4gYmUgZnVsbCBvciBibG9ja2VkLiBUaGUgZmlsZSBleHBvcnQgc3RpbGwgd29ya3MuCiAgfQp9CgpleHBvcnQgZnVuY3Rpb24gc2VyaWFsaXplRGVzaWduKHByb2plY3Q6IFByb2plY3QpOiBzdHJpbmcgewogIHJldHVybiBKU09OLnN0cmluZ2lmeSgKICAgIHsKICAgICAgZm9ybWF0OiAncGxhbjNkJywKICAgICAgdmVyc2lvbjogMSwKICAgICAgYXBwOiAnUGxhbjNEIFJlbW9kZWwgU3R1ZGlvJywKICAgICAgc2F2ZWQ6IG5ldyBEYXRlKCkudG9JU09TdHJpbmcoKSwKICAgICAgcHJvamVjdCwKICAgIH0sCiAgICBudWxsLAogICAgMiwKICApOwp9CgpleHBvcnQgZnVuY3Rpb24gcGFyc2VEZXNpZ25GaWxlKHJhd1RleHQ6IHN0cmluZyk6IFByb2plY3QgfCBudWxsIHsKICB0cnkgewogICAgY29uc3QgZGF0YTogdW5rbm93biA9IEpTT04ucGFyc2UocmF3VGV4dCk7CiAgICBpZiAoIWlzUmVjb3JkKGRhdGEpIHx8IGRhdGEuZm9ybWF0ICE9PSAncGxhbjNkJykgcmV0dXJuIG51bGw7CiAgICByZXR1cm4gbm9ybWFsaXplUHJvamVjdChkYXRhLnByb2plY3QpOwogIH0gY2F0Y2ggewogICAgcmV0dXJuIG51bGw7CiAgfQp9CgpleHBvcnQgZnVuY3Rpb24gZG93bmxvYWRUZXh0KGZpbGVuYW1lOiBzdHJpbmcsIGNvbnRlbnQ6IHN0cmluZywgbWltZSA9ICdhcHBsaWNhdGlvbi9qc29uJyk6IHZvaWQgewogIGNvbnN0IGJsb2IgPSBuZXcgQmxvYihbY29udGVudF0sIHsgdHlwZTogbWltZSB9KTsKICBjb25zdCB1cmwgPSBVUkwuY3JlYXRlT2JqZWN0VVJMKGJsb2IpOwogIGNvbnN0IGEgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCdhJyk7CiAgYS5ocmVmID0gdXJsOwogIGEuZG93bmxvYWQgPSBmaWxlbmFtZTsKICBkb2N1bWVudC5ib2R5LmFwcGVuZENoaWxkKGEpOwogIGEuY2xpY2soKTsKICBhLnJlbW92ZSgpOwogIHdpbmRvdy5zZXRUaW1lb3V0KCgpID0+IFVSTC5yZXZva2VPYmplY3RVUkwodXJsKSwgMTAwMCk7Cn0K
+import type {
+  AreaUnit,
+  FurnitureItem,
+  Opening,
+  OpeningType,
+  PlanImage,
+  Point,
+  Project,
+  Room,
+  Units,
+  Wall,
+} from '../types';
+import { FLOORING_PRODUCTS, DEFAULT_FLOORING_ID } from '../data/products';
+import { FURNITURE_CATALOG } from '../data/catalog';
+import { OPENING_TYPE_LIST, uid, wallLength } from './geometry';
+import { clamp } from './format';
+import { detectRawRooms, reconcileRooms } from './rooms';
+
+const STORAGE_KEY = 'plan3d.remodel-studio.project.v1';
+
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null && !Array.isArray(value);
+}
+
+function num(value: unknown, fallback: number): number {
+  return typeof value === 'number' && Number.isFinite(value) ? value : fallback;
+}
+
+function text(value: unknown, fallback: string, maxLength: number): string {
+  if (typeof value !== 'string') return fallback;
+  return value.slice(0, maxLength);
+}
+
+function color(value: unknown, fallback: string): string {
+  return typeof value === 'string' && /^#[0-9a-fA-F]{6}$/.test(value) ? value : fallback;
+}
+
+function shortId(value: unknown, prefix: string): string {
+  return typeof value === 'string' && value.length > 0 && value.length <= 80 ? value : uid(prefix);
+}
+
+function normalizeWall(raw: unknown): Wall | null {
+  if (!isRecord(raw)) return null;
+  const x1 = clamp(num(raw.x1, NaN), -200000, 200000);
+  const y1 = clamp(num(raw.y1, NaN), -200000, 200000);
+  const x2 = clamp(num(raw.x2, NaN), -200000, 200000);
+  const y2 = clamp(num(raw.y2, NaN), -200000, 200000);
+  if (![x1, y1, x2, y2].every(Number.isFinite)) return null;
+  if (Math.hypot(x2 - x1, y2 - y1) < 1) return null;
+  return {
+    id: shortId(raw.id, 'wall'),
+    x1,
+    y1,
+    x2,
+    y2,
+    thickness: clamp(num(raw.thickness, 16), 4, 60),
+    height: clamp(num(raw.height, 270), 40, 500),
+    color: color(raw.color, '#EFE9DE'),
+    kind: raw.kind === 'fence' ? 'fence' : 'wall',
+  };
+}
+
+function normalizeOpening(raw: unknown, wallIds: Set<string>): Opening | null {
+  if (!isRecord(raw)) return null;
+  const wallId = typeof raw.wallId === 'string' ? raw.wallId : '';
+  if (!wallIds.has(wallId)) return null;
+  const type = OPENING_TYPE_LIST.includes(raw.type as OpeningType) ? (raw.type as OpeningType) : 'door';
+  return {
+    id: shortId(raw.id, 'op'),
+    wallId,
+    pos: clamp(num(raw.pos, 0), 0, 200000),
+    width: clamp(num(raw.width, 90), 20, 900),
+    height: clamp(num(raw.height, 210), 20, 400),
+    sill: clamp(num(raw.sill, 0), 0, 300),
+    type,
+    hingeFlip: raw.hingeFlip === true,
+    swingFlip: raw.swingFlip === true,
+    slideRight: raw.slideRight === true,
+    arched: raw.arched === true,
+  };
+}
+
+function normalizeFurniture(raw: unknown): FurnitureItem | null {
+  if (!isRecord(raw)) return null;
+  const catalogId = typeof raw.catalogId === 'string' ? raw.catalogId : '';
+  if (!FURNITURE_CATALOG.some((c) => c.id === catalogId)) return null;
+  const def = FURNITURE_CATALOG.find((c) => c.id === catalogId)!;
+  return {
+    id: shortId(raw.id, 'f'),
+    catalogId,
+    x: clamp(num(raw.x, 0), -200000, 200000),
+    y: clamp(num(raw.y, 0), -200000, 200000),
+    rotation: ((num(raw.rotation, 0) % 360) + 360) % 360,
+    width: clamp(num(raw.width, def.width), 5, 1200),
+    depth: clamp(num(raw.depth, def.depth), 5, 1200),
+    height: clamp(num(raw.height, def.height), 1, 400),
+    color: color(raw.color, def.color),
+  };
+}
+
+function normalizeRoom(raw: unknown, validFloorIds: Set<string>): Room | null {
+  if (!isRecord(raw)) return null;
+  if (!Array.isArray(raw.polygon) || raw.polygon.length < 3 || raw.polygon.length > 300) return null;
+  const polygon: Point[] = [];
+  for (const p of raw.polygon) {
+    if (!isRecord(p)) return null;
+    const x = num(p.x, NaN);
+    const y = num(p.y, NaN);
+    if (!Number.isFinite(x) || !Number.isFinite(y)) return null;
+    polygon.push({ x, y });
+  }
+  const areaM2 = clamp(num(raw.areaM2, 0), 0, 100000);
+  if (areaM2 <= 0) return null;
+  const centroidRaw = isRecord(raw.centroid) ? raw.centroid : {};
+  return {
+    id: shortId(raw.id, 'room'),
+    name: text(raw.name, 'Room', 60),
+    polygon,
+    areaM2,
+    centroid: { x: num(centroidRaw.x, 0), y: num(centroidRaw.y, 0) },
+    flooringId: typeof raw.flooringId === 'string' && validFloorIds.has(raw.flooringId) ? raw.flooringId : DEFAULT_FLOORING_ID,
+  };
+}
+
+function normalizePlanImage(raw: unknown): PlanImage | null {
+  if (!isRecord(raw)) return null;
+  if (typeof raw.src !== 'string' || !raw.src.startsWith('data:image/')) return null;
+  if (raw.src.length > 8_000_000) return null;
+  return {
+    src: raw.src,
+    widthCm: clamp(num(raw.widthCm, 1000), 100, 20000),
+    heightCm: clamp(num(raw.heightCm, 700), 100, 20000),
+    opacity: clamp(num(raw.opacity, 0.6), 0.05, 1),
+    visible: raw.visible !== false,
+  };
+}
+
+export function normalizeProject(raw: unknown): Project | null {
+  if (!isRecord(raw)) return null;
+  const units: Units = raw.units === 'metric' ? 'metric' : 'imperial';
+  const areaUnit: AreaUnit = raw.areaUnit === 'm2' ? 'm2' : 'sqft';
+  const walls = (Array.isArray(raw.walls) ? raw.walls.slice(0, 600) : [])
+    .map(normalizeWall)
+    .filter((w): w is Wall => w !== null);
+  if (walls.length === 0) return null;
+  const wallIds = new Set(walls.map((w) => w.id));
+  const openings = (Array.isArray(raw.openings) ? raw.openings.slice(0, 600) : [])
+    .map((o) => normalizeOpening(o, wallIds))
+    .filter((o): o is Opening => o !== null);
+  const wallById = new Map(walls.map((w) => [w.id, w]));
+  for (const o of openings) {
+    const w = wallById.get(o.wallId)!;
+    const len = wallLength(w);
+    o.pos = clamp(o.pos, Math.min(o.width / 2, len / 2), Math.max(len - o.width / 2, len / 2));
+  }
+  const furniture = (Array.isArray(raw.furniture) ? raw.furniture.slice(0, 1500) : [])
+    .map(normalizeFurniture)
+    .filter((f): f is FurnitureItem => f !== null);
+
+  const validFloorIds = new Set(FLOORING_PRODUCTS.map((p) => p.id));
+  const storedRooms = (Array.isArray(raw.rooms) ? raw.rooms.slice(0, 300) : [])
+    .map((r) => normalizeRoom(r, validFloorIds))
+    .filter((r): r is Room => r !== null);
+  const rooms = reconcileRooms(storedRooms, detectRawRooms(walls));
+
+  const north = ((num(raw.north, 0) % 360) + 360) % 360;
+
+  return {
+    id: shortId(raw.id, 'project'),
+    name: text(raw.name, 'Untitled remodel', 120),
+    address: text(raw.address, '', 300),
+    units,
+    areaUnit,
+    north,
+    plan: normalizePlanImage(raw.plan),
+    walls,
+    openings,
+    furniture,
+    rooms,
+  };
+}
+
+export function createEmptyProject(name = 'Untitled remodel'): Project {
+  return {
+    id: uid('project'),
+    name,
+    address: '',
+    units: 'imperial',
+    areaUnit: 'sqft',
+    north: 0,
+    plan: null,
+    walls: [],
+    openings: [],
+    furniture: [],
+    rooms: [],
+  };
+}
+
+export function loadStoredProject(): Project | null {
+  try {
+    const raw = window.localStorage.getItem(STORAGE_KEY);
+    if (!raw) return null;
+    return normalizeProject(JSON.parse(raw));
+  } catch {
+    return null;
+  }
+}
+
+export function saveStoredProject(project: Project): void {
+  try {
+    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(project));
+  } catch {
+    // Browser storage can be full or blocked. The file export still works.
+  }
+}
+
+export function serializeDesign(project: Project): string {
+  return JSON.stringify(
+    {
+      format: 'plan3d',
+      version: 1,
+      app: 'Plan3D Remodel Studio',
+      saved: new Date().toISOString(),
+      project,
+    },
+    null,
+    2,
+  );
+}
+
+export function parseDesignFile(rawText: string): Project | null {
+  try {
+    const data: unknown = JSON.parse(rawText);
+    if (!isRecord(data) || data.format !== 'plan3d') return null;
+    return normalizeProject(data.project);
+  } catch {
+    return null;
+  }
+}
+
+export function downloadText(filename: string, content: string, mime = 'application/json'): void {
+  const blob = new Blob([content], { type: mime });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+}

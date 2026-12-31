@@ -1,1 +1,172 @@
-aW1wb3J0IHR5cGUgeyBPcGVuaW5nLCBPcGVuaW5nVHlwZSwgUHJvamVjdCwgV2FsbCB9IGZyb20gJy4uL3R5cGVzJzsKaW1wb3J0IHsgY3JlYXRlRnVybml0dXJlSXRlbSB9IGZyb20gJy4vY2F0YWxvZyc7CmltcG9ydCB7IG1ha2VPcGVuaW5nIH0gZnJvbSAnLi4vbGliL2dlb21ldHJ5JzsKaW1wb3J0IHsgZGV0ZWN0UmF3Um9vbXMgfSBmcm9tICcuLi9saWIvcm9vbXMnOwoKZnVuY3Rpb24gd2FsbCgKICBpZDogc3RyaW5nLAogIHgxOiBudW1iZXIsCiAgeTE6IG51bWJlciwKICB4MjogbnVtYmVyLAogIHkyOiBudW1iZXIsCiAgb3B0aW9uczogUGFydGlhbDxXYWxsPiA9IHt9LAopOiBXYWxsIHsKICByZXR1cm4gewogICAgaWQsCiAgICB4MSwKICAgIHkxLAogICAgeDIsCiAgICB5MiwKICAgIHRoaWNrbmVzczogMjAsCiAgICBoZWlnaHQ6IDI3MCwKICAgIGNvbG9yOiAnI0VGRTlERScsCiAgICBraW5kOiAnd2FsbCcsCiAgICAuLi5vcHRpb25zLAogIH07Cn0KCmZ1bmN0aW9uIG9wZW5pbmcoCiAgd2FsbElkOiBzdHJpbmcsCiAgdHlwZTogT3BlbmluZ1R5cGUsCiAgcG9zOiBudW1iZXIsCiAgb3ZlcnJpZGVzOiBQYXJ0aWFsPE9wZW5pbmc+ID0ge30sCik6IE9wZW5pbmcgewogIHJldHVybiBtYWtlT3BlbmluZyh3YWxsSWQsIHR5cGUsIHBvcywgb3ZlcnJpZGVzKTsKfQoKZnVuY3Rpb24gZigKICBpZDogc3RyaW5nLAogIGNhdGFsb2dJZDogc3RyaW5nLAogIHg6IG51bWJlciwKICB5OiBudW1iZXIsCiAgcm90YXRpb24gPSAwLAogIGV4dHJhOiB7IHdpZHRoPzogbnVtYmVyOyBkZXB0aD86IG51bWJlcjsgaGVpZ2h0PzogbnVtYmVyOyBjb2xvcj86IHN0cmluZyB9ID0ge30sCikgewogIHJldHVybiBjcmVhdGVGdXJuaXR1cmVJdGVtKGNhdGFsb2dJZCwgeCwgeSwgcm90YXRpb24sIHsgaWQsIC4uLmV4dHJhIH0pOwp9CgpleHBvcnQgY29uc3QgREVNT19QUk9KRUNUX0lEID0gJ2RlbW8tbWFwbGUtc3RyZWV0JzsKCmV4cG9ydCBmdW5jdGlvbiBidWlsZERlbW9Qcm9qZWN0KCk6IFByb2plY3QgewogIGNvbnN0IHdhbGxzOiBXYWxsW10gPSBbCiAgICAvLyBPdXRlciBzaGVsbAogICAgd2FsbCgndy10b3AnLCAwLCAwLCAxNTAwLCAwKSwKICAgIHdhbGwoJ3ctcmlnaHQnLCAxNTAwLCAwLCAxNTAwLCAxMDAwKSwKICAgIHdhbGwoJ3ctYm90dG9tJywgMTUwMCwgMTAwMCwgMCwgMTAwMCksCiAgICB3YWxsKCd3LWxlZnQnLCAwLCAxMDAwLCAwLCAwKSwKICAgIC8vIEludGVyaW9yIHBhcnRpdGlvbnMKICAgIHdhbGwoJ3ctbWlkLWgnLCAwLCA1NjAsIDkwMCwgNTYwLCB7IHRoaWNrbmVzczogMTQsIGNvbG9yOiAnI0Q2RTBENycgfSksCiAgICB3YWxsKCd3LW1pZC12JywgOTAwLCAwLCA5MDAsIDEwMDAsIHsgdGhpY2tuZXNzOiAxNCB9KSwKICAgIHdhbGwoJ3ctaGFsbC12JywgMTA4MCwgMCwgMTA4MCwgMTAwMCwgeyB0aGlja25lc3M6IDE0IH0pLAogICAgd2FsbCgndy1iYXRoLXRvcCcsIDEwODAsIDUwMCwgMTUwMCwgNTAwLCB7IHRoaWNrbmVzczogMTQgfSksCiAgICB3YWxsKCd3LWJhdGgtYm90dG9tJywgMTA4MCwgNzUwLCAxNTAwLCA3NTAsIHsgdGhpY2tuZXNzOiAxNCB9KSwKICBdOwoKICBjb25zdCBvcGVuaW5nczogT3BlbmluZ1tdID0gWwogICAgLy8gVG9wIGV4dGVyaW9yIHdhbGw6IGxpdmluZyBhbmQgcHJpbWFyeSBiZWRyb29tIHdpbmRvd3MKICAgIG9wZW5pbmcoJ3ctdG9wJywgJ3dpbmRvdycsIDI1MCwgeyB3aWR0aDogMTYwLCBoZWlnaHQ6IDEzNSwgc2lsbDogODUgfSksCiAgICBvcGVuaW5nKCd3LXRvcCcsICd3aW5kb3cnLCA2NTAsIHsgd2lkdGg6IDE0MCwgaGVpZ2h0OiAxMzUsIHNpbGw6IDg1IH0pLAogICAgb3BlbmluZygndy10b3AnLCAnd2luZG93JywgMTMwMCwgeyB3aWR0aDogMTUwLCBoZWlnaHQ6IDEzNSwgc2lsbDogODUgfSksCiAgICAvLyBSaWdodCBleHRlcmlvciB3YWxsCiAgICBvcGVuaW5nKCd3LXJpZ2h0JywgJ3dpbmRvdycsIDI1MCwgeyB3aWR0aDogMTgwLCBoZWlnaHQ6IDEzNSwgc2lsbDogODUgfSksCiAgICBvcGVuaW5nKCd3LXJpZ2h0JywgJ3dpbmRvdycsIDY0MCwgeyB3aWR0aDogOTAsIGhlaWdodDogODAsIHNpbGw6IDEyMCB9KSwKICAgIC8vIEJvdHRvbSBleHRlcmlvciB3YWxsIChydW5zIHJpZ2h0IHRvIGxlZnQpCiAgICBvcGVuaW5nKCd3LWJvdHRvbScsICd3aW5kb3cnLCAyMDAsIHsgd2lkdGg6IDE0MCwgaGVpZ2h0OiAxMjUsIHNpbGw6IDk1IH0pLAogICAgb3BlbmluZygndy1ib3R0b20nLCAnd2luZG93JywgMTAwMCwgeyB3aWR0aDogMTgwLCBoZWlnaHQ6IDEyNSwgc2lsbDogOTUgfSksCiAgICAvLyBMZWZ0IGV4dGVyaW9yIHdhbGwgKHJ1bnMgYm90dG9tIHRvIHRvcCkKICAgIG9wZW5pbmcoJ3ctbGVmdCcsICd3aW5kb3cnLCAyNDAsIHsgd2lkdGg6IDE0MCwgaGVpZ2h0OiAxMjUsIHNpbGw6IDkwIH0pLAogICAgb3BlbmluZygndy1sZWZ0JywgJ2Rvb3InLCA3MjAsIHsgd2lkdGg6IDEwMCwgaGVpZ2h0OiAyMTUsIGhpbmdlRmxpcDogZmFsc2UsIHN3aW5nRmxpcDogZmFsc2UgfSksCiAgICAvLyBMaXZpbmcgLyBraXRjaGVuIGFuZCBkaW5pbmcgd2lkZSBjYXNlZCBvcGVuaW5nCiAgICBvcGVuaW5nKCd3LW1pZC1oJywgJ29wZW5pbmcnLCA0NTAsIHsgd2lkdGg6IDIyMCwgaGVpZ2h0OiAyMzUgfSksCiAgICAvLyBIYWxsIHRvIGxpdmluZyBhbmQga2l0Y2hlbgogICAgb3BlbmluZygndy1taWQtdicsICdvcGVuaW5nJywgMjgwLCB7IHdpZHRoOiAxNTAsIGhlaWdodDogMjM1IH0pLAogICAgb3BlbmluZygndy1taWQtdicsICdkb29yJywgNzgwLCB7IHdpZHRoOiA5MCwgaGVpZ2h0OiAyMTAsIHN3aW5nRmxpcDogZmFsc2UgfSksCiAgICAvLyBIYWxsIHRvIGJlZHJvb21zIGFuZCBiYXRoCiAgICBvcGVuaW5nKCd3LWhhbGwtdicsICdkb29yJywgMjMwLCB7IHdpZHRoOiA5MCwgaGVpZ2h0OiAyMTAsIGhpbmdlRmxpcDogdHJ1ZSwgc3dpbmdGbGlwOiB0cnVlIH0pLAogICAgb3BlbmluZygndy1oYWxsLXYnLCAnZG9vcicsIDYyMCwgeyB3aWR0aDogODAsIGhlaWdodDogMjEwLCBoaW5nZUZsaXA6IGZhbHNlLCBzd2luZ0ZsaXA6IHRydWUgfSksCiAgICBvcGVuaW5nKCd3LWhhbGwtdicsICdkb29yJywgODcwLCB7IHdpZHRoOiA4NSwgaGVpZ2h0OiAyMTAsIGhpbmdlRmxpcDogdHJ1ZSwgc3dpbmdGbGlwOiB0cnVlIH0pLAogIF07CgogIGNvbnN0IGZ1cm5pdHVyZSA9IFsKICAgIC8vIExpdmluZyByb29tCiAgICBmKCdmLXJ1Zy1saXZpbmcnLCAncnVnJywgMzAwLCAyOTIsIDAsIHsgd2lkdGg6IDMyMCwgZGVwdGg6IDIzMCwgY29sb3I6ICcjRDhDOEI2JyB9KSwKICAgIGYoJ2Ytc29mYScsICdzb2ZhLTNzZWF0JywgMjEwLCAxNTAsIDAsIHsgY29sb3I6ICcjOEI5QThFJyB9KSwKICAgIGYoJ2YtY29mZmVlLXRhYmxlJywgJ2NvZmZlZS10YWJsZS1yb3VuZCcsIDI4MCwgMjkwLCAwLCB7IGNvbG9yOiAnI0I1OEE1RScgfSksCiAgICBmKCdmLWFybWNoYWlyJywgJ2FybWNoYWlyJywgODQsIDM0NSwgOTAsIHsgY29sb3I6ICcjRDk4QTYzJyB9KSwKICAgIGYoJ2YtdHYtY29uc29sZScsICdtZWRpYS1jb25zb2xlJywgNjgwLCA1MDYsIDE4MCwgeyBjb2xvcjogJyM4QjZBNEUnIH0pLAogICAgZignZi1wbGFudC1saXZpbmcnLCAncGxhbnQtbGFyZ2UnLCA4MzQsIDkyLCAwKSwKICAgIGYoJ2YtZmxvb3ItbGFtcCcsICdmbG9vci1sYW1wJywgMzg4LCAxMTAsIDApLAogICAgLy8gS2l0Y2hlbiBhbmQgZGluaW5nCiAgICBmKCdmLWNvdW50ZXInLCAna2l0Y2hlbi1ydW4nLCA1MDAsIDk1MCwgMTgwLCB7IGNvbG9yOiAnIzhCOUE4RScgfSksCiAgICBmKCdmLWZyaWRnZScsICdmcmlkZ2UnLCA4MDAsIDkzNSwgMTgwLCB7IGNvbG9yOiAnI0M5Q0REMCcgfSksCiAgICBmKCdmLWlzbGFuZCcsICdraXRjaGVuLWlzbGFuZCcsIDQ4MCwgNzgwLCAwLCB7IGNvbG9yOiAnIzVFN0Y4QycgfSksCiAgICBmKCdmLXNpZGVib2FyZCcsICdzaWRlYm9hcmQnLCA3MjAsIDU5OCwgMCwgeyBjb2xvcjogJyNBOTgyNUUnIH0pLAogICAgZignZi1kaW5pbmctdGFibGUnLCAnZGluaW5nLXRhYmxlJywgMTgwLCA3NjAsIDAsIHsgY29sb3I6ICcjQTk4MjVFJyB9KSwKICAgIGYoJ2YtY2hhaXItbjEnLCAnZGluaW5nLWNoYWlyJywgMTM1LCA2NTgsIDAsIHsgY29sb3I6ICcjOEI2QTRFJyB9KSwKICAgIGYoJ2YtY2hhaXItbjInLCAnZGluaW5nLWNoYWlyJywgMjI1LCA2NTgsIDAsIHsgY29sb3I6ICcjOEI2QTRFJyB9KSwKICAgIGYoJ2YtY2hhaXItczEnLCAnZGluaW5nLWNoYWlyJywgMTM1LCA4NjIsIDE4MCwgeyBjb2xvcjogJyM4QjZBNEUnIH0pLAogICAgZignZi1jaGFpci1zMicsICdkaW5pbmctY2hhaXInLCAyMjUsIDg2MiwgMTgwLCB7IGNvbG9yOiAnIzhCNkE0RScgfSksCiAgICBmKCdmLWNoYWlyLXcnLCAnZGluaW5nLWNoYWlyJywgNDYsIDc2MCwgOTAsIHsgY29sb3I6ICcjOEI2QTRFJyB9KSwKICAgIGYoJ2YtY2hhaXItZScsICdkaW5pbmctY2hhaXInLCAzMTQsIDc2MCwgMjcwLCB7IGNvbG9yOiAnIzhCNkE0RScgfSksCiAgICBmKCdmLXBsYW50LWtpdGNoZW4nLCAncGxhbnQtc21hbGwnLCA4NTIsIDYwNCwgMCksCiAgICAvLyBIYWxsd2F5CiAgICBmKCdmLXJ1bm5lcicsICdydW5uZXInLCA5OTAsIDUyMCwgOTAsIHsgY29sb3I6ICcjQjg2NTQ1JyB9KSwKICAgIGYoJ2YtcGxhbnQtaGFsbCcsICdwbGFudC1zbWFsbCcsIDk1MiwgNzIsIDApLAogICAgLy8gUHJpbWFyeSBiZWRyb29tCiAgICBmKCdmLWJlZC1wcmltYXJ5JywgJ2JlZC1xdWVlbicsIDEyOTAsIDE0MCwgMCwgeyBjb2xvcjogJyNFNEQ3QzMnIH0pLAogICAgZignZi1uaWdodHN0YW5kLWwnLCAnbmlnaHRzdGFuZCcsIDExNjAsIDU4LCAwLCB7IGNvbG9yOiAnI0E5ODI1RScgfSksCiAgICBmKCdmLW5pZ2h0c3RhbmQtcicsICduaWdodHN0YW5kJywgMTQyMiwgNTgsIDAsIHsgY29sb3I6ICcjQTk4MjVFJyB9KSwKICAgIGYoJ2YtZHJlc3NlcicsICdkcmVzc2VyJywgMTQ2MiwgMzY1LCA5MCwgeyBjb2xvcjogJyNBOTgyNUUnIH0pLAogICAgZignZi1wbGFudC1wcmltYXJ5JywgJ3BsYW50LXNtYWxsJywgMTEyOCwgNDQwLCAwKSwKICAgIC8vIEJhdGhyb29tCiAgICBmKCdmLXZhbml0eScsICd2YW5pdHknLCAxMTUwLCA1NDAsIDAsIHsgY29sb3I6ICcjRTREN0MzJyB9KSwKICAgIGYoJ2Ytc2hvd2VyJywgJ3Nob3dlcicsIDEyNDgsIDU1NywgMCwgeyBjb2xvcjogJyNFNEQ3QzMnIH0pLAogICAgZignZi10b2lsZXQnLCAndG9pbGV0JywgMTE0MCwgNzAwLCAxODAsIHsgY29sb3I6ICcjRjdGNUYwJyB9KSwKICAgIGYoJ2YtYmF0aHR1YicsICdiYXRodHViJywgMTM2OCwgNzAwLCAwLCB7IGNvbG9yOiAnI0Y3RjVGMCcgfSksCiAgICAvLyBHdWVzdCBiZWRyb29tCiAgICBmKCdmLWJlZC1ndWVzdCcsICdiZWQtdHdpbicsIDEyNjAsIDg3NSwgMCwgeyBjb2xvcjogJyM4RkE2QjInIH0pLAogICAgZignZi1uaWdodHN0YW5kLWd1ZXN0JywgJ25pZ2h0c3RhbmQnLCAxMzYwLCA3OTAsIDAsIHsgY29sb3I6ICcjQTk4MjVFJyB9KSwKICBdOwoKICBjb25zdCByYXdSb29tcyA9IGRldGVjdFJhd1Jvb21zKHdhbGxzKTsKICBjb25zdCB0YXJnZXRzOiB7IGF0OiB7IHg6IG51bWJlcjsgeTogbnVtYmVyIH07IG5hbWU6IHN0cmluZzsgZmxvb3JpbmdJZDogc3RyaW5nOyBpZDogc3RyaW5nIH1bXSA9IFsKICAgIHsgYXQ6IHsgeDogNDUwLCB5OiAyODAgfSwgbmFtZTogJ0xpdmluZyBSb29tJywgZmxvb3JpbmdJZDogJ2hhcmR3b29kLW9hay1uYXR1cmFsJywgaWQ6ICdyb29tLWxpdmluZycgfSwKICAgIHsgYXQ6IHsgeDogNDUwLCB5OiA3ODAgfSwgbmFtZTogJ0tpdGNoZW4gJiBEaW5pbmcnLCBmbG9vcmluZ0lkOiAndGlsZS13b29kLWxvb2snLCBpZDogJ3Jvb20ta2l0Y2hlbicgfSwKICAgIHsgYXQ6IHsgeDogOTkwLCB5OiA1MDAgfSwgbmFtZTogJ0hhbGx3YXknLCBmbG9vcmluZ0lkOiAndGlsZS13b29kLWxvb2snLCBpZDogJ3Jvb20taGFsbCcgfSwKICAgIHsgYXQ6IHsgeDogMTI5MCwgeTogMjUwIH0sIG5hbWU6ICdQcmltYXJ5IEJlZHJvb20nLCBmbG9vcmluZ0lkOiAnY2FycGV0LXNvZnQtdGF1cGUnLCBpZDogJ3Jvb20tcHJpbWFyeScgfSwKICAgIHsgYXQ6IHsgeDogMTI5MCwgeTogNjI1IH0sIG5hbWU6ICdCYXRocm9vbScsIGZsb29yaW5nSWQ6ICd0aWxlLWNhc3RsZS1ncmF5JywgaWQ6ICdyb29tLWJhdGgnIH0sCiAgICB7IGF0OiB7IHg6IDEyOTAsIHk6IDg3NSB9LCBuYW1lOiAnR3Vlc3QgQmVkcm9vbScsIGZsb29yaW5nSWQ6ICdjYXJwZXQtdGlsZS1ncmVpZ2UnLCBpZDogJ3Jvb20tZ3Vlc3QnIH0sCiAgXTsKCiAgY29uc3Qgcm9vbXMgPSByYXdSb29tcy5tYXAoKHJhdykgPT4gewogICAgbGV0IGJlc3QgPSB0YXJnZXRzWzBdOwogICAgbGV0IGJlc3REaXN0ID0gSW5maW5pdHk7CiAgICBmb3IgKGNvbnN0IHQgb2YgdGFyZ2V0cykgewogICAgICBjb25zdCBkID0gTWF0aC5oeXBvdChyYXcuY2VudHJvaWQueCAtIHQuYXQueCwgcmF3LmNlbnRyb2lkLnkgLSB0LmF0LnkpOwogICAgICBpZiAoZCA8IGJlc3REaXN0KSB7CiAgICAgICAgYmVzdERpc3QgPSBkOwogICAgICAgIGJlc3QgPSB0OwogICAgICB9CiAgICB9CiAgICByZXR1cm4gewogICAgICAuLi5yYXcsCiAgICAgIGlkOiBiZXN0LmlkLAogICAgICBuYW1lOiBiZXN0Lm5hbWUsCiAgICAgIGZsb29yaW5nSWQ6IGJlc3QuZmxvb3JpbmdJZCwKICAgIH07CiAgfSk7CgogIHJldHVybiB7CiAgICBpZDogREVNT19QUk9KRUNUX0lELAogICAgbmFtZTogJ01hcGxlIFN0cmVldCBSZW1vZGVsJywKICAgIGFkZHJlc3M6ICc0MTggTWFwbGUgU3RyZWV0LCBCcm9va2ZpZWxkJywKICAgIHVuaXRzOiAnaW1wZXJpYWwnLAogICAgYXJlYVVuaXQ6ICdzcWZ0JywKICAgIG5vcnRoOiAwLAogICAgcGxhbjogbnVsbCwKICAgIHdhbGxzLAogICAgb3BlbmluZ3MsCiAgICBmdXJuaXR1cmUsCiAgICByb29tcywKICB9Owp9Cg==
+import type { Opening, OpeningType, Project, Wall } from '../types';
+import { createFurnitureItem } from './catalog';
+import { makeOpening } from '../lib/geometry';
+import { detectRawRooms } from '../lib/rooms';
+
+function wall(
+  id: string,
+  x1: number,
+  y1: number,
+  x2: number,
+  y2: number,
+  options: Partial<Wall> = {},
+): Wall {
+  return {
+    id,
+    x1,
+    y1,
+    x2,
+    y2,
+    thickness: 20,
+    height: 270,
+    color: '#EFE9DE',
+    kind: 'wall',
+    ...options,
+  };
+}
+
+function opening(
+  wallId: string,
+  type: OpeningType,
+  pos: number,
+  overrides: Partial<Opening> = {},
+): Opening {
+  return makeOpening(wallId, type, pos, overrides);
+}
+
+function f(
+  id: string,
+  catalogId: string,
+  x: number,
+  y: number,
+  rotation = 0,
+  extra: { width?: number; depth?: number; height?: number; color?: string } = {},
+) {
+  return createFurnitureItem(catalogId, x, y, rotation, { id, ...extra });
+}
+
+export const DEMO_PROJECT_ID = 'demo-maple-street';
+
+export function buildDemoProject(): Project {
+  const walls: Wall[] = [
+    // Outer shell
+    wall('w-top', 0, 0, 1500, 0),
+    wall('w-right', 1500, 0, 1500, 1000),
+    wall('w-bottom', 1500, 1000, 0, 1000),
+    wall('w-left', 0, 1000, 0, 0),
+    // Interior partitions
+    wall('w-mid-h', 0, 560, 900, 560, { thickness: 14, color: '#D6E0D7' }),
+    wall('w-mid-v', 900, 0, 900, 1000, { thickness: 14 }),
+    wall('w-hall-v', 1080, 0, 1080, 1000, { thickness: 14 }),
+    wall('w-bath-top', 1080, 500, 1500, 500, { thickness: 14 }),
+    wall('w-bath-bottom', 1080, 750, 1500, 750, { thickness: 14 }),
+  ];
+
+  const openings: Opening[] = [
+    // Top exterior wall: living and primary bedroom windows
+    opening('w-top', 'window', 250, { width: 160, height: 135, sill: 85 }),
+    opening('w-top', 'window', 650, { width: 140, height: 135, sill: 85 }),
+    opening('w-top', 'window', 1300, { width: 150, height: 135, sill: 85 }),
+    // Right exterior wall
+    opening('w-right', 'window', 250, { width: 180, height: 135, sill: 85 }),
+    opening('w-right', 'window', 640, { width: 90, height: 80, sill: 120 }),
+    // Bottom exterior wall (runs right to left)
+    opening('w-bottom', 'window', 200, { width: 140, height: 125, sill: 95 }),
+    opening('w-bottom', 'window', 1000, { width: 180, height: 125, sill: 95 }),
+    // Left exterior wall (runs bottom to top)
+    opening('w-left', 'window', 240, { width: 140, height: 125, sill: 90 }),
+    opening('w-left', 'door', 720, { width: 100, height: 215, hingeFlip: false, swingFlip: false }),
+    // Living / kitchen and dining wide cased opening
+    opening('w-mid-h', 'opening', 450, { width: 220, height: 235 }),
+    // Hall to living and kitchen
+    opening('w-mid-v', 'opening', 280, { width: 150, height: 235 }),
+    opening('w-mid-v', 'door', 780, { width: 90, height: 210, swingFlip: false }),
+    // Hall to bedrooms and bath
+    opening('w-hall-v', 'door', 230, { width: 90, height: 210, hingeFlip: true, swingFlip: true }),
+    opening('w-hall-v', 'door', 620, { width: 80, height: 210, hingeFlip: false, swingFlip: true }),
+    opening('w-hall-v', 'door', 870, { width: 85, height: 210, hingeFlip: true, swingFlip: true }),
+  ];
+
+  const furniture = [
+    // Living room
+    f('f-rug-living', 'rug', 300, 292, 0, { width: 320, depth: 230, color: '#D8C8B6' }),
+    f('f-sofa', 'sofa-3seat', 210, 150, 0, { color: '#8B9A8E' }),
+    f('f-coffee-table', 'coffee-table-round', 280, 290, 0, { color: '#B58A5E' }),
+    f('f-armchair', 'armchair', 84, 345, 90, { color: '#D98A63' }),
+    f('f-tv-console', 'media-console', 680, 506, 180, { color: '#8B6A4E' }),
+    f('f-plant-living', 'plant-large', 834, 92, 0),
+    f('f-floor-lamp', 'floor-lamp', 388, 110, 0),
+    // Kitchen and dining
+    f('f-counter', 'kitchen-run', 500, 950, 180, { color: '#8B9A8E' }),
+    f('f-fridge', 'fridge', 800, 935, 180, { color: '#C9CDD0' }),
+    f('f-island', 'kitchen-island', 480, 780, 0, { color: '#5E7F8C' }),
+    f('f-sideboard', 'sideboard', 720, 598, 0, { color: '#A9825E' }),
+    f('f-dining-table', 'dining-table', 180, 760, 0, { color: '#A9825E' }),
+    f('f-chair-n1', 'dining-chair', 135, 658, 0, { color: '#8B6A4E' }),
+    f('f-chair-n2', 'dining-chair', 225, 658, 0, { color: '#8B6A4E' }),
+    f('f-chair-s1', 'dining-chair', 135, 862, 180, { color: '#8B6A4E' }),
+    f('f-chair-s2', 'dining-chair', 225, 862, 180, { color: '#8B6A4E' }),
+    f('f-chair-w', 'dining-chair', 46, 760, 90, { color: '#8B6A4E' }),
+    f('f-chair-e', 'dining-chair', 314, 760, 270, { color: '#8B6A4E' }),
+    f('f-plant-kitchen', 'plant-small', 852, 604, 0),
+    // Hallway
+    f('f-runner', 'runner', 990, 520, 90, { color: '#B86545' }),
+    f('f-plant-hall', 'plant-small', 952, 72, 0),
+    // Primary bedroom
+    f('f-bed-primary', 'bed-queen', 1290, 140, 0, { color: '#E4D7C3' }),
+    f('f-nightstand-l', 'nightstand', 1160, 58, 0, { color: '#A9825E' }),
+    f('f-nightstand-r', 'nightstand', 1422, 58, 0, { color: '#A9825E' }),
+    f('f-dresser', 'dresser', 1462, 365, 90, { color: '#A9825E' }),
+    f('f-plant-primary', 'plant-small', 1128, 440, 0),
+    // Bathroom
+    f('f-vanity', 'vanity', 1150, 540, 0, { color: '#E4D7C3' }),
+    f('f-shower', 'shower', 1248, 557, 0, { color: '#E4D7C3' }),
+    f('f-toilet', 'toilet', 1140, 700, 180, { color: '#F7F5F0' }),
+    f('f-bathtub', 'bathtub', 1368, 700, 0, { color: '#F7F5F0' }),
+    // Guest bedroom
+    f('f-bed-guest', 'bed-twin', 1260, 875, 0, { color: '#8FA6B2' }),
+    f('f-nightstand-guest', 'nightstand', 1360, 790, 0, { color: '#A9825E' }),
+  ];
+
+  const rawRooms = detectRawRooms(walls);
+  const targets: { at: { x: number; y: number }; name: string; flooringId: string; id: string }[] = [
+    { at: { x: 450, y: 280 }, name: 'Living Room', flooringId: 'hardwood-oak-natural', id: 'room-living' },
+    { at: { x: 450, y: 780 }, name: 'Kitchen & Dining', flooringId: 'tile-wood-look', id: 'room-kitchen' },
+    { at: { x: 990, y: 500 }, name: 'Hallway', flooringId: 'tile-wood-look', id: 'room-hall' },
+    { at: { x: 1290, y: 250 }, name: 'Primary Bedroom', flooringId: 'carpet-soft-taupe', id: 'room-primary' },
+    { at: { x: 1290, y: 625 }, name: 'Bathroom', flooringId: 'tile-castle-gray', id: 'room-bath' },
+    { at: { x: 1290, y: 875 }, name: 'Guest Bedroom', flooringId: 'carpet-tile-greige', id: 'room-guest' },
+  ];
+
+  const rooms = rawRooms.map((raw) => {
+    let best = targets[0];
+    let bestDist = Infinity;
+    for (const t of targets) {
+      const d = Math.hypot(raw.centroid.x - t.at.x, raw.centroid.y - t.at.y);
+      if (d < bestDist) {
+        bestDist = d;
+        best = t;
+      }
+    }
+    return {
+      ...raw,
+      id: best.id,
+      name: best.name,
+      flooringId: best.flooringId,
+    };
+  });
+
+  return {
+    id: DEMO_PROJECT_ID,
+    name: 'Maple Street Remodel',
+    address: '418 Maple Street, Brookfield',
+    units: 'imperial',
+    areaUnit: 'sqft',
+    north: 0,
+    plan: null,
+    walls,
+    openings,
+    furniture,
+    rooms,
+  };
+}

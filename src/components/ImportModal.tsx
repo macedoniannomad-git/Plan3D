@@ -1,1 +1,500 @@
-aW1wb3J0IHsgdXNlQ2FsbGJhY2ssIHVzZUVmZmVjdCwgdXNlUmVmLCB1c2VTdGF0ZSB9IGZyb20gJ3JlYWN0JzsKaW1wb3J0IHsgQ2hlY2ssIEZpbGVJbWFnZSwgSW5mbywgU2NhbkxpbmUsIFVwbG9hZCwgWCB9IGZyb20gJ2x1Y2lkZS1yZWFjdCc7CmltcG9ydCB0eXBlIHsgQXJlYVVuaXQsIFByb2plY3QsIFVuaXRzIH0gZnJvbSAnLi4vdHlwZXMnOwppbXBvcnQgeyBwcmVwYXJlUGxhbkltYWdlLCBkZXRlY3RXYWxsc0Zyb21JbWFnZSwgbG9hZEltYWdlIH0gZnJvbSAnLi4vbGliL2RldGVjdCc7CmltcG9ydCB7IGlzRG9vckxpa2UsIGlzV2luZG93TGlrZSwgdWlkIH0gZnJvbSAnLi4vbGliL2dlb21ldHJ5JzsKaW1wb3J0IHsgZGV0ZWN0UmF3Um9vbXMsIHJlY29uY2lsZVJvb21zIH0gZnJvbSAnLi4vbGliL3Jvb21zJzsKaW1wb3J0IHsgY2xhbXAgfSBmcm9tICcuLi9saWIvZm9ybWF0JzsKaW1wb3J0IHsgTGVuZ3RoSW5wdXQgfSBmcm9tICcuL0xlbmd0aElucHV0JzsKCmludGVyZmFjZSBJbXBvcnRNb2RhbFByb3BzIHsKICBvcGVuOiBib29sZWFuOwogIG9uQ2xvc2U6ICgpID0+IHZvaWQ7CiAgb25Mb2FkUHJvamVjdDogKHByb2plY3Q6IFByb2plY3QsIG1lc3NhZ2U6IHN0cmluZykgPT4gdm9pZDsKICBvbkxvYWREZW1vOiAoKSA9PiB2b2lkOwogIG9uU3RhcnRCbGFuazogKCkgPT4gdm9pZDsKfQoKY29uc3QgTk9SVEhfT1BUSU9OUyA9IFsKICB7IHZhbHVlOiAwLCBsYWJlbDogJ1RvcCBpcyBOb3J0aCcgfSwKICB7IHZhbHVlOiA0NSwgbGFiZWw6ICdUb3AgaXMgTm9ydGgtRWFzdCcgfSwKICB7IHZhbHVlOiA5MCwgbGFiZWw6ICdUb3AgaXMgRWFzdCcgfSwKICB7IHZhbHVlOiAxMzUsIGxhYmVsOiAnVG9wIGlzIFNvdXRoLUVhc3QnIH0sCiAgeyB2YWx1ZTogMTgwLCBsYWJlbDogJ1RvcCBpcyBTb3V0aCcgfSwKICB7IHZhbHVlOiAyMjUsIGxhYmVsOiAnVG9wIGlzIFNvdXRoLVdlc3QnIH0sCiAgeyB2YWx1ZTogMjcwLCBsYWJlbDogJ1RvcCBpcyBXZXN0JyB9LAogIHsgdmFsdWU6IDMxNSwgbGFiZWw6ICdUb3AgaXMgTm9ydGgtV2VzdCcgfSwKXTsKCmZ1bmN0aW9uIFBsYW5Eb29kbGUoKSB7CiAgcmV0dXJuICgKICAgIDxzdmcgdmlld0JveD0iMCAwIDMwMCAxNjAiIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGFyaWEtaGlkZGVuPSJ0cnVlIj4KICAgICAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIxNjAiIGZpbGw9IiNmYmZhZjciIC8+CiAgICAgIDxnIHN0cm9rZT0iI2U3ZTJkOCIgc3Ryb2tlV2lkdGg9IjEiPgogICAgICAgIHtBcnJheS5mcm9tKHsgbGVuZ3RoOiAxMSB9KS5tYXAoKF8sIGkpID0+ICgKICAgICAgICAgIDxsaW5lIGtleT17YHYke2l9YH0geDE9ezIwICsgaSAqIDI2fSB5MT0iMCIgeDI9ezIwICsgaSAqIDI2fSB5Mj0iMTYwIiAvPgogICAgICAgICkpfQogICAgICAgIHtBcnJheS5mcm9tKHsgbGVuZ3RoOiA2IH0pLm1hcCgoXywgaSkgPT4gKAogICAgICAgICAgPGxpbmUga2V5PXtgaCR7aX1gfSB4MT0iMCIgeTE9ezE2ICsgaSAqIDI2fSB4Mj0iMzAwIiB5Mj17MTYgKyBpICogMjZ9IC8+CiAgICAgICAgKSl9CiAgICAgIDwvZz4KICAgICAgey8qIG91dGVyIHNoZWxsICovfQogICAgICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiMyYjM2MzQiIHN0cm9rZUxpbmVjYXA9InNxdWFyZSI+CiAgICAgICAgPHJlY3QgeD0iNjIiIHk9IjM0IiB3aWR0aD0iMTc2IiBoZWlnaHQ9Ijk0IiBzdHJva2VXaWR0aD0iNiIgLz4KICAgICAgICA8bGluZSB4MT0iMTYwIiB5MT0iMzQiIHgyPSIxNjAiIHkyPSIxMjgiIHN0cm9rZVdpZHRoPSI0IiAvPgogICAgICAgIDxsaW5lIHgxPSI2MiIgeTE9IjgyIiB4Mj0iMTYwIiB5Mj0iODIiIHN0cm9rZVdpZHRoPSI0IiAvPgogICAgICAgIDxsaW5lIHgxPSIxNjAiIHkxPSI4MiIgeDI9IjIzOCIgeTI9IjgyIiBzdHJva2VXaWR0aD0iNCIgLz4KICAgICAgPC9nPgogICAgICB7Lyogd2luZG93ICsgZG9vciBtYXJrcyAqL30KICAgICAgPGcgc3Ryb2tlPSIjNGQ4YTk2IiBzdHJva2VXaWR0aD0iMyIgZmlsbD0iI2ZiZmFmNyI+CiAgICAgICAgPGxpbmUgeDE9Ijg2IiB5MT0iMzQiIHgyPSIxMTgiIHkyPSIzNCIgc3Ryb2tlV2lkdGg9IjgiIC8+CiAgICAgICAgPGxpbmUgeDE9IjE5NiIgeTE9IjM0IiB4Mj0iMjIwIiB5Mj0iMzQiIHN0cm9rZVdpZHRoPSI4IiAvPgogICAgICAgIDxsaW5lIHgxPSIyMzgiIHkxPSI5OCIgeDI9IjIzOCIgeTI9IjExOCIgc3Ryb2tlV2lkdGg9IjgiIC8+CiAgICAgIDwvZz4KICAgICAgPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGI2YTRlIiBzdHJva2VXaWR0aD0iMiI+CiAgICAgICAgPHBhdGggZD0iTTk4IDEyOCBMOTggMTA0IEExNCAxNCAwIDAgMSAxMTIgMTE4IiAvPgogICAgICAgIDxsaW5lIHgxPSI5OCIgeTE9IjEyOCIgeDI9IjExMiIgeTI9IjEyOCIgLz4KICAgICAgICA8cGF0aCBkPSJNMTg0IDgyIEwxODQgMTA0IEExNCAxNCAwIDAgMSAxOTggOTAiIC8+CiAgICAgIDwvZz4KICAgICAgey8qIG1pbmkgZnVybml0dXJlIGJsb2NrcyAqL30KICAgICAgPGcgZmlsbD0iI2U2ZGZkMyIgc3Ryb2tlPSIjYzljMGIwIiBzdHJva2VXaWR0aD0iMSI+CiAgICAgICAgPHJlY3QgeD0iNzYiIHk9IjUyIiB3aWR0aD0iNDIiIGhlaWdodD0iMjAiIHJ4PSI0IiAvPgogICAgICAgIDxyZWN0IHg9Ijg4IiB5PSI5MiIgd2lkdGg9IjI4IiBoZWlnaHQ9IjI0IiByeD0iNCIgLz4KICAgICAgICA8cmVjdCB4PSIxODAiIHk9IjQ4IiB3aWR0aD0iNDYiIGhlaWdodD0iMjQiIHJ4PSI0IiAvPgogICAgICAgIDxyZWN0IHg9IjE3OCIgeT0iOTQiIHdpZHRoPSIzNiIgaGVpZ2h0PSIyNCIgcng9IjQiIC8+CiAgICAgIDwvZz4KICAgICAgey8qIGRldGVjdGlvbiBtYXJrZXJzICovfQogICAgICA8ZyBmaWxsPSIjZTM2YTNhIj4KICAgICAgICA8Y2lyY2xlIGN4PSIxMDIiIGN5PSIzNCIgcj0iNCIgLz4KICAgICAgICA8Y2lyY2xlIGN4PSIyMDgiIGN5PSIzNCIgcj0iNCIgLz4KICAgICAgICA8Y2lyY2xlIGN4PSIyMzgiIGN5PSIxMDgiIHI9IjQiIC8+CiAgICAgICAgPGNpcmNsZSBjeD0iMTkxIiBjeT0iODIiIHI9IjQiIC8+CiAgICAgIDwvZz4KICAgIDwvc3ZnPgogICk7Cn0KCmV4cG9ydCBmdW5jdGlvbiBJbXBvcnRNb2RhbCh7IG9wZW4sIG9uQ2xvc2UsIG9uTG9hZFByb2plY3QsIG9uTG9hZERlbW8sIG9uU3RhcnRCbGFuayB9OiBJbXBvcnRNb2RhbFByb3BzKSB7CiAgY29uc3QgW2ZpbGUsIHNldEZpbGVdID0gdXNlU3RhdGU8RmlsZSB8IG51bGw+KG51bGwpOwogIGNvbnN0IFtwcmV2aWV3VXJsLCBzZXRQcmV2aWV3VXJsXSA9IHVzZVN0YXRlPHN0cmluZyB8IG51bGw+KG51bGwpOwogIGNvbnN0IFtwcmV2aWV3U2l6ZSwgc2V0UHJldmlld1NpemVdID0gdXNlU3RhdGU8eyB3OiBudW1iZXI7IGg6IG51bWJlciB9IHwgbnVsbD4obnVsbCk7CiAgY29uc3QgW3Byb2plY3ROYW1lLCBzZXRQcm9qZWN0TmFtZV0gPSB1c2VTdGF0ZSgnTXkgcmVtb2RlbCcpOwogIGNvbnN0IFt1bml0cywgc2V0VW5pdHNdID0gdXNlU3RhdGU8VW5pdHM+KCdpbXBlcmlhbCcpOwogIGNvbnN0IFthcmVhVW5pdCwgc2V0QXJlYVVuaXRdID0gdXNlU3RhdGU8QXJlYVVuaXQ+KCdzcWZ0Jyk7CiAgY29uc3QgW3dpZHRoQ20sIHNldFdpZHRoQ21dID0gdXNlU3RhdGUoMTIxOS4yKTsKICBjb25zdCBbbm9ydGgsIHNldE5vcnRoXSA9IHVzZVN0YXRlKDApOwogIGNvbnN0IFthZGRyZXNzLCBzZXRBZGRyZXNzXSA9IHVzZVN0YXRlKCcnKTsKICBjb25zdCBbdGhyZXNob2xkLCBzZXRUaHJlc2hvbGRdID0gdXNlU3RhdGUoMTE1KTsKICBjb25zdCBbZGV0ZWN0LCBzZXREZXRlY3RdID0gdXNlU3RhdGUodHJ1ZSk7CiAgY29uc3QgW2J1c3ksIHNldEJ1c3ldID0gdXNlU3RhdGUoZmFsc2UpOwogIGNvbnN0IFtlcnJvciwgc2V0RXJyb3JdID0gdXNlU3RhdGUoJycpOwogIGNvbnN0IFtkcmFnZ2luZywgc2V0RHJhZ2dpbmddID0gdXNlU3RhdGUoZmFsc2UpOwogIGNvbnN0IGlucHV0UmVmID0gdXNlUmVmPEhUTUxJbnB1dEVsZW1lbnQ+KG51bGwpOwoKICBjb25zdCByZXNldCA9IHVzZUNhbGxiYWNrKCgpID0+IHsKICAgIHNldEZpbGUobnVsbCk7CiAgICBzZXRQcmV2aWV3VXJsKChwcmV2KSA9PiB7CiAgICAgIGlmIChwcmV2KSBVUkwucmV2b2tlT2JqZWN0VVJMKHByZXYpOwogICAgICByZXR1cm4gbnVsbDsKICAgIH0pOwogICAgc2V0UHJldmlld1NpemUobnVsbCk7CiAgICBzZXRQcm9qZWN0TmFtZSgnTXkgcmVtb2RlbCcpOwogICAgc2V0VW5pdHMoJ2ltcGVyaWFsJyk7CiAgICBzZXRBcmVhVW5pdCgnc3FmdCcpOwogICAgc2V0V2lkdGhDbSgxMjE5LjIpOwogICAgc2V0Tm9ydGgoMCk7CiAgICBzZXRBZGRyZXNzKCcnKTsKICAgIHNldFRocmVzaG9sZCgxMTUpOwogICAgc2V0RGV0ZWN0KHRydWUpOwogICAgc2V0QnVzeShmYWxzZSk7CiAgICBzZXRFcnJvcignJyk7CiAgICBzZXREcmFnZ2luZyhmYWxzZSk7CiAgfSwgW10pOwoKICB1c2VFZmZlY3QoKCkgPT4gewogICAgaWYgKG9wZW4pIHsKICAgICAgLy8gQWx3YXlzIHN0YXJ0IGF0IHRoZSBvbmJvYXJkaW5nIHN0ZXAgd2l0aCBhIGZyZXNoIGZpbGUgcGlja2VyLgogICAgICByZXNldCgpOwogICAgICByZXR1cm47CiAgICB9CiAgICBjb25zdCB0ID0gd2luZG93LnNldFRpbWVvdXQocmVzZXQsIDIwMCk7CiAgICByZXR1cm4gKCkgPT4gd2luZG93LmNsZWFyVGltZW91dCh0KTsKICB9LCBbb3BlbiwgcmVzZXRdKTsKCiAgdXNlRWZmZWN0KCgpID0+IHsKICAgIGlmICghb3BlbikgcmV0dXJuOwogICAgY29uc3Qgb25LZXkgPSAoZXZlbnQ6IEtleWJvYXJkRXZlbnQpID0+IHsKICAgICAgaWYgKGV2ZW50LmtleSA9PT0gJ0VzY2FwZScgJiYgIWJ1c3kpIG9uQ2xvc2UoKTsKICAgIH07CiAgICB3aW5kb3cuYWRkRXZlbnRMaXN0ZW5lcigna2V5ZG93bicsIG9uS2V5KTsKICAgIGNvbnN0IHByZXZpb3VzT3ZlcmZsb3cgPSBkb2N1bWVudC5ib2R5LnN0eWxlLm92ZXJmbG93OwogICAgZG9jdW1lbnQuYm9keS5zdHlsZS5vdmVyZmxvdyA9ICdoaWRkZW4nOwogICAgcmV0dXJuICgpID0+IHsKICAgICAgd2luZG93LnJlbW92ZUV2ZW50TGlzdGVuZXIoJ2tleWRvd24nLCBvbktleSk7CiAgICAgIGRvY3VtZW50LmJvZHkuc3R5bGUub3ZlcmZsb3cgPSBwcmV2aW91c092ZXJmbG93OwogICAgfTsKICB9LCBbb3BlbiwgYnVzeSwgb25DbG9zZV0pOwoKICBjb25zdCBhY2NlcHRGaWxlID0gKG5leHQ6IEZpbGUgfCB1bmRlZmluZWQgfCBudWxsKSA9PiB7CiAgICBpZiAoIW5leHQpIHJldHVybjsKICAgIGNvbnN0IG5hbWUgPSBuZXh0Lm5hbWUgfHwgJyc7CiAgICBjb25zdCB0eXBlID0gKG5leHQudHlwZSB8fCAnJykudG9Mb3dlckNhc2UoKTsKICAgIGlmICh0eXBlID09PSAnYXBwbGljYXRpb24vcGRmJyB8fCAvXC5wZGYkL2kudGVzdChuYW1lKSkgewogICAgICBzZXRFcnJvcignUERGIGZpbGVzIGNhbm5vdCBiZSB1c2VkIGhlcmUuIFNhdmUgdGhlIHBsYW4gcGFnZSBhcyBhIFBORyBvciBKUEcgaW1hZ2UsIHRoZW4gY2hvb3NlIGl0LicpOwogICAgICByZXR1cm47CiAgICB9CiAgICBpZiAodHlwZSA9PT0gJ2ltYWdlL2hlaWMnIHx8IHR5cGUgPT09ICdpbWFnZS9oZWlmJyB8fCAvXC4oaGVpY3xoZWlmKSQvaS50ZXN0KG5hbWUpKSB7CiAgICAgIHNldEVycm9yKCdIRUlDIHBob3RvcyBhcmUgbm90IHN1cHBvcnRlZCBpbiB0aGlzIGJyb3dzZXIuIEV4cG9ydCB0aGUgcGhvdG8gYXMgSlBHIG9yIFBORywgdGhlbiBjaG9vc2UgaXQuJyk7CiAgICAgIHJldHVybjsKICAgIH0KICAgIGNvbnN0IGltYWdlRXh0ZW5zaW9uID0gL1wuKHBuZ3xqcGU/Z3x3ZWJwfGdpZnxibXB8YXZpZnxzdmcpJC9pLnRlc3QobmFtZSk7CiAgICBpZiAoIXR5cGUuc3RhcnRzV2l0aCgnaW1hZ2UvJykgJiYgIWltYWdlRXh0ZW5zaW9uKSB7CiAgICAgIHNldEVycm9yKCdDaG9vc2UgYW4gaW1hZ2UgZmlsZTogUE5HLCBKUEcgb3IgV2ViUC4nKTsKICAgICAgcmV0dXJuOwogICAgfQogICAgaWYgKG5leHQuc2l6ZSA+IDI1ICogMTAyNCAqIDEwMjQpIHsKICAgICAgc2V0RXJyb3IoJ1RoYXQgaW1hZ2UgaXMgb3ZlciAyNSBNQi4gQ2hvb3NlIGEgc21hbGxlciBmaWxlLicpOwogICAgICByZXR1cm47CiAgICB9CiAgICBzZXRFcnJvcignJyk7CiAgICBzZXRGaWxlKG5leHQpOwogICAgY29uc3QgdXJsID0gVVJMLmNyZWF0ZU9iamVjdFVSTChuZXh0KTsKICAgIHNldFByZXZpZXdVcmwoKHByZXYpID0+IHsKICAgICAgaWYgKHByZXYpIFVSTC5yZXZva2VPYmplY3RVUkwocHJldik7CiAgICAgIHJldHVybiB1cmw7CiAgICB9KTsKICAgIGNvbnN0IGJhc2UgPSBuZXh0Lm5hbWUucmVwbGFjZSgvXC5bXi5dKyQvLCAnJykucmVwbGFjZSgvW18tXSsvZywgJyAnKS50cmltKCk7CiAgICBzZXRQcm9qZWN0TmFtZShiYXNlLmxlbmd0aCA+PSAyID8gYmFzZS5zbGljZSgwLCA4MCkgOiAnTXkgcmVtb2RlbCcpOwogICAgY29uc3QgaW1nID0gbmV3IEltYWdlKCk7CiAgICBpbWcub25sb2FkID0gKCkgPT4gc2V0UHJldmlld1NpemUoeyB3OiBpbWcubmF0dXJhbFdpZHRoLCBoOiBpbWcubmF0dXJhbEhlaWdodCB9KTsKICAgIGltZy5vbmVycm9yID0gKCkgPT4gewogICAgICBzZXRGaWxlKG51bGwpOwogICAgICBzZXRQcmV2aWV3VXJsKChwcmV2KSA9PiB7CiAgICAgICAgaWYgKHByZXYpIFVSTC5yZXZva2VPYmplY3RVUkwocHJldik7CiAgICAgICAgcmV0dXJuIG51bGw7CiAgICAgIH0pOwogICAgICBzZXRQcmV2aWV3U2l6ZShudWxsKTsKICAgICAgc2V0RXJyb3IoJ1RoaXMgZmlsZSBjb3VsZCBub3QgYmUgb3BlbmVkIGFzIGFuIGltYWdlLiBVc2UgUE5HLCBKUEcgb3IgV2ViUC4nKTsKICAgIH07CiAgICBpbWcuc3JjID0gdXJsOwogIH07CgogIGNvbnN0IGhhbmRsZUNvbmZpcm0gPSBhc3luYyAob3ZlcnJpZGVEZXRlY3Q/OiBib29sZWFuKSA9PiB7CiAgICBpZiAoIWZpbGUgfHwgYnVzeSkgcmV0dXJuOwogICAgY29uc3Qgc2hvdWxkRGV0ZWN0ID0gb3ZlcnJpZGVEZXRlY3QgPz8gZGV0ZWN0OwogICAgc2V0QnVzeSh0cnVlKTsKICAgIHNldEVycm9yKCcnKTsKICAgIHRyeSB7CiAgICAgIGNvbnN0IHByZXBhcmVkID0gYXdhaXQgcHJlcGFyZVBsYW5JbWFnZShmaWxlKTsKICAgICAgY29uc3QgaW1nID0gYXdhaXQgbG9hZEltYWdlKHByZXBhcmVkLmRhdGFVcmwpOwogICAgICBjb25zdCBhc3BlY3QgPSBpbWcubmF0dXJhbEhlaWdodCAvIE1hdGgubWF4KDEsIGltZy5uYXR1cmFsV2lkdGgpOwogICAgICBsZXQgd2FsbHM6IFByb2plY3RbJ3dhbGxzJ10gPSBbXTsKICAgICAgbGV0IG9wZW5pbmdzOiBQcm9qZWN0WydvcGVuaW5ncyddID0gW107CiAgICAgIGlmIChzaG91bGREZXRlY3QpIHsKICAgICAgICBjb25zdCBmb3VuZCA9IGRldGVjdFdhbGxzRnJvbUltYWdlKGltZywgd2lkdGhDbSwgdGhyZXNob2xkKTsKICAgICAgICB3YWxscyA9IGZvdW5kLndhbGxzOwogICAgICAgIG9wZW5pbmdzID0gZm91bmQub3BlbmluZ3M7CiAgICAgIH0KICAgICAgY29uc3QgcmF3Um9vbXMgPSBkZXRlY3RSYXdSb29tcyh3YWxscyk7CiAgICAgIGNvbnN0IHJvb21zID0gcmVjb25jaWxlUm9vbXMoW10sIHJhd1Jvb21zKTsKICAgICAgY29uc3QgcHJvamVjdDogUHJvamVjdCA9IHsKICAgICAgICBpZDogdWlkKCdwcm9qZWN0JyksCiAgICAgICAgbmFtZTogcHJvamVjdE5hbWUudHJpbSgpIHx8ICdNeSByZW1vZGVsJywKICAgICAgICBhZGRyZXNzOiBhZGRyZXNzLnRyaW0oKS5zbGljZSgwLCAyMDApLAogICAgICAgIHVuaXRzLAogICAgICAgIGFyZWFVbml0LAogICAgICAgIG5vcnRoLAogICAgICAgIHBsYW46IHsKICAgICAgICAgIHNyYzogcHJlcGFyZWQuZGF0YVVybCwKICAgICAgICAgIHdpZHRoQ20sCiAgICAgICAgICBoZWlnaHRDbTogd2lkdGhDbSAqIGFzcGVjdCwKICAgICAgICAgIG9wYWNpdHk6IDAuNjIsCiAgICAgICAgICB2aXNpYmxlOiB0cnVlLAogICAgICAgIH0sCiAgICAgICAgd2FsbHMsCiAgICAgICAgb3BlbmluZ3MsCiAgICAgICAgZnVybml0dXJlOiBbXSwKICAgICAgICByb29tcywKICAgICAgfTsKICAgICAgbGV0IG1lc3NhZ2U6IHN0cmluZzsKICAgICAgaWYgKHNob3VsZERldGVjdCAmJiB3YWxscy5sZW5ndGggPiAwKSB7CiAgICAgICAgY29uc3QgZG9vcnMgPSBvcGVuaW5ncy5maWx0ZXIoKG8pID0+IGlzRG9vckxpa2Uoby50eXBlKSkubGVuZ3RoOwogICAgICAgIGNvbnN0IHdpbmRvd3MgPSBvcGVuaW5ncy5maWx0ZXIoKG8pID0+IGlzV2luZG93TGlrZShvLnR5cGUpKS5sZW5ndGg7CiAgICAgICAgY29uc3QgcGFzc2FnZXMgPSBvcGVuaW5ncy5sZW5ndGggLSBkb29ycyAtIHdpbmRvd3M7CiAgICAgICAgbWVzc2FnZSA9IGBQbGFuIGltcG9ydGVkLiBGb3VuZCAke3dhbGxzLmxlbmd0aH0gd2FsbCBzZWdtZW50JHt3YWxscy5sZW5ndGggPT09IDEgPyAnJyA6ICdzJ30gYW5kICR7b3BlbmluZ3MubGVuZ3RofSBnYXAke29wZW5pbmdzLmxlbmd0aCA9PT0gMSA/ICcnIDogJ3MnfSAoJHtkb29yc30gZG9vciR7ZG9vcnMgPT09IDEgPyAnJyA6ICdzJ30sICR7d2luZG93c30gd2luZG93JHt3aW5kb3dzID09PSAxID8gJycgOiAncyd9LCAke3Bhc3NhZ2VzfSBwYXNzYWdlJHtwYXNzYWdlcyA9PT0gMSA/ICcnIDogJ3MnfSkuIFJldmlldyBhbmQgYWRqdXN0IGVhY2ggZ2FwLmA7CiAgICAgIH0gZWxzZSBpZiAoc2hvdWxkRGV0ZWN0KSB7CiAgICAgICAgbWVzc2FnZSA9ICdUaGUgcGxhbiBpcyBsb2FkZWQgYXMgYSB0cmFjaW5nIHVuZGVybGF5LiBBdXRvbWF0aWMgd2FsbHMgd2VyZSBub3QgY2xlYXIgZW5vdWdoLCBzbyB1c2UgV2FsbCB0byB0cmFjZSBvdmVyIGl0Lic7CiAgICAgIH0gZWxzZSB7CiAgICAgICAgbWVzc2FnZSA9ICdUaGUgcGxhbiBpcyBsb2FkZWQgYXMgYSB0cmFjaW5nIHVuZGVybGF5LiBVc2UgV2FsbCwgRG9vciBhbmQgV2luZG93IHRvb2xzIHRvIGRyYXcgb3ZlciBpdC4nOwogICAgICB9CiAgICAgIG9uTG9hZFByb2plY3QocHJvamVjdCwgbWVzc2FnZSk7CiAgICAgIG9uQ2xvc2UoKTsKICAgIH0gY2F0Y2ggKGVycikgewogICAgICBzZXRFcnJvcihlcnIgaW5zdGFuY2VvZiBFcnJvciA/IGVyci5tZXNzYWdlIDogJ1RoZSBwbGFuIGNvdWxkIG5vdCBiZSBpbXBvcnRlZC4gVHJ5IGEgZGlmZmVyZW50IGltYWdlLicpOwogICAgICBzZXRCdXN5KGZhbHNlKTsKICAgIH0KICB9OwoKICBpZiAoIW9wZW4pIHJldHVybiBudWxsOwoKICBjb25zdCBhc3BlY3RIZWlnaHRDbSA9IHdpZHRoQ20gKiAocHJldmlld1NpemUgPyBwcmV2aWV3U2l6ZS5oIC8gTWF0aC5tYXgoMSwgcHJldmlld1NpemUudykgOiAwLjcpOwoKICByZXR1cm4gKAogICAgPGRpdgogICAgICBjbGFzc05hbWU9Im1vZGFsLWJhY2tkcm9wIgogICAgICByb2xlPSJwcmVzZW50YXRpb24iCiAgICAgIG9uTW91c2VEb3duPXsoZXZlbnQpID0+IHsKICAgICAgICBpZiAoZXZlbnQudGFyZ2V0ID09PSBldmVudC5jdXJyZW50VGFyZ2V0ICYmICFidXN5KSBvbkNsb3NlKCk7CiAgICAgIH19CiAgICA+CiAgICAgIDxzZWN0aW9uIGNsYXNzTmFtZT0ibW9kYWwtY2FyZCIgcm9sZT0iZGlhbG9nIiBhcmlhLW1vZGFsPSJ0cnVlIiBhcmlhLWxhYmVsbGVkYnk9ImltcG9ydC10aXRsZSI+CiAgICAgICAgPGhlYWRlciBjbGFzc05hbWU9Im1vZGFsLWhlYWQiPgogICAgICAgICAgPGRpdj4KICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJleWVicm93Ij5GbG9vciBwbGFuIGltcG9ydDwvcD4KICAgICAgICAgICAgPGgyIGlkPSJpbXBvcnQtdGl0bGUiPlN0YXJ0IGZyb20gYSBwbGFuIHlvdSBhbHJlYWR5IGhhdmUuPC9oMj4KICAgICAgICAgICAgPHA+CiAgICAgICAgICAgICAgRHJvcCBpbiBhIGJ1aWxkZXIgcGxhbiwgYSBsaXN0aW5nIGltYWdlIG9yIGEgc2tldGNoLiBUaGUgcGljdHVyZSBzdGF5cyBpbiB0aGlzIGJyb3dzZXIuIE5vdGhpbmcgaXMgdXBsb2FkZWQuCiAgICAgICAgICAgIDwvcD4KICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIGNsYXNzTmFtZT0iaWNvbi1idXR0b24gbW9kYWwtY2xvc2UiIG9uQ2xpY2s9e29uQ2xvc2V9IGRpc2FibGVkPXtidXN5fSBhcmlhLWxhYmVsPSJDbG9zZSBpbXBvcnQiPgogICAgICAgICAgICA8WCBzaXplPXsxOH0gLz4KICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgIDwvaGVhZGVyPgoKICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibW9kYWwtYm9keSI+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iaW1wb3J0LWxlZnQiPgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibW9kYWwtYWx0Ij4KICAgICAgICAgICAgICA8c3Bhbj5ObyBwbGFuIGhhbmR5Pzwvc3Bhbj4KICAgICAgICAgICAgICA8YnV0dG9uCiAgICAgICAgICAgICAgICB0eXBlPSJidXR0b24iCiAgICAgICAgICAgICAgICBjbGFzc05hbWU9ImxpbmstYnV0dG9uIgogICAgICAgICAgICAgICAgb25DbGljaz17KCkgPT4gewogICAgICAgICAgICAgICAgICBvbkxvYWREZW1vKCk7CiAgICAgICAgICAgICAgICAgIG9uQ2xvc2UoKTsKICAgICAgICAgICAgICAgIH19CiAgICAgICAgICAgICAgICBkaXNhYmxlZD17YnVzeX0KICAgICAgICAgICAgICA+CiAgICAgICAgICAgICAgICBMb2FkIHRoZSBzYW1wbGUgcmVtb2RlbAogICAgICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgICAgIDxzcGFuPm9yPC9zcGFuPgogICAgICAgICAgICAgIDxidXR0b24KICAgICAgICAgICAgICAgIHR5cGU9ImJ1dHRvbiIKICAgICAgICAgICAgICAgIGNsYXNzTmFtZT0ibGluay1idXR0b24iCiAgICAgICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiB7CiAgICAgICAgICAgICAgICAgIG9uU3RhcnRCbGFuaygpOwogICAgICAgICAgICAgICAgICBvbkNsb3NlKCk7CiAgICAgICAgICAgICAgICB9fQogICAgICAgICAgICAgICAgZGlzYWJsZWQ9e2J1c3l9CiAgICAgICAgICAgICAgPgogICAgICAgICAgICAgICAgc3RhcnQgd2l0aCBhIGJsYW5rIHBsYW4KICAgICAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgICAgPC9kaXY+CgogICAgICAgICAgICB7IXByZXZpZXdVcmwgPyAoCiAgICAgICAgICAgICAgPGRpdgogICAgICAgICAgICAgICAgY2xhc3NOYW1lPXtgZHJvcC16b25lICR7ZHJhZ2dpbmcgPyAnaXMtZHJhZycgOiAnJ31gfQogICAgICAgICAgICAgICAgb25EcmFnT3Zlcj17KGV2ZW50KSA9PiB7CiAgICAgICAgICAgICAgICAgIGV2ZW50LnByZXZlbnREZWZhdWx0KCk7CiAgICAgICAgICAgICAgICAgIHNldERyYWdnaW5nKHRydWUpOwogICAgICAgICAgICAgICAgfX0KICAgICAgICAgICAgICAgIG9uRHJhZ0xlYXZlPXsoKSA9PiBzZXREcmFnZ2luZyhmYWxzZSl9CiAgICAgICAgICAgICAgICBvbkRyb3A9eyhldmVudCkgPT4gewogICAgICAgICAgICAgICAgICBldmVudC5wcmV2ZW50RGVmYXVsdCgpOwogICAgICAgICAgICAgICAgICBzZXREcmFnZ2luZyhmYWxzZSk7CiAgICAgICAgICAgICAgICAgIGFjY2VwdEZpbGUoZXZlbnQuZGF0YVRyYW5zZmVyLmZpbGVzPy5bMF0pOwogICAgICAgICAgICAgICAgfX0KICAgICAgICAgICAgICA+CiAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZHJvcC1hcnQiPgogICAgICAgICAgICAgICAgICA8UGxhbkRvb2RsZSAvPgogICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgICA8aDM+RHJvcCBhIGZsb29yIHBsYW4gaGVyZTwvaDM+CiAgICAgICAgICAgICAgICA8cD5QTkcsIEpQRyBvciBXZWJQLCB1cCB0byAyNSBNQi4gQSBjbGVhbiBwbGFuIHdpdGggZGFyayB3YWxscyB3b3JrcyBiZXN0LjwvcD4KICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJkcm9wLWFjdGlvbnMiPgogICAgICAgICAgICAgICAgICA8bGFiZWwgY2xhc3NOYW1lPSJidG4gYnRuLXByaW1hcnkiIGh0bWxGb3I9InBsYW4tZmlsZS1pbnB1dCI+CiAgICAgICAgICAgICAgICAgICAgPFVwbG9hZCBzaXplPXsxNX0gLz4KICAgICAgICAgICAgICAgICAgICBDaG9vc2UgaW1hZ2UKICAgICAgICAgICAgICAgICAgPC9sYWJlbD4KICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICAge2Vycm9yICYmICgKICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImltcG9ydC1lcnJvciBpbXBvcnQtZXJyb3ItaW5saW5lIiByb2xlPSJhbGVydCI+CiAgICAgICAgICAgICAgICAgICAge2Vycm9yfQogICAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICAgICl9CiAgICAgICAgICAgICAgICA8aW5wdXQKICAgICAgICAgICAgICAgICAgcmVmPXtpbnB1dFJlZn0KICAgICAgICAgICAgICAgICAgdHlwZT0iZmlsZSIKICAgICAgICAgICAgICAgICAgYWNjZXB0PSJpbWFnZS9wbmcsaW1hZ2UvanBlZyxpbWFnZS93ZWJwLGltYWdlLyoiCiAgICAgICAgICAgICAgICAgIGhpZGRlbgogICAgICAgICAgICAgICAgICAgIGlkPSJwbGFuLWZpbGUtaW5wdXQiCiAgICAgICAgICAgICAgICAgICAgb25DaGFuZ2U9eyhldmVudCkgPT4gewogICAgICAgICAgICAgICAgICAgIGFjY2VwdEZpbGUoZXZlbnQudGFyZ2V0LmZpbGVzPy5bMF0pOwogICAgICAgICAgICAgICAgICAgIGV2ZW50LnRhcmdldC52YWx1ZSA9ICcnOwogICAgICAgICAgICAgICAgICB9fQogICAgICAgICAgICAgICAgLz4KICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgKSA6ICgKICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iaW1wb3J0LXByZXZpZXciPgogICAgICAgICAgICAgICAgPGltZyBzcmM9e3ByZXZpZXdVcmx9IGFsdD0iU2VsZWN0ZWQgZmxvb3IgcGxhbiBwcmV2aWV3IiAvPgogICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImltcG9ydC1wcmV2aWV3LW1ldGEiPgogICAgICAgICAgICAgICAgICA8c3Ryb25nPgogICAgICAgICAgICAgICAgICAgIDxGaWxlSW1hZ2Ugc2l6ZT17MTN9IHN0eWxlPXt7IHZlcnRpY2FsQWxpZ246ICctMnB4JywgbWFyZ2luUmlnaHQ6IDUgfX0gLz4KICAgICAgICAgICAgICAgICAgICB7ZmlsZT8ubmFtZX0KICAgICAgICAgICAgICAgICAgPC9zdHJvbmc+CiAgICAgICAgICAgICAgICAgIDxsYWJlbCBjbGFzc05hbWU9InRleHQtYnV0dG9uIiBodG1sRm9yPSJwbGFuLWZpbGUtaW5wdXQiPgogICAgICAgICAgICAgICAgICAgIFJlcGxhY2UgaW1hZ2UKICAgICAgICAgICAgICAgICAgPC9sYWJlbD4KICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICAge2Vycm9yICYmICgKICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImltcG9ydC1lcnJvciBpbXBvcnQtZXJyb3ItaW5saW5lIiByb2xlPSJhbGVydCI+CiAgICAgICAgICAgICAgICAgICAge2Vycm9yfQogICAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICAgICl9CiAgICAgICAgICAgICAgICA8aW5wdXQKICAgICAgICAgICAgICAgICAgcmVmPXtpbnB1dFJlZn0KICAgICAgICAgICAgICAgICAgdHlwZT0iZmlsZSIKICAgICAgICAgICAgICAgICAgYWNjZXB0PSJpbWFnZS9wbmcsaW1hZ2UvanBlZyxpbWFnZS93ZWJwLGltYWdlLyoiCiAgICAgICAgICAgICAgICAgIGhpZGRlbgogICAgICAgICAgICAgICAgICAgIGlkPSJwbGFuLWZpbGUtaW5wdXQiCiAgICAgICAgICAgICAgICAgICAgb25DaGFuZ2U9eyhldmVudCkgPT4gewogICAgICAgICAgICAgICAgICAgIGFjY2VwdEZpbGUoZXZlbnQudGFyZ2V0LmZpbGVzPy5bMF0pOwogICAgICAgICAgICAgICAgICAgIGV2ZW50LnRhcmdldC52YWx1ZSA9ICcnOwogICAgICAgICAgICAgICAgICB9fQogICAgICAgICAgICAgICAgLz4KICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgKX0KCiAgICAgICAgICA8L2Rpdj4KCiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT17YGltcG9ydC1zZXR0aW5ncyAke2ZpbGUgPyAnJyA6ICdpcy1pZGxlJ31gfT4KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9InNldHRpbmdzLXRpdGxlIj4KICAgICAgICAgICAgICA8U2NhbkxpbmUgc2l6ZT17MTV9IC8+CiAgICAgICAgICAgICAgU2V0dXAgcXVlc3Rpb25zCiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICA8cCBjbGFzc05hbWU9InNldHRpbmdzLWJsdXJiIj4KICAgICAgICAgICAgICBUaGVzZSBhbnN3ZXJzIHNldCB0aGUgc2NhbGUgZm9yIGV2ZXJ5IHdhbGwsIHJvb20gYW5kIGZsb29yIHF1YW50aXR5LiB7ZmlsZSA/ICdDaGFuZ2UgdGhlbSBiZWZvcmUgeW91IGltcG9ydC4nIDogJ0Nob29zZSBhbiBpbWFnZSBmaXJzdCwgdGhlbiBmaWxsIHRoZXNlIGluLid9CiAgICAgICAgICAgIDwvcD4KCiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJzZXR0aW5ncy1ncmlkIj4KICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmllbGQgZmllbGQtc3Bhbi0yIj4KICAgICAgICAgICAgICAgIDxsYWJlbCBodG1sRm9yPSJpbXBvcnQtbmFtZSI+UHJvamVjdCBuYW1lPC9sYWJlbD4KICAgICAgICAgICAgICAgIDxpbnB1dAogICAgICAgICAgICAgICAgICBpZD0iaW1wb3J0LW5hbWUiCiAgICAgICAgICAgICAgICAgIGNsYXNzTmFtZT0iaW5wdXQiCiAgICAgICAgICAgICAgICAgIHZhbHVlPXtwcm9qZWN0TmFtZX0KICAgICAgICAgICAgICAgICAgZGlzYWJsZWQ9eyFmaWxlIHx8IGJ1c3l9CiAgICAgICAgICAgICAgICAgIG1heExlbmd0aD17MTAwfQogICAgICAgICAgICAgICAgICBvbkNoYW5nZT17KGV2ZW50KSA9PiBzZXRQcm9qZWN0TmFtZShldmVudC50YXJnZXQudmFsdWUpfQogICAgICAgICAgICAgICAgICBwbGFjZWhvbGRlcj0iZS5nLiBNYXBsZSBTdHJlZXQga2l0Y2hlbiByZW1vZGVsIgogICAgICAgICAgICAgICAgLz4KICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmllbGQiPgogICAgICAgICAgICAgICAgPGxhYmVsIGh0bWxGb3I9ImltcG9ydC11bml0cyI+V2FsbCB1bml0czwvbGFiZWw+CiAgICAgICAgICAgICAgICA8c2VsZWN0IGlkPSJpbXBvcnQtdW5pdHMiIGNsYXNzTmFtZT0iaW5wdXQiIHZhbHVlPXt1bml0c30gZGlzYWJsZWQ9eyFmaWxlIHx8IGJ1c3l9IG9uQ2hhbmdlPXsoZXZlbnQpID0+IHNldFVuaXRzKGV2ZW50LnRhcmdldC52YWx1ZSBhcyBVbml0cyl9PgogICAgICAgICAgICAgICAgICA8b3B0aW9uIHZhbHVlPSJpbXBlcmlhbCI+RmVldCBhbmQgaW5jaGVzPC9vcHRpb24+CiAgICAgICAgICAgICAgICAgIDxvcHRpb24gdmFsdWU9Im1ldHJpYyI+TWV0ZXJzIGFuZCBjbTwvb3B0aW9uPgogICAgICAgICAgICAgICAgPC9zZWxlY3Q+CiAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZpZWxkIj4KICAgICAgICAgICAgICAgIDxsYWJlbCBodG1sRm9yPSJpbXBvcnQtYXJlYSI+Um9vbSBhcmVhPC9sYWJlbD4KICAgICAgICAgICAgICAgIDxzZWxlY3QgaWQ9ImltcG9ydC1hcmVhIiBjbGFzc05hbWU9ImlucHV0IiB2YWx1ZT17YXJlYVVuaXR9IGRpc2FibGVkPXshZmlsZSB8fCBidXN5fSBvbkNoYW5nZT17KGV2ZW50KSA9PiBzZXRBcmVhVW5pdChldmVudC50YXJnZXQudmFsdWUgYXMgQXJlYVVuaXQpfT4KICAgICAgICAgICAgICAgICAgPG9wdGlvbiB2YWx1ZT0ic3FmdCI+U3F1YXJlIGZlZXQ8L29wdGlvbj4KICAgICAgICAgICAgICAgICAgPG9wdGlvbiB2YWx1ZT0ibTIiPlNxdWFyZSBtZXRlcnM8L29wdGlvbj4KICAgICAgICAgICAgICAgIDwvc2VsZWN0PgogICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmaWVsZCI+CiAgICAgICAgICAgICAgICA8bGFiZWwgaHRtbEZvcj0iaW1wb3J0LXdpZHRoIj5SZWFsIHdpZHRoIG9mIHRoZSBwbGFuPC9sYWJlbD4KICAgICAgICAgICAgICAgIDxMZW5ndGhJbnB1dCBpZD0iaW1wb3J0LXdpZHRoIiB2YWx1ZUNtPXt3aWR0aENtfSBvbkNoYW5nZT17c2V0V2lkdGhDbX0gdW5pdHM9e3VuaXRzfSBtaW49ezEwMH0gbWF4PXsyMDAwMH0gLz4KICAgICAgICAgICAgICAgIDxzbWFsbCBjbGFzc05hbWU9ImZpZWxkLWhpbnQiPgogICAgICAgICAgICAgICAgICB7ZmlsZSA/IGBSb3VnaGx5ICR7TWF0aC5yb3VuZChhc3BlY3RIZWlnaHRDbSAvIDIuNTQpfSBpbi4gdGFsbGAgOiAnTWVhc3VyZSB0aGUgZnVsbCB3aWR0aCBvZiB0aGUgcGljdHVyZS4nfQogICAgICAgICAgICAgICAgPC9zbWFsbD4KICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmllbGQiPgogICAgICAgICAgICAgICAgPGxhYmVsIGh0bWxGb3I9ImltcG9ydC1ub3J0aCI+VG9wIG9mIHRoZSBwbGFuIGZhY2VzPC9sYWJlbD4KICAgICAgICAgICAgICAgIDxzZWxlY3QgaWQ9ImltcG9ydC1ub3J0aCIgY2xhc3NOYW1lPSJpbnB1dCIgdmFsdWU9e25vcnRofSBkaXNhYmxlZD17IWZpbGUgfHwgYnVzeX0gb25DaGFuZ2U9eyhldmVudCkgPT4gc2V0Tm9ydGgoTnVtYmVyKGV2ZW50LnRhcmdldC52YWx1ZSkpfT4KICAgICAgICAgICAgICAgICAge05PUlRIX09QVElPTlMubWFwKChvcHQpID0+ICgKICAgICAgICAgICAgICAgICAgICA8b3B0aW9uIGtleT17b3B0LnZhbHVlfSB2YWx1ZT17b3B0LnZhbHVlfT4KICAgICAgICAgICAgICAgICAgICAgIHtvcHQubGFiZWx9CiAgICAgICAgICAgICAgICAgICAgPC9vcHRpb24+CiAgICAgICAgICAgICAgICAgICkpfQogICAgICAgICAgICAgICAgPC9zZWxlY3Q+CiAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZpZWxkIGZpZWxkLXNwYW4tMiI+CiAgICAgICAgICAgICAgICA8bGFiZWwgaHRtbEZvcj0iaW1wb3J0LWFkZHJlc3MiPkFkZHJlc3MgKG9wdGlvbmFsKTwvbGFiZWw+CiAgICAgICAgICAgICAgICA8aW5wdXQKICAgICAgICAgICAgICAgICAgaWQ9ImltcG9ydC1hZGRyZXNzIgogICAgICAgICAgICAgICAgICBjbGFzc05hbWU9ImlucHV0IgogICAgICAgICAgICAgICAgICB2YWx1ZT17YWRkcmVzc30KICAgICAgICAgICAgICAgICAgZGlzYWJsZWQ9eyFmaWxlIHx8IGJ1c3l9CiAgICAgICAgICAgICAgICAgIG1heExlbmd0aD17MjAwfQogICAgICAgICAgICAgICAgICBvbkNoYW5nZT17KGV2ZW50KSA9PiBzZXRBZGRyZXNzKGV2ZW50LnRhcmdldC52YWx1ZSl9CiAgICAgICAgICAgICAgICAgIHBsYWNlaG9sZGVyPSJTYXZlZCB3aXRoIHRoZSBwcm9qZWN0OyBzaG93biBvbiByZXBvcnRzIgogICAgICAgICAgICAgICAgLz4KICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgPC9kaXY+CgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZGV0ZWN0LWJveCI+CiAgICAgICAgICAgICAgPGxhYmVsIGNsYXNzTmFtZT0iY2hlY2stcm93Ij4KICAgICAgICAgICAgICAgIDxpbnB1dCB0eXBlPSJjaGVja2JveCIgY2hlY2tlZD17ZGV0ZWN0fSBkaXNhYmxlZD17IWZpbGUgfHwgYnVzeX0gb25DaGFuZ2U9eyhldmVudCkgPT4gc2V0RGV0ZWN0KGV2ZW50LnRhcmdldC5jaGVja2VkKX0gLz4KICAgICAgICAgICAgICAgIDxzcGFuPgogICAgICAgICAgICAgICAgICA8c3Ryb25nPkRldGVjdCB3YWxscyBhdXRvbWF0aWNhbGx5PC9zdHJvbmc+CiAgICAgICAgICAgICAgICAgIDxzbWFsbD5GaW5kcyB0aGljayBkYXJrIHdhbGwgbGluZXMgYW5kIHR1cm5zIHNob3J0IGdhcHMgaW50byBvcGVuIHBhc3NhZ2VzLiBUaGlzIGlzIGEgZHJhZnQgeW91IGNhbiBlZGl0Ljwvc21hbGw+CiAgICAgICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICAgICAgPC9sYWJlbD4KICAgICAgICAgICAgICB7ZGV0ZWN0ICYmICgKICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJkYXJrbmVzcy1maWVsZCI+CiAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJxdW90ZS1sYWJlbC1yb3ciPgogICAgICAgICAgICAgICAgICAgIDxsYWJlbCBodG1sRm9yPSJpbXBvcnQtZGFya25lc3MiPldhbGwgZGFya25lc3M8L2xhYmVsPgogICAgICAgICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0iZGFya25lc3MtdmFsdWUiPnt0aHJlc2hvbGR9PC9zcGFuPgogICAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICAgICAgPGlucHV0CiAgICAgICAgICAgICAgICAgICAgaWQ9ImltcG9ydC1kYXJrbmVzcyIKICAgICAgICAgICAgICAgICAgICB0eXBlPSJyYW5nZSIKICAgICAgICAgICAgICAgICAgICBtaW49ezYwfQogICAgICAgICAgICAgICAgICAgIG1heD17MTgwfQogICAgICAgICAgICAgICAgICAgIHN0ZXA9ezV9CiAgICAgICAgICAgICAgICAgICAgdmFsdWU9e3RocmVzaG9sZH0KICAgICAgICAgICAgICAgICAgICBkaXNhYmxlZD17IWZpbGUgfHwgYnVzeX0KICAgICAgICAgICAgICAgICAgICBvbkNoYW5nZT17KGV2ZW50KSA9PiBzZXRUaHJlc2hvbGQoY2xhbXAoTnVtYmVyKGV2ZW50LnRhcmdldC52YWx1ZSksIDYwLCAxODApKX0KICAgICAgICAgICAgICAgICAgLz4KICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9InJhbmdlLWVuZHMiPgogICAgICAgICAgICAgICAgICAgIDxzcGFuPkZhaW50ZXIgd2FsbHM8L3NwYW4+CiAgICAgICAgICAgICAgICAgICAgPHNwYW4+T25seSB2ZXJ5IGRhcmsgd2FsbHM8L3NwYW4+CiAgICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgKX0KICAgICAgICAgICAgPC9kaXY+CgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iaW1wb3J0LXRpcCI+CiAgICAgICAgICAgICAgPEluZm8gc2l6ZT17MTR9IC8+CiAgICAgICAgICAgICAgPHA+CiAgICAgICAgICAgICAgICBObyBkZXRlY3Rpb24gaXMgcGVyZmVjdC4gQWZ0ZXIgaW1wb3J0LCBjaGFuZ2UgYW55IGdhcCB0byBhIGRvb3IsIHdpbmRvdyBvciB3YWxsLCBvciBkZWxldGUgbGluZXMgdGhhdCBhcmUgbm90CiAgICAgICAgICAgICAgICB3YWxscy4gSWYgeW91ciBwaWN0dXJlIGhhcyBubyBjbGVhciBkYXJrIHdhbGxzLCBsb2FkIGl0IGFzIGFuIHVuZGVybGF5IGFuZCB0cmFjZSBvdmVyIGl0LgogICAgICAgICAgICAgIDwvcD4KICAgICAgICAgICAgPC9kaXY+CgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CgogICAgICAgIDxmb290ZXIgY2xhc3NOYW1lPSJtb2RhbC1mb290Ij4KICAgICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBjbGFzc05hbWU9ImJ0biIgb25DbGljaz17b25DbG9zZX0gZGlzYWJsZWQ9e2J1c3l9PgogICAgICAgICAgICBDYW5jZWwKICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAge2ZpbGUgJiYgKAogICAgICAgICAgICA8YnV0dG9uCiAgICAgICAgICAgICAgdHlwZT0iYnV0dG9uIgogICAgICAgICAgICAgIGNsYXNzTmFtZT0iYnRuIgogICAgICAgICAgICAgIGRpc2FibGVkPXtidXN5fQogICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IHZvaWQgaGFuZGxlQ29uZmlybShmYWxzZSl9CiAgICAgICAgICAgID4KICAgICAgICAgICAgICBVc2UgYXMgdW5kZXJsYXkgb25seQogICAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgICl9CiAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3NOYW1lPSJidG4gYnRuLXByaW1hcnkiIG9uQ2xpY2s9eygpID0+IHZvaWQgaGFuZGxlQ29uZmlybSgpfSBkaXNhYmxlZD17IWZpbGUgfHwgYnVzeX0+CiAgICAgICAgICAgIHtidXN5ID8gJ1JlYWRpbmcgcGxhbuKApicgOiBkZXRlY3QgPyAnSW1wb3J0ICYgZGV0ZWN0IHdhbGxzJyA6ICdJbXBvcnQgZmxvb3IgcGxhbid9CiAgICAgICAgICAgIHshYnVzeSAmJiA8Q2hlY2sgc2l6ZT17MTV9IC8+fQogICAgICAgICAgPC9idXR0b24+CiAgICAgICAgPC9mb290ZXI+CiAgICAgIDwvc2VjdGlvbj4KICAgIDwvZGl2PgogICk7Cn0K
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { Check, FileImage, Info, ScanLine, Upload, X } from 'lucide-react';
+import type { AreaUnit, Project, Units } from '../types';
+import { preparePlanImage, detectWallsFromImage, loadImage } from '../lib/detect';
+import { isDoorLike, isWindowLike, uid } from '../lib/geometry';
+import { detectRawRooms, reconcileRooms } from '../lib/rooms';
+import { clamp } from '../lib/format';
+import { LengthInput } from './LengthInput';
+
+interface ImportModalProps {
+  open: boolean;
+  onClose: () => void;
+  onLoadProject: (project: Project, message: string) => void;
+  onLoadDemo: () => void;
+  onStartBlank: () => void;
+}
+
+const NORTH_OPTIONS = [
+  { value: 0, label: 'Top is North' },
+  { value: 45, label: 'Top is North-East' },
+  { value: 90, label: 'Top is East' },
+  { value: 135, label: 'Top is South-East' },
+  { value: 180, label: 'Top is South' },
+  { value: 225, label: 'Top is South-West' },
+  { value: 270, label: 'Top is West' },
+  { value: 315, label: 'Top is North-West' },
+];
+
+function PlanDoodle() {
+  return (
+    <svg viewBox="0 0 300 160" width="100%" height="100%" aria-hidden="true">
+      <rect x="0" y="0" width="300" height="160" fill="#fbfaf7" />
+      <g stroke="#e7e2d8" strokeWidth="1">
+        {Array.from({ length: 11 }).map((_, i) => (
+          <line key={`v${i}`} x1={20 + i * 26} y1="0" x2={20 + i * 26} y2="160" />
+        ))}
+        {Array.from({ length: 6 }).map((_, i) => (
+          <line key={`h${i}`} x1="0" y1={16 + i * 26} x2="300" y2={16 + i * 26} />
+        ))}
+      </g>
+      {/* outer shell */}
+      <g fill="none" stroke="#2b3634" strokeLinecap="square">
+        <rect x="62" y="34" width="176" height="94" strokeWidth="6" />
+        <line x1="160" y1="34" x2="160" y2="128" strokeWidth="4" />
+        <line x1="62" y1="82" x2="160" y2="82" strokeWidth="4" />
+        <line x1="160" y1="82" x2="238" y2="82" strokeWidth="4" />
+      </g>
+      {/* window + door marks */}
+      <g stroke="#4d8a96" strokeWidth="3" fill="#fbfaf7">
+        <line x1="86" y1="34" x2="118" y2="34" strokeWidth="8" />
+        <line x1="196" y1="34" x2="220" y2="34" strokeWidth="8" />
+        <line x1="238" y1="98" x2="238" y2="118" strokeWidth="8" />
+      </g>
+      <g fill="none" stroke="#8b6a4e" strokeWidth="2">
+        <path d="M98 128 L98 104 A14 14 0 0 1 112 118" />
+        <line x1="98" y1="128" x2="112" y2="128" />
+        <path d="M184 82 L184 104 A14 14 0 0 1 198 90" />
+      </g>
+      {/* mini furniture blocks */}
+      <g fill="#e6dfd3" stroke="#c9c0b0" strokeWidth="1">
+        <rect x="76" y="52" width="42" height="20" rx="4" />
+        <rect x="88" y="92" width="28" height="24" rx="4" />
+        <rect x="180" y="48" width="46" height="24" rx="4" />
+        <rect x="178" y="94" width="36" height="24" rx="4" />
+      </g>
+      {/* detection markers */}
+      <g fill="#e36a3a">
+        <circle cx="102" cy="34" r="4" />
+        <circle cx="208" cy="34" r="4" />
+        <circle cx="238" cy="108" r="4" />
+        <circle cx="191" cy="82" r="4" />
+      </g>
+    </svg>
+  );
+}
+
+export function ImportModal({ open, onClose, onLoadProject, onLoadDemo, onStartBlank }: ImportModalProps) {
+  const [file, setFile] = useState<File | null>(null);
+  const [previewUrl, setPreviewUrl] = useState<string | null>(null);
+  const [previewSize, setPreviewSize] = useState<{ w: number; h: number } | null>(null);
+  const [projectName, setProjectName] = useState('My remodel');
+  const [units, setUnits] = useState<Units>('imperial');
+  const [areaUnit, setAreaUnit] = useState<AreaUnit>('sqft');
+  const [widthCm, setWidthCm] = useState(1219.2);
+  const [north, setNorth] = useState(0);
+  const [address, setAddress] = useState('');
+  const [threshold, setThreshold] = useState(115);
+  const [detect, setDetect] = useState(true);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState('');
+  const [dragging, setDragging] = useState(false);
+  const inputRef = useRef<HTMLInputElement>(null);
+
+  const reset = useCallback(() => {
+    setFile(null);
+    setPreviewUrl((prev) => {
+      if (prev) URL.revokeObjectURL(prev);
+      return null;
+    });
+    setPreviewSize(null);
+    setProjectName('My remodel');
+    setUnits('imperial');
+    setAreaUnit('sqft');
+    setWidthCm(1219.2);
+    setNorth(0);
+    setAddress('');
+    setThreshold(115);
+    setDetect(true);
+    setBusy(false);
+    setError('');
+    setDragging(false);
+  }, []);
+
+  useEffect(() => {
+    if (open) {
+      // Always start at the onboarding step with a fresh file picker.
+      reset();
+      return;
+    }
+    const t = window.setTimeout(reset, 200);
+    return () => window.clearTimeout(t);
+  }, [open, reset]);
+
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === 'Escape' && !busy) onClose();
+    };
+    window.addEventListener('keydown', onKey);
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      window.removeEventListener('keydown', onKey);
+      document.body.style.overflow = previousOverflow;
+    };
+  }, [open, busy, onClose]);
+
+  const acceptFile = (next: File | undefined | null) => {
+    if (!next) return;
+    const name = next.name || '';
+    const type = (next.type || '').toLowerCase();
+    if (type === 'application/pdf' || /\.pdf$/i.test(name)) {
+      setError('PDF files cannot be used here. Save the plan page as a PNG or JPG image, then choose it.');
+      return;
+    }
+    if (type === 'image/heic' || type === 'image/heif' || /\.(heic|heif)$/i.test(name)) {
+      setError('HEIC photos are not supported in this browser. Export the photo as JPG or PNG, then choose it.');
+      return;
+    }
+    const imageExtension = /\.(png|jpe?g|webp|gif|bmp|avif|svg)$/i.test(name);
+    if (!type.startsWith('image/') && !imageExtension) {
+      setError('Choose an image file: PNG, JPG or WebP.');
+      return;
+    }
+    if (next.size > 25 * 1024 * 1024) {
+      setError('That image is over 25 MB. Choose a smaller file.');
+      return;
+    }
+    setError('');
+    setFile(next);
+    const url = URL.createObjectURL(next);
+    setPreviewUrl((prev) => {
+      if (prev) URL.revokeObjectURL(prev);
+      return url;
+    });
+    const base = next.name.replace(/\.[^.]+$/, '').replace(/[_-]+/g, ' ').trim();
+    setProjectName(base.length >= 2 ? base.slice(0, 80) : 'My remodel');
+    const img = new Image();
+    img.onload = () => setPreviewSize({ w: img.naturalWidth, h: img.naturalHeight });
+    img.onerror = () => {
+      setFile(null);
+      setPreviewUrl((prev) => {
+        if (prev) URL.revokeObjectURL(prev);
+        return null;
+      });
+      setPreviewSize(null);
+      setError('This file could not be opened as an image. Use PNG, JPG or WebP.');
+    };
+    img.src = url;
+  };
+
+  const handleConfirm = async (overrideDetect?: boolean) => {
+    if (!file || busy) return;
+    const shouldDetect = overrideDetect ?? detect;
+    setBusy(true);
+    setError('');
+    try {
+      const prepared = await preparePlanImage(file);
+      const img = await loadImage(prepared.dataUrl);
+      const aspect = img.naturalHeight / Math.max(1, img.naturalWidth);
+      let walls: Project['walls'] = [];
+      let openings: Project['openings'] = [];
+      if (shouldDetect) {
+        const found = detectWallsFromImage(img, widthCm, threshold);
+        walls = found.walls;
+        openings = found.openings;
+      }
+      const rawRooms = detectRawRooms(walls);
+      const rooms = reconcileRooms([], rawRooms);
+      const project: Project = {
+        id: uid('project'),
+        name: projectName.trim() || 'My remodel',
+        address: address.trim().slice(0, 200),
+        units,
+        areaUnit,
+        north,
+        plan: {
+          src: prepared.dataUrl,
+          widthCm,
+          heightCm: widthCm * aspect,
+          opacity: 0.62,
+          visible: true,
+        },
+        walls,
+        openings,
+        furniture: [],
+        rooms,
+      };
+      let message: string;
+      if (shouldDetect && walls.length > 0) {
+        const doors = openings.filter((o) => isDoorLike(o.type)).length;
+        const windows = openings.filter((o) => isWindowLike(o.type)).length;
+        const passages = openings.length - doors - windows;
+        message = `Plan imported. Found ${walls.length} wall segment${walls.length === 1 ? '' : 's'} and ${openings.length} gap${openings.length === 1 ? '' : 's'} (${doors} door${doors === 1 ? '' : 's'}, ${windows} window${windows === 1 ? '' : 's'}, ${passages} passage${passages === 1 ? '' : 's'}). Review and adjust each gap.`;
+      } else if (shouldDetect) {
+        message = 'The plan is loaded as a tracing underlay. Automatic walls were not clear enough, so use Wall to trace over it.';
+      } else {
+        message = 'The plan is loaded as a tracing underlay. Use Wall, Door and Window tools to draw over it.';
+      }
+      onLoadProject(project, message);
+      onClose();
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'The plan could not be imported. Try a different image.');
+      setBusy(false);
+    }
+  };
+
+  if (!open) return null;
+
+  const aspectHeightCm = widthCm * (previewSize ? previewSize.h / Math.max(1, previewSize.w) : 0.7);
+
+  return (
+    <div
+      className="modal-backdrop"
+      role="presentation"
+      onMouseDown={(event) => {
+        if (event.target === event.currentTarget && !busy) onClose();
+      }}
+    >
+      <section className="modal-card" role="dialog" aria-modal="true" aria-labelledby="import-title">
+        <header className="modal-head">
+          <div>
+            <p className="eyebrow">Floor plan import</p>
+            <h2 id="import-title">Start from a plan you already have.</h2>
+            <p>
+              Drop in a builder plan, a listing image or a sketch. The picture stays in this browser. Nothing is uploaded.
+            </p>
+          </div>
+          <button type="button" className="icon-button modal-close" onClick={onClose} disabled={busy} aria-label="Close import">
+            <X size={18} />
+          </button>
+        </header>
+
+        <div className="modal-body">
+          <div className="import-left">
+            <div className="modal-alt">
+              <span>No plan handy?</span>
+              <button
+                type="button"
+                className="link-button"
+                onClick={() => {
+                  onLoadDemo();
+                  onClose();
+                }}
+                disabled={busy}
+              >
+                Load the sample remodel
+              </button>
+              <span>or</span>
+              <button
+                type="button"
+                className="link-button"
+                onClick={() => {
+                  onStartBlank();
+                  onClose();
+                }}
+                disabled={busy}
+              >
+                start with a blank plan
+              </button>
+            </div>
+
+            {!previewUrl ? (
+              <div
+                className={`drop-zone ${dragging ? 'is-drag' : ''}`}
+                onDragOver={(event) => {
+                  event.preventDefault();
+                  setDragging(true);
+                }}
+                onDragLeave={() => setDragging(false)}
+                onDrop={(event) => {
+                  event.preventDefault();
+                  setDragging(false);
+                  acceptFile(event.dataTransfer.files?.[0]);
+                }}
+              >
+                <div className="drop-art">
+                  <PlanDoodle />
+                </div>
+                <h3>Drop a floor plan here</h3>
+                <p>PNG, JPG or WebP, up to 25 MB. A clean plan with dark walls works best.</p>
+                <div className="drop-actions">
+                  <label className="btn btn-primary" htmlFor="plan-file-input">
+                    <Upload size={15} />
+                    Choose image
+                  </label>
+                </div>
+                {error && (
+                  <div className="import-error import-error-inline" role="alert">
+                    {error}
+                  </div>
+                )}
+                <input
+                  ref={inputRef}
+                  type="file"
+                  accept="image/png,image/jpeg,image/webp,image/*"
+                  hidden
+                    id="plan-file-input"
+                    onChange={(event) => {
+                    acceptFile(event.target.files?.[0]);
+                    event.target.value = '';
+                  }}
+                />
+              </div>
+            ) : (
+              <div className="import-preview">
+                <img src={previewUrl} alt="Selected floor plan preview" />
+                <div className="import-preview-meta">
+                  <strong>
+                    <FileImage size={13} style={{ verticalAlign: '-2px', marginRight: 5 }} />
+                    {file?.name}
+                  </strong>
+                  <label className="text-button" htmlFor="plan-file-input">
+                    Replace image
+                  </label>
+                </div>
+                {error && (
+                  <div className="import-error import-error-inline" role="alert">
+                    {error}
+                  </div>
+                )}
+                <input
+                  ref={inputRef}
+                  type="file"
+                  accept="image/png,image/jpeg,image/webp,image/*"
+                  hidden
+                    id="plan-file-input"
+                    onChange={(event) => {
+                    acceptFile(event.target.files?.[0]);
+                    event.target.value = '';
+                  }}
+                />
+              </div>
+            )}
+
+          </div>
+
+          <div className={`import-settings ${file ? '' : 'is-idle'}`}>
+            <div className="settings-title">
+              <ScanLine size={15} />
+              Setup questions
+            </div>
+            <p className="settings-blurb">
+              These answers set the scale for every wall, room and floor quantity. {file ? 'Change them before you import.' : 'Choose an image first, then fill these in.'}
+            </p>
+
+            <div className="settings-grid">
+              <div className="field field-span-2">
+                <label htmlFor="import-name">Project name</label>
+                <input
+                  id="import-name"
+                  className="input"
+                  value={projectName}
+                  disabled={!file || busy}
+                  maxLength={100}
+                  onChange={(event) => setProjectName(event.target.value)}
+                  placeholder="e.g. Maple Street kitchen remodel"
+                />
+              </div>
+              <div className="field">
+                <label htmlFor="import-units">Wall units</label>
+                <select id="import-units" className="input" value={units} disabled={!file || busy} onChange={(event) => setUnits(event.target.value as Units)}>
+                  <option value="imperial">Feet and inches</option>
+                  <option value="metric">Meters and cm</option>
+                </select>
+              </div>
+              <div className="field">
+                <label htmlFor="import-area">Room area</label>
+                <select id="import-area" className="input" value={areaUnit} disabled={!file || busy} onChange={(event) => setAreaUnit(event.target.value as AreaUnit)}>
+                  <option value="sqft">Square feet</option>
+                  <option value="m2">Square meters</option>
+                </select>
+              </div>
+              <div className="field">
+                <label htmlFor="import-width">Real width of the plan</label>
+                <LengthInput id="import-width" valueCm={widthCm} onChange={setWidthCm} units={units} min={100} max={20000} />
+                <small className="field-hint">
+                  {file ? `Roughly ${Math.round(aspectHeightCm / 2.54)} in. tall` : 'Measure the full width of the picture.'}
+                </small>
+              </div>
+              <div className="field">
+                <label htmlFor="import-north">Top of the plan faces</label>
+                <select id="import-north" className="input" value={north} disabled={!file || busy} onChange={(event) => setNorth(Number(event.target.value))}>
+                  {NORTH_OPTIONS.map((opt) => (
+                    <option key={opt.value} value={opt.value}>
+                      {opt.label}
+                    </option>
+                  ))}
+                </select>
+              </div>
+              <div className="field field-span-2">
+                <label htmlFor="import-address">Address (optional)</label>
+                <input
+                  id="import-address"
+                  className="input"
+                  value={address}
+                  disabled={!file || busy}
+                  maxLength={200}
+                  onChange={(event) => setAddress(event.target.value)}
+                  placeholder="Saved with the project; shown on reports"
+                />
+              </div>
+            </div>
+
+            <div className="detect-box">
+              <label className="check-row">
+                <input type="checkbox" checked={detect} disabled={!file || busy} onChange={(event) => setDetect(event.target.checked)} />
+                <span>
+                  <strong>Detect walls automatically</strong>
+                  <small>Finds thick dark wall lines and turns short gaps into open passages. This is a draft you can edit.</small>
+                </span>
+              </label>
+              {detect && (
+                <div className="darkness-field">
+                  <div className="quote-label-row">
+                    <label htmlFor="import-darkness">Wall darkness</label>
+                    <span className="darkness-value">{threshold}</span>
+                  </div>
+                  <input
+                    id="import-darkness"
+                    type="range"
+                    min={60}
+                    max={180}
+                    step={5}
+                    value={threshold}
+                    disabled={!file || busy}
+                    onChange={(event) => setThreshold(clamp(Number(event.target.value), 60, 180))}
+                  />
+                  <div className="range-ends">
+                    <span>Fainter walls</span>
+                    <span>Only very dark walls</span>
+                  </div>
+                </div>
+              )}
+            </div>
+
+            <div className="import-tip">
+              <Info size={14} />
+              <p>
+                No detection is perfect. After import, change any gap to a door, window or wall, or delete lines that are not
+                walls. If your picture has no clear dark walls, load it as an underlay and trace over it.
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+        <footer className="modal-foot">
+          <button type="button" className="btn" onClick={onClose} disabled={busy}>
+            Cancel
+          </button>
+          {file && (
+            <button
+              type="button"
+              className="btn"
+              disabled={busy}
+              onClick={() => void handleConfirm(false)}
+            >
+              Use as underlay only
+            </button>
+          )}
+          <button type="button" className="btn btn-primary" onClick={() => void handleConfirm()} disabled={!file || busy}>
+            {busy ? 'Reading plan…' : detect ? 'Import & detect walls' : 'Import floor plan'}
+            {!busy && <Check size={15} />}
+          </button>
+        </footer>
+      </section>
+    </div>
+  );
+}

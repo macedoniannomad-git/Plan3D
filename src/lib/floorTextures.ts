@@ -1,1 +1,281 @@
-aW1wb3J0ICogYXMgVEhSRUUgZnJvbSAndGhyZWUnOwppbXBvcnQgdHlwZSB7IEZsb29yaW5nUHJvZHVjdCB9IGZyb20gJy4uL2RhdGEvcHJvZHVjdHMnOwoKaW50ZXJmYWNlIEZsb29yVGV4dHVyZUluZm8gewogIHRleHR1cmU6IFRIUkVFLkNhbnZhc1RleHR1cmU7CiAgdGlsZU1ldGVyczogbnVtYmVyOwogIHJvdWdobmVzczogbnVtYmVyOwogIG1ldGFsbmVzczogbnVtYmVyOwp9Cgpjb25zdCBjYWNoZSA9IG5ldyBNYXA8c3RyaW5nLCBGbG9vclRleHR1cmVJbmZvPigpOwoKZnVuY3Rpb24gbWFrZVJuZyhzZWVkOiBudW1iZXIpIHsKICBsZXQgc3RhdGUgPSBzZWVkID4+PiAwOwogIHJldHVybiAoKSA9PiB7CiAgICBzdGF0ZSA9IChzdGF0ZSAqIDE2NjQ1MjUgKyAxMDEzOTA0MjIzKSA+Pj4gMDsKICAgIHJldHVybiBzdGF0ZSAvIDQyOTQ5NjcyOTY7CiAgfTsKfQoKZnVuY3Rpb24gbWl4KGE6IHN0cmluZywgYjogc3RyaW5nLCB0OiBudW1iZXIpOiBzdHJpbmcgewogIGNvbnN0IGNhID0gbmV3IFRIUkVFLkNvbG9yKGEpOwogIGNvbnN0IGNiID0gbmV3IFRIUkVFLkNvbG9yKGIpOwogIHJldHVybiBgIyR7Y2EubGVycChjYiwgdCkuZ2V0SGV4U3RyaW5nKCl9YDsKfQoKZnVuY3Rpb24gZHJhd1dvb2QoY3R4OiBDYW52YXNSZW5kZXJpbmdDb250ZXh0MkQsIHA6IEZsb29yaW5nUHJvZHVjdCwgcm5nOiAoKSA9PiBudW1iZXIsIHRpbGVXb29kOiBib29sZWFuKSB7CiAgY29uc3QgUyA9IDUxMjsKICBjb25zdCBbYmFzZSwgZGFyaywgbGlnaHQsIGRlZXBlcl0gPSBwLnBhbGV0dGU7CiAgY3R4LmZpbGxTdHlsZSA9IGJhc2U7CiAgY3R4LmZpbGxSZWN0KDAsIDAsIFMsIFMpOwogIGNvbnN0IHJvd3MgPSB0aWxlV29vZCA/IDQgOiBwLnBhdHRlcm4gPT09ICdsdnAnID8gNiA6IDc7CiAgY29uc3Qgcm93SCA9IFMgLyByb3dzOwogIGZvciAobGV0IHIgPSAwOyByIDwgcm93czsgciArPSAxKSB7CiAgICBjb25zdCB5MCA9IHIgKiByb3dIOwogICAgY29uc3Qgb2Zmc2V0ID0gTWF0aC5mbG9vcihybmcoKSAqIDE4MCk7CiAgICBsZXQgeCA9IC1vZmZzZXQ7CiAgICB3aGlsZSAoeCA8IFMpIHsKICAgICAgY29uc3Qgc2VnVyA9IDE1MCArIHJuZygpICogMTcwOwogICAgICBjb25zdCB0b25lID0gcm5nKCk7CiAgICAgIGNvbnN0IGZpbGwgPSB0b25lIDwgMC4zNCA/IG1peChiYXNlLCBkYXJrLCAwLjM1ICsgcm5nKCkgKiAwLjI1KSA6IHRvbmUgPCAwLjY4ID8gbWl4KGJhc2UsIGxpZ2h0LCAwLjI1ICsgcm5nKCkgKiAwLjM1KSA6IG1peChiYXNlLCBkYXJrLCBybmcoKSAqIDAuMTgpOwogICAgICBjdHguZmlsbFN0eWxlID0gZmlsbDsKICAgICAgY3R4LmZpbGxSZWN0KHgsIHkwICsgMS4yLCBzZWdXIC0gMS41LCByb3dIIC0gMi40KTsKICAgICAgLy8gR3JhaW4gbGluZXMKICAgICAgY29uc3QgZ3JhaW5zID0gNSArIE1hdGguZmxvb3Iocm5nKCkgKiA1KTsKICAgICAgZm9yIChsZXQgZyA9IDA7IGcgPCBncmFpbnM7IGcgKz0gMSkgewogICAgICAgIGNvbnN0IGd5ID0geTAgKyA1ICsgcm5nKCkgKiAocm93SCAtIDEwKTsKICAgICAgICBjdHguc3Ryb2tlU3R5bGUgPSBybmcoKSA+IDAuNSA/IGRlZXBlciA6IGxpZ2h0OwogICAgICAgIGN0eC5nbG9iYWxBbHBoYSA9IDAuMDggKyBybmcoKSAqIDAuMTM7CiAgICAgICAgY3R4LmxpbmVXaWR0aCA9IDAuNyArIHJuZygpICogMS4yOwogICAgICAgIGN0eC5iZWdpblBhdGgoKTsKICAgICAgICBjdHgubW92ZVRvKHggKyA0LCBneSk7CiAgICAgICAgY3R4LmJlemllckN1cnZlVG8oeCArIHNlZ1cgKiAwLjMsIGd5ICsgKHJuZygpIC0gMC41KSAqIDYsIHggKyBzZWdXICogMC42NSwgZ3kgKyAocm5nKCkgLSAwLjUpICogNywgeCArIHNlZ1cgLSA0LCBneSArIChybmcoKSAtIDAuNSkgKiA0KTsKICAgICAgICBjdHguc3Ryb2tlKCk7CiAgICAgIH0KICAgICAgY3R4Lmdsb2JhbEFscGhhID0gMTsKICAgICAgLy8gS25vdAogICAgICBpZiAocm5nKCkgPiAwLjc4KSB7CiAgICAgICAgY29uc3Qga3ggPSB4ICsgMjUgKyBybmcoKSAqIChzZWdXIC0gNTApOwogICAgICAgIGNvbnN0IGt5ID0geTAgKyByb3dIICogKDAuMyArIHJuZygpICogMC40KTsKICAgICAgICBjdHguc3Ryb2tlU3R5bGUgPSBkZWVwZXI7CiAgICAgICAgY3R4Lmdsb2JhbEFscGhhID0gMC4yMjsKICAgICAgICBjdHgubGluZVdpZHRoID0gMTsKICAgICAgICBjdHguYmVnaW5QYXRoKCk7CiAgICAgICAgY3R4LmVsbGlwc2Uoa3gsIGt5LCA1ICsgcm5nKCkgKiA1LCAyLjUgKyBybmcoKSAqIDIuNSwgMCwgMCwgTWF0aC5QSSAqIDIpOwogICAgICAgIGN0eC5zdHJva2UoKTsKICAgICAgICBjdHguZ2xvYmFsQWxwaGEgPSAxOwogICAgICB9CiAgICAgIC8vIEVuZCBqb2ludAogICAgICBjdHguZmlsbFN0eWxlID0gZGVlcGVyOwogICAgICBjdHguZ2xvYmFsQWxwaGEgPSAwLjU7CiAgICAgIGN0eC5maWxsUmVjdCh4ICsgc2VnVyAtIDEuMywgeTAsIDEuNiwgcm93SCk7CiAgICAgIGN0eC5nbG9iYWxBbHBoYSA9IDE7CiAgICAgIHggKz0gc2VnVzsKICAgIH0KICAgIGN0eC5maWxsU3R5bGUgPSBkZWVwZXI7CiAgICBjdHguZ2xvYmFsQWxwaGEgPSAwLjU4OwogICAgY3R4LmZpbGxSZWN0KDAsIHkwLCBTLCB0aWxlV29vZCA/IDIuNCA6IDEuNSk7CiAgICBjdHguZ2xvYmFsQWxwaGEgPSAxOwogICAgY3R4LmZpbGxTdHlsZSA9IGxpZ2h0OwogICAgY3R4Lmdsb2JhbEFscGhhID0gMC4xNDsKICAgIGN0eC5maWxsUmVjdCgwLCB5MCArIDIsIFMsIDIpOwogICAgY3R4Lmdsb2JhbEFscGhhID0gMTsKICB9CiAgaWYgKHRpbGVXb29kKSB7CiAgICBjdHguZmlsbFN0eWxlID0gZGVlcGVyOwogICAgY3R4Lmdsb2JhbEFscGhhID0gMC41OwogICAgZm9yIChsZXQgciA9IDA7IHIgPCByb3dzOyByICs9IDEpIHsKICAgICAgZm9yIChsZXQgayA9IDA7IGsgPCAyOyBrICs9IDEpIHsKICAgICAgICBjdHguZmlsbFJlY3QoMTI4ICsgayAqIDI1NiwgciAqIHJvd0gsIDIuMiwgcm93SCk7CiAgICAgIH0KICAgIH0KICAgIGN0eC5nbG9iYWxBbHBoYSA9IDE7CiAgfQp9CgpmdW5jdGlvbiBkcmF3VGlsZShjdHg6IENhbnZhc1JlbmRlcmluZ0NvbnRleHQyRCwgcDogRmxvb3JpbmdQcm9kdWN0LCBybmc6ICgpID0+IG51bWJlciwgbjogbnVtYmVyLCBncm91dDogYm9vbGVhbikgewogIGNvbnN0IFMgPSA1MTI7CiAgY29uc3QgW2Jhc2UsIGRhcmssIGxpZ2h0LCBkZWVwZXJdID0gcC5wYWxldHRlOwogIGN0eC5maWxsU3R5bGUgPSBncm91dCA/IG1peChkZWVwZXIsIGRhcmssIDAuNCkgOiBiYXNlOwogIGN0eC5maWxsUmVjdCgwLCAwLCBTLCBTKTsKICBjb25zdCBjZWxsID0gUyAvIG47CiAgZm9yIChsZXQgeSA9IDA7IHkgPCBuOyB5ICs9IDEpIHsKICAgIGZvciAobGV0IHggPSAwOyB4IDwgbjsgeCArPSAxKSB7CiAgICAgIGNvbnN0IGcgPSBncm91dCA/IChwLnBhdHRlcm4gPT09ICdzaGVldCcgPyAxIDogMykgOiAwOwogICAgICBjb25zdCB0b25lID0gcm5nKCk7CiAgICAgIGN0eC5maWxsU3R5bGUgPSB0b25lIDwgMC40ID8gbWl4KGJhc2UsIGxpZ2h0LCAwLjIgKyBybmcoKSAqIDAuMjUpIDogbWl4KGJhc2UsIGRhcmssIDAuMSArIHJuZygpICogMC4yMik7CiAgICAgIGN0eC5maWxsUmVjdCh4ICogY2VsbCArIGcsIHkgKiBjZWxsICsgZywgY2VsbCAtIGcgKiAyLCBjZWxsIC0gZyAqIDIpOwogICAgICAvLyBNb3R0bGluZwogICAgICBmb3IgKGxldCBpID0gMDsgaSA8IDIyOyBpICs9IDEpIHsKICAgICAgICBjb25zdCByeCA9IHggKiBjZWxsICsgZyArIHJuZygpICogKGNlbGwgLSBnICogMik7CiAgICAgICAgY29uc3QgcnkgPSB5ICogY2VsbCArIGcgKyBybmcoKSAqIChjZWxsIC0gZyAqIDIpOwogICAgICAgIGNvbnN0IHJyID0gNCArIHJuZygpICogKGNlbGwgKiAwLjE2KTsKICAgICAgICBjdHguZmlsbFN0eWxlID0gcm5nKCkgPiAwLjUgPyBsaWdodCA6IGRhcms7CiAgICAgICAgY3R4Lmdsb2JhbEFscGhhID0gMC4wMzUgKyBybmcoKSAqIDAuMDU1OwogICAgICAgIGN0eC5iZWdpblBhdGgoKTsKICAgICAgICBjdHguZWxsaXBzZShyeCwgcnksIHJyLCByciAqICgwLjMgKyBybmcoKSAqIDAuNyksIHJuZygpICogTWF0aC5QSSwgMCwgTWF0aC5QSSAqIDIpOwogICAgICAgIGN0eC5maWxsKCk7CiAgICAgIH0KICAgICAgY3R4Lmdsb2JhbEFscGhhID0gMTsKICAgICAgaWYgKGdyb3V0KSB7CiAgICAgICAgY3R4LmZpbGxTdHlsZSA9ICdyZ2JhKDI1NSwyNTUsMjU1LDAuMTIpJzsKICAgICAgICBjdHguZmlsbFJlY3QoeCAqIGNlbGwgKyBnICsgMSwgeSAqIGNlbGwgKyBnICsgMSwgY2VsbCAtIGcgKiAyIC0gMiwgMik7CiAgICAgIH0KICAgIH0KICB9Cn0KCmZ1bmN0aW9uIGRyYXdDYXJwZXQoY3R4OiBDYW52YXNSZW5kZXJpbmdDb250ZXh0MkQsIHA6IEZsb29yaW5nUHJvZHVjdCwgcm5nOiAoKSA9PiBudW1iZXIsIHRpbGVzOiBib29sZWFuKSB7CiAgY29uc3QgUyA9IDUxMjsKICBjb25zdCBbYmFzZSwgZGFyaywgbGlnaHQsIGRlZXBlcl0gPSBwLnBhbGV0dGU7CiAgY3R4LmZpbGxTdHlsZSA9IGJhc2U7CiAgY3R4LmZpbGxSZWN0KDAsIDAsIFMsIFMpOwogIGZvciAobGV0IGkgPSAwOyBpIDwgMjEwMDA7IGkgKz0gMSkgewogICAgY29uc3QgeCA9IHJuZygpICogUzsKICAgIGNvbnN0IHkgPSBybmcoKSAqIFM7CiAgICBjb25zdCBsZW4gPSAyICsgcm5nKCkgKiA1OwogICAgY29uc3QgYW5nID0gKHJuZygpIC0gMC41KSAqIDAuOCArIChybmcoKSA+IDAuNSA/IDAgOiBNYXRoLlBJIC8gMik7CiAgICBjdHguc3Ryb2tlU3R5bGUgPSBybmcoKSA+IDAuNSA/IGxpZ2h0IDogZGVlcGVyOwogICAgY3R4Lmdsb2JhbEFscGhhID0gMC4wOCArIHJuZygpICogMC4xNjsKICAgIGN0eC5saW5lV2lkdGggPSAwLjggKyBybmcoKSAqIDAuODsKICAgIGN0eC5iZWdpblBhdGgoKTsKICAgIGN0eC5tb3ZlVG8oeCwgeSk7CiAgICBjdHgubGluZVRvKHggKyBNYXRoLmNvcyhhbmcpICogbGVuLCB5ICsgTWF0aC5zaW4oYW5nKSAqIGxlbik7CiAgICBjdHguc3Ryb2tlKCk7CiAgfQogIGN0eC5nbG9iYWxBbHBoYSA9IDE7CiAgaWYgKHRpbGVzKSB7CiAgICBjb25zdCBjZWxsID0gUyAvIDI7CiAgICBmb3IgKGxldCBpID0gMDsgaSA8PSAyOyBpICs9IDEpIHsKICAgICAgY3R4LmZpbGxTdHlsZSA9IGRhcmtlck1peChiYXNlLCBkYXJrLCAwLjQpOwogICAgICBjdHguZ2xvYmFsQWxwaGEgPSAwLjQ1OwogICAgICBjdHguZmlsbFJlY3QoMCwgaSAqIGNlbGwgLSAyLCBTLCA0KTsKICAgICAgY3R4LmZpbGxSZWN0KGkgKiBjZWxsIC0gMiwgMCwgNCwgUyk7CiAgICB9CiAgICBjdHguZ2xvYmFsQWxwaGEgPSAxOwogIH0KfQoKZnVuY3Rpb24gZGFya2VyTWl4KGE6IHN0cmluZywgYjogc3RyaW5nLCB0OiBudW1iZXIpOiBzdHJpbmcgewogIHJldHVybiBtaXgoYSwgYiwgdCk7Cn0KCmZ1bmN0aW9uIGRyYXdDb25jcmV0ZShjdHg6IENhbnZhc1JlbmRlcmluZ0NvbnRleHQyRCwgcDogRmxvb3JpbmdQcm9kdWN0LCBybmc6ICgpID0+IG51bWJlcikgewogIGNvbnN0IFMgPSA1MTI7CiAgY29uc3QgW2Jhc2UsIGRhcmssIGxpZ2h0LCBkZWVwZXJdID0gcC5wYWxldHRlOwogIGN0eC5maWxsU3R5bGUgPSBiYXNlOwogIGN0eC5maWxsUmVjdCgwLCAwLCBTLCBTKTsKICBmb3IgKGxldCBpID0gMDsgaSA8IDEyMDsgaSArPSAxKSB7CiAgICBjb25zdCB4ID0gcm5nKCkgKiBTOwogICAgY29uc3QgeSA9IHJuZygpICogUzsKICAgIGNvbnN0IHIgPSAxMCArIHJuZygpICogNzA7CiAgICBjdHguZmlsbFN0eWxlID0gcm5nKCkgPiAwLjUgPyBsaWdodCA6IGRhcms7CiAgICBjdHguZ2xvYmFsQWxwaGEgPSAwLjAyNSArIHJuZygpICogMC4wNTsKICAgIGN0eC5iZWdpblBhdGgoKTsKICAgIGN0eC5lbGxpcHNlKHgsIHksIHIsIHIgKiAoMC4zNSArIHJuZygpICogMC43KSwgcm5nKCkgKiBNYXRoLlBJLCAwLCBNYXRoLlBJICogMik7CiAgICBjdHguZmlsbCgpOwogIH0KICBmb3IgKGxldCBpID0gMDsgaSA8IDE2MDA7IGkgKz0gMSkgewogICAgY3R4LmZpbGxTdHlsZSA9IHJuZygpID4gMC41ID8gZGVlcGVyIDogbGlnaHQ7CiAgICBjdHguZ2xvYmFsQWxwaGEgPSAwLjA4ICsgcm5nKCkgKiAwLjE4OwogICAgY29uc3QgciA9IDAuNCArIHJuZygpICogMS42OwogICAgY3R4LmJlZ2luUGF0aCgpOwogICAgY3R4LmFyYyhybmcoKSAqIFMsIHJuZygpICogUywgciwgMCwgTWF0aC5QSSAqIDIpOwogICAgY3R4LmZpbGwoKTsKICB9CiAgY3R4Lmdsb2JhbEFscGhhID0gMTsKICBjdHguc3Ryb2tlU3R5bGUgPSBkZWVwZXI7CiAgY3R4Lmdsb2JhbEFscGhhID0gMC4xNjsKICBjdHgubGluZVdpZHRoID0gMTsKICBjdHguYmVnaW5QYXRoKCk7CiAgY3R4Lm1vdmVUbyg3MCwgOTApOwogIGN0eC5iZXppZXJDdXJ2ZVRvKDE0MCwgMTIwLCAxNTAsIDE5MCwgMjQwLCAyMjUpOwogIGN0eC5iZXppZXJDdXJ2ZVRvKDMwMCwgMjUwLCAzMzAsIDMxMCwgMzkwLCAzNDIpOwogIGN0eC5zdHJva2UoKTsKICBjdHguZ2xvYmFsQWxwaGEgPSAxOwp9CgpleHBvcnQgZnVuY3Rpb24gZ2V0Rmxvb3JUZXh0dXJlKHByb2R1Y3Q6IEZsb29yaW5nUHJvZHVjdCk6IEZsb29yVGV4dHVyZUluZm8gewogIGNvbnN0IGNhY2hlZCA9IGNhY2hlLmdldChwcm9kdWN0LmlkKTsKICBpZiAoY2FjaGVkKSByZXR1cm4gY2FjaGVkOwoKICBjb25zdCBjYW52YXMgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCdjYW52YXMnKTsKICBjYW52YXMud2lkdGggPSA1MTI7CiAgY2FudmFzLmhlaWdodCA9IDUxMjsKICBjb25zdCBjdHggPSBjYW52YXMuZ2V0Q29udGV4dCgnMmQnKSE7CiAgY29uc3Qgcm5nID0gbWFrZVJuZyhwcm9kdWN0LmlkLnNwbGl0KCcnKS5yZWR1Y2UoKGFjYywgY2gpID0+IGFjYyArIGNoLmNoYXJDb2RlQXQoMCksIDE3KSk7CgogIGxldCB0aWxlTWV0ZXJzID0gMS4yOwogIGxldCByb3VnaG5lc3MgPSAwLjc7CiAgbGV0IG1ldGFsbmVzcyA9IDAuMDI7CgogIHN3aXRjaCAocHJvZHVjdC5wYXR0ZXJuKSB7CiAgICBjYXNlICdvYWsnOgogICAgICBkcmF3V29vZChjdHgsIHByb2R1Y3QsIHJuZywgZmFsc2UpOwogICAgICB0aWxlTWV0ZXJzID0gMS4yNTsKICAgICAgcm91Z2huZXNzID0gMC41MjsKICAgICAgYnJlYWs7CiAgICBjYXNlICd3YWxudXQnOgogICAgICBkcmF3V29vZChjdHgsIHByb2R1Y3QsIHJuZywgZmFsc2UpOwogICAgICB0aWxlTWV0ZXJzID0gMS4yNTsKICAgICAgcm91Z2huZXNzID0gMC40ODsKICAgICAgYnJlYWs7CiAgICBjYXNlICdsYW1pbmF0ZSc6CiAgICAgIGRyYXdXb29kKGN0eCwgcHJvZHVjdCwgcm5nLCBmYWxzZSk7CiAgICAgIHRpbGVNZXRlcnMgPSAxLjQ1OwogICAgICByb3VnaG5lc3MgPSAwLjU1OwogICAgICBicmVhazsKICAgIGNhc2UgJ2x2cCc6CiAgICAgIGRyYXdXb29kKGN0eCwgcHJvZHVjdCwgcm5nLCBmYWxzZSk7CiAgICAgIHRpbGVNZXRlcnMgPSAxLjU1OwogICAgICByb3VnaG5lc3MgPSAwLjU7CiAgICAgIGJyZWFrOwogICAgY2FzZSAndGlsZS13b29kJzoKICAgICAgZHJhd1dvb2QoY3R4LCBwcm9kdWN0LCBybmcsIHRydWUpOwogICAgICB0aWxlTWV0ZXJzID0gMS4yOwogICAgICByb3VnaG5lc3MgPSAwLjMyOwogICAgICBicmVhazsKICAgIGNhc2UgJ3RpbGUtc3RvbmUnOgogICAgICBkcmF3VGlsZShjdHgsIHByb2R1Y3QsIHJuZywgMiwgdHJ1ZSk7CiAgICAgIHRpbGVNZXRlcnMgPSAxLjA7CiAgICAgIHJvdWdobmVzcyA9IDAuMzY7CiAgICAgIGJyZWFrOwogICAgY2FzZSAnc2hlZXQnOgogICAgICBkcmF3VGlsZShjdHgsIHByb2R1Y3QsIHJuZywgMiwgZmFsc2UpOwogICAgICB0aWxlTWV0ZXJzID0gMS42OwogICAgICByb3VnaG5lc3MgPSAwLjQyOwogICAgICBicmVhazsKICAgIGNhc2UgJ2NhcnBldCc6CiAgICAgIGRyYXdDYXJwZXQoY3R4LCBwcm9kdWN0LCBybmcsIGZhbHNlKTsKICAgICAgdGlsZU1ldGVycyA9IDAuNTU7CiAgICAgIHJvdWdobmVzcyA9IDAuOTg7CiAgICAgIG1ldGFsbmVzcyA9IDA7CiAgICAgIGJyZWFrOwogICAgY2FzZSAnY2FycGV0LXRpbGUnOgogICAgICBkcmF3Q2FycGV0KGN0eCwgcHJvZHVjdCwgcm5nLCB0cnVlKTsKICAgICAgdGlsZU1ldGVycyA9IDAuOTU7CiAgICAgIHJvdWdobmVzcyA9IDAuOTg7CiAgICAgIG1ldGFsbmVzcyA9IDA7CiAgICAgIGJyZWFrOwogICAgY2FzZSAnY29uY3JldGUnOgogICAgICBkcmF3Q29uY3JldGUoY3R4LCBwcm9kdWN0LCBybmcpOwogICAgICB0aWxlTWV0ZXJzID0gMS40OwogICAgICByb3VnaG5lc3MgPSAwLjgyOwogICAgICBicmVhazsKICAgIGRlZmF1bHQ6CiAgICAgIGRyYXdXb29kKGN0eCwgcHJvZHVjdCwgcm5nLCBmYWxzZSk7CiAgfQoKICBjb25zdCB0ZXh0dXJlID0gbmV3IFRIUkVFLkNhbnZhc1RleHR1cmUoY2FudmFzKTsKICB0ZXh0dXJlLndyYXBTID0gVEhSRUUuUmVwZWF0V3JhcHBpbmc7CiAgdGV4dHVyZS53cmFwVCA9IFRIUkVFLlJlcGVhdFdyYXBwaW5nOwogIHRleHR1cmUuY29sb3JTcGFjZSA9IFRIUkVFLlNSR0JDb2xvclNwYWNlOwogIHRleHR1cmUuYW5pc290cm9weSA9IDg7CiAgdGV4dHVyZS5yZXBlYXQuc2V0KDEgLyB0aWxlTWV0ZXJzLCAxIC8gdGlsZU1ldGVycyk7CiAgdGV4dHVyZS5uZWVkc1VwZGF0ZSA9IHRydWU7CgogIGNvbnN0IGluZm8gPSB7IHRleHR1cmUsIHRpbGVNZXRlcnMsIHJvdWdobmVzcywgbWV0YWxuZXNzIH07CiAgY2FjaGUuc2V0KHByb2R1Y3QuaWQsIGluZm8pOwogIHJldHVybiBpbmZvOwp9Cg==
+import * as THREE from 'three';
+import type { FlooringProduct } from '../data/products';
+
+interface FloorTextureInfo {
+  texture: THREE.CanvasTexture;
+  tileMeters: number;
+  roughness: number;
+  metalness: number;
+}
+
+const cache = new Map<string, FloorTextureInfo>();
+
+function makeRng(seed: number) {
+  let state = seed >>> 0;
+  return () => {
+    state = (state * 1664525 + 1013904223) >>> 0;
+    return state / 4294967296;
+  };
+}
+
+function mix(a: string, b: string, t: number): string {
+  const ca = new THREE.Color(a);
+  const cb = new THREE.Color(b);
+  return `#${ca.lerp(cb, t).getHexString()}`;
+}
+
+function drawWood(ctx: CanvasRenderingContext2D, p: FlooringProduct, rng: () => number, tileWood: boolean) {
+  const S = 512;
+  const [base, dark, light, deeper] = p.palette;
+  ctx.fillStyle = base;
+  ctx.fillRect(0, 0, S, S);
+  const rows = tileWood ? 4 : p.pattern === 'lvp' ? 6 : 7;
+  const rowH = S / rows;
+  for (let r = 0; r < rows; r += 1) {
+    const y0 = r * rowH;
+    const offset = Math.floor(rng() * 180);
+    let x = -offset;
+    while (x < S) {
+      const segW = 150 + rng() * 170;
+      const tone = rng();
+      const fill = tone < 0.34 ? mix(base, dark, 0.35 + rng() * 0.25) : tone < 0.68 ? mix(base, light, 0.25 + rng() * 0.35) : mix(base, dark, rng() * 0.18);
+      ctx.fillStyle = fill;
+      ctx.fillRect(x, y0 + 1.2, segW - 1.5, rowH - 2.4);
+      // Grain lines
+      const grains = 5 + Math.floor(rng() * 5);
+      for (let g = 0; g < grains; g += 1) {
+        const gy = y0 + 5 + rng() * (rowH - 10);
+        ctx.strokeStyle = rng() > 0.5 ? deeper : light;
+        ctx.globalAlpha = 0.08 + rng() * 0.13;
+        ctx.lineWidth = 0.7 + rng() * 1.2;
+        ctx.beginPath();
+        ctx.moveTo(x + 4, gy);
+        ctx.bezierCurveTo(x + segW * 0.3, gy + (rng() - 0.5) * 6, x + segW * 0.65, gy + (rng() - 0.5) * 7, x + segW - 4, gy + (rng() - 0.5) * 4);
+        ctx.stroke();
+      }
+      ctx.globalAlpha = 1;
+      // Knot
+      if (rng() > 0.78) {
+        const kx = x + 25 + rng() * (segW - 50);
+        const ky = y0 + rowH * (0.3 + rng() * 0.4);
+        ctx.strokeStyle = deeper;
+        ctx.globalAlpha = 0.22;
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.ellipse(kx, ky, 5 + rng() * 5, 2.5 + rng() * 2.5, 0, 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.globalAlpha = 1;
+      }
+      // End joint
+      ctx.fillStyle = deeper;
+      ctx.globalAlpha = 0.5;
+      ctx.fillRect(x + segW - 1.3, y0, 1.6, rowH);
+      ctx.globalAlpha = 1;
+      x += segW;
+    }
+    ctx.fillStyle = deeper;
+    ctx.globalAlpha = 0.58;
+    ctx.fillRect(0, y0, S, tileWood ? 2.4 : 1.5);
+    ctx.globalAlpha = 1;
+    ctx.fillStyle = light;
+    ctx.globalAlpha = 0.14;
+    ctx.fillRect(0, y0 + 2, S, 2);
+    ctx.globalAlpha = 1;
+  }
+  if (tileWood) {
+    ctx.fillStyle = deeper;
+    ctx.globalAlpha = 0.5;
+    for (let r = 0; r < rows; r += 1) {
+      for (let k = 0; k < 2; k += 1) {
+        ctx.fillRect(128 + k * 256, r * rowH, 2.2, rowH);
+      }
+    }
+    ctx.globalAlpha = 1;
+  }
+}
+
+function drawTile(ctx: CanvasRenderingContext2D, p: FlooringProduct, rng: () => number, n: number, grout: boolean) {
+  const S = 512;
+  const [base, dark, light, deeper] = p.palette;
+  ctx.fillStyle = grout ? mix(deeper, dark, 0.4) : base;
+  ctx.fillRect(0, 0, S, S);
+  const cell = S / n;
+  for (let y = 0; y < n; y += 1) {
+    for (let x = 0; x < n; x += 1) {
+      const g = grout ? (p.pattern === 'sheet' ? 1 : 3) : 0;
+      const tone = rng();
+      ctx.fillStyle = tone < 0.4 ? mix(base, light, 0.2 + rng() * 0.25) : mix(base, dark, 0.1 + rng() * 0.22);
+      ctx.fillRect(x * cell + g, y * cell + g, cell - g * 2, cell - g * 2);
+      // Mottling
+      for (let i = 0; i < 22; i += 1) {
+        const rx = x * cell + g + rng() * (cell - g * 2);
+        const ry = y * cell + g + rng() * (cell - g * 2);
+        const rr = 4 + rng() * (cell * 0.16);
+        ctx.fillStyle = rng() > 0.5 ? light : dark;
+        ctx.globalAlpha = 0.035 + rng() * 0.055;
+        ctx.beginPath();
+        ctx.ellipse(rx, ry, rr, rr * (0.3 + rng() * 0.7), rng() * Math.PI, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+      if (grout) {
+        ctx.fillStyle = 'rgba(255,255,255,0.12)';
+        ctx.fillRect(x * cell + g + 1, y * cell + g + 1, cell - g * 2 - 2, 2);
+      }
+    }
+  }
+}
+
+function drawCarpet(ctx: CanvasRenderingContext2D, p: FlooringProduct, rng: () => number, tiles: boolean) {
+  const S = 512;
+  const [base, dark, light, deeper] = p.palette;
+  ctx.fillStyle = base;
+  ctx.fillRect(0, 0, S, S);
+  for (let i = 0; i < 21000; i += 1) {
+    const x = rng() * S;
+    const y = rng() * S;
+    const len = 2 + rng() * 5;
+    const ang = (rng() - 0.5) * 0.8 + (rng() > 0.5 ? 0 : Math.PI / 2);
+    ctx.strokeStyle = rng() > 0.5 ? light : deeper;
+    ctx.globalAlpha = 0.08 + rng() * 0.16;
+    ctx.lineWidth = 0.8 + rng() * 0.8;
+    ctx.beginPath();
+    ctx.moveTo(x, y);
+    ctx.lineTo(x + Math.cos(ang) * len, y + Math.sin(ang) * len);
+    ctx.stroke();
+  }
+  ctx.globalAlpha = 1;
+  if (tiles) {
+    const cell = S / 2;
+    for (let i = 0; i <= 2; i += 1) {
+      ctx.fillStyle = darkerMix(base, dark, 0.4);
+      ctx.globalAlpha = 0.45;
+      ctx.fillRect(0, i * cell - 2, S, 4);
+      ctx.fillRect(i * cell - 2, 0, 4, S);
+    }
+    ctx.globalAlpha = 1;
+  }
+}
+
+function darkerMix(a: string, b: string, t: number): string {
+  return mix(a, b, t);
+}
+
+function drawConcrete(ctx: CanvasRenderingContext2D, p: FlooringProduct, rng: () => number) {
+  const S = 512;
+  const [base, dark, light, deeper] = p.palette;
+  ctx.fillStyle = base;
+  ctx.fillRect(0, 0, S, S);
+  for (let i = 0; i < 120; i += 1) {
+    const x = rng() * S;
+    const y = rng() * S;
+    const r = 10 + rng() * 70;
+    ctx.fillStyle = rng() > 0.5 ? light : dark;
+    ctx.globalAlpha = 0.025 + rng() * 0.05;
+    ctx.beginPath();
+    ctx.ellipse(x, y, r, r * (0.35 + rng() * 0.7), rng() * Math.PI, 0, Math.PI * 2);
+    ctx.fill();
+  }
+  for (let i = 0; i < 1600; i += 1) {
+    ctx.fillStyle = rng() > 0.5 ? deeper : light;
+    ctx.globalAlpha = 0.08 + rng() * 0.18;
+    const r = 0.4 + rng() * 1.6;
+    ctx.beginPath();
+    ctx.arc(rng() * S, rng() * S, r, 0, Math.PI * 2);
+    ctx.fill();
+  }
+  ctx.globalAlpha = 1;
+  ctx.strokeStyle = deeper;
+  ctx.globalAlpha = 0.16;
+  ctx.lineWidth = 1;
+  ctx.beginPath();
+  ctx.moveTo(70, 90);
+  ctx.bezierCurveTo(140, 120, 150, 190, 240, 225);
+  ctx.bezierCurveTo(300, 250, 330, 310, 390, 342);
+  ctx.stroke();
+  ctx.globalAlpha = 1;
+}
+
+export function getFloorTexture(product: FlooringProduct): FloorTextureInfo {
+  const cached = cache.get(product.id);
+  if (cached) return cached;
+
+  const canvas = document.createElement('canvas');
+  canvas.width = 512;
+  canvas.height = 512;
+  const ctx = canvas.getContext('2d')!;
+  const rng = makeRng(product.id.split('').reduce((acc, ch) => acc + ch.charCodeAt(0), 17));
+
+  let tileMeters = 1.2;
+  let roughness = 0.7;
+  let metalness = 0.02;
+
+  switch (product.pattern) {
+    case 'oak':
+      drawWood(ctx, product, rng, false);
+      tileMeters = 1.25;
+      roughness = 0.52;
+      break;
+    case 'walnut':
+      drawWood(ctx, product, rng, false);
+      tileMeters = 1.25;
+      roughness = 0.48;
+      break;
+    case 'laminate':
+      drawWood(ctx, product, rng, false);
+      tileMeters = 1.45;
+      roughness = 0.55;
+      break;
+    case 'lvp':
+      drawWood(ctx, product, rng, false);
+      tileMeters = 1.55;
+      roughness = 0.5;
+      break;
+    case 'tile-wood':
+      drawWood(ctx, product, rng, true);
+      tileMeters = 1.2;
+      roughness = 0.32;
+      break;
+    case 'tile-stone':
+      drawTile(ctx, product, rng, 2, true);
+      tileMeters = 1.0;
+      roughness = 0.36;
+      break;
+    case 'sheet':
+      drawTile(ctx, product, rng, 2, false);
+      tileMeters = 1.6;
+      roughness = 0.42;
+      break;
+    case 'carpet':
+      drawCarpet(ctx, product, rng, false);
+      tileMeters = 0.55;
+      roughness = 0.98;
+      metalness = 0;
+      break;
+    case 'carpet-tile':
+      drawCarpet(ctx, product, rng, true);
+      tileMeters = 0.95;
+      roughness = 0.98;
+      metalness = 0;
+      break;
+    case 'concrete':
+      drawConcrete(ctx, product, rng);
+      tileMeters = 1.4;
+      roughness = 0.82;
+      break;
+    default:
+      drawWood(ctx, product, rng, false);
+  }
+
+  const texture = new THREE.CanvasTexture(canvas);
+  texture.wrapS = THREE.RepeatWrapping;
+  texture.wrapT = THREE.RepeatWrapping;
+  texture.colorSpace = THREE.SRGBColorSpace;
+  texture.anisotropy = 8;
+  texture.repeat.set(1 / tileMeters, 1 / tileMeters);
+  texture.needsUpdate = true;
+
+  const info = { texture, tileMeters, roughness, metalness };
+  cache.set(product.id, info);
+  return info;
+}

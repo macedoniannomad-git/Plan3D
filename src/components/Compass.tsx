@@ -1,1 +1,55 @@
-aW50ZXJmYWNlIENvbXBhc3NQcm9wcyB7CiAgLyoqIENsb2Nrd2lzZSByb3RhdGlvbiBvZiB0aGUgbm9ydGggbmVlZGxlLCBpbiBkZWdyZWVzLiAqLwogIHJvdGF0aW9uRGVnPzogbnVtYmVyOwogIHNpemU/OiBudW1iZXI7CiAgY2xhc3NOYW1lPzogc3RyaW5nOwogIHRpdGxlPzogc3RyaW5nOwp9CgovKiogQSBzbWFsbCBhcmNoaXRlY3R1cmFsIGNvbXBhc3MuIFRoZSAiTiIgc3RheXMgdXByaWdodCB3aGlsZSB0aGUgbmVlZGxlIHR1cm5zLiAqLwpleHBvcnQgZnVuY3Rpb24gQ29tcGFzcyh7IHJvdGF0aW9uRGVnID0gMCwgc2l6ZSA9IDU4LCBjbGFzc05hbWUgPSAnJywgdGl0bGUgPSAnTm9ydGgnIH06IENvbXBhc3NQcm9wcykgewogIGNvbnN0IGFuZ2xlID0gKChyb3RhdGlvbkRlZyAtIDkwKSAqIE1hdGguUEkpIC8gMTgwOwogIGNvbnN0IG5lZWRsZUxlbmd0aCA9IDE3OwogIGNvbnN0IGxhYmVsUmFkaXVzID0gMjMuNTsKICBjb25zdCB0aXBYID0gMzIgKyBNYXRoLmNvcyhhbmdsZSkgKiBuZWVkbGVMZW5ndGg7CiAgY29uc3QgdGlwWSA9IDMyICsgTWF0aC5zaW4oYW5nbGUpICogbmVlZGxlTGVuZ3RoOwogIGNvbnN0IHRhaWxYID0gMzIgLSBNYXRoLmNvcyhhbmdsZSkgKiAobmVlZGxlTGVuZ3RoICogMC44Mik7CiAgY29uc3QgdGFpbFkgPSAzMiAtIE1hdGguc2luKGFuZ2xlKSAqIChuZWVkbGVMZW5ndGggKiAwLjgyKTsKICBjb25zdCBwZXJwWCA9IC1NYXRoLnNpbihhbmdsZSkgKiAzLjE7CiAgY29uc3QgcGVycFkgPSBNYXRoLmNvcyhhbmdsZSkgKiAzLjE7CiAgY29uc3Qgd2Fpc3RYID0gMzIgKyBNYXRoLmNvcyhhbmdsZSkgKiAxLjU7CiAgY29uc3Qgd2Fpc3RZID0gMzIgKyBNYXRoLnNpbihhbmdsZSkgKiAxLjU7CiAgY29uc3QgbGFiZWxYID0gMzIgKyBNYXRoLmNvcyhhbmdsZSkgKiBsYWJlbFJhZGl1czsKICBjb25zdCBsYWJlbFkgPSAzMiArIE1hdGguc2luKGFuZ2xlKSAqIGxhYmVsUmFkaXVzOwoKICByZXR1cm4gKAogICAgPGRpdiBjbGFzc05hbWU9e2Bjb21wYXNzICR7Y2xhc3NOYW1lfWB9IHN0eWxlPXt7IHdpZHRoOiBzaXplLCBoZWlnaHQ6IHNpemUgfX0gdGl0bGU9e3RpdGxlfT4KICAgICAgPHN2ZyB2aWV3Qm94PSIwIDAgNjQgNjQiIHdpZHRoPXtzaXplfSBoZWlnaHQ9e3NpemV9IGFyaWEtbGFiZWw9IkNvbXBhc3MiPgogICAgICAgIDxjaXJjbGUgY3g9IjMyIiBjeT0iMzIiIHI9IjI5IiBjbGFzc05hbWU9ImNvbXBhc3MtcmluZyIgLz4KICAgICAgICA8Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIyNC41IiBjbGFzc05hbWU9ImNvbXBhc3MtaW5uZXItcmluZyIgLz4KICAgICAgICA8bGluZSB4MT0iMzIiIHkxPSIzIiB4Mj0iMzIiIHkyPSI3IiBjbGFzc05hbWU9ImNvbXBhc3MtdGljayIgLz4KICAgICAgICA8bGluZSB4MT0iNjEiIHkxPSIzMiIgeDI9IjU3IiB5Mj0iMzIiIGNsYXNzTmFtZT0iY29tcGFzcy10aWNrIiAvPgogICAgICAgIDxsaW5lIHgxPSIzMiIgeTE9IjYxIiB4Mj0iMzIiIHkyPSI1NyIgY2xhc3NOYW1lPSJjb21wYXNzLXRpY2siIC8+CiAgICAgICAgPGxpbmUgeDE9IjMiIHkxPSIzMiIgeDI9IjciIHkyPSIzMiIgY2xhc3NOYW1lPSJjb21wYXNzLXRpY2siIC8+CiAgICAgICAgPHBvbHlnb24KICAgICAgICAgIHBvaW50cz17YCR7dGlwWH0sJHt0aXBZfSAkezMyICsgcGVycFh9LCR7MzIgKyBwZXJwWX0gJHt3YWlzdFh9LCR7d2Fpc3RZfSAkezMyIC0gcGVycFh9LCR7MzIgLSBwZXJwWX1gfQogICAgICAgICAgY2xhc3NOYW1lPSJjb21wYXNzLW5vcnRoIgogICAgICAgIC8+CiAgICAgICAgPHBvbHlnb24KICAgICAgICAgIHBvaW50cz17YCR7dGFpbFh9LCR7dGFpbFl9ICR7MzIgKyBwZXJwWCAqIDAuNzV9LCR7MzIgKyBwZXJwWSAqIDAuNzV9ICR7d2Fpc3RYfSwke3dhaXN0WX0gJHszMiAtIHBlcnBYICogMC43NX0sJHszMiAtIHBlcnBZICogMC43NX1gfQogICAgICAgICAgY2xhc3NOYW1lPSJjb21wYXNzLXNvdXRoIgogICAgICAgIC8+CiAgICAgICAgPGNpcmNsZSBjeD0iMzIiIGN5PSIzMiIgcj0iMi4yIiBjbGFzc05hbWU9ImNvbXBhc3MtaHViIiAvPgogICAgICAgIDx0ZXh0CiAgICAgICAgICB4PXtsYWJlbFh9CiAgICAgICAgICB5PXtsYWJlbFl9CiAgICAgICAgICB0ZXh0QW5jaG9yPSJtaWRkbGUiCiAgICAgICAgICBkb21pbmFudEJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgICAgY2xhc3NOYW1lPSJjb21wYXNzLWxldHRlciIKICAgICAgICA+CiAgICAgICAgICBOCiAgICAgICAgPC90ZXh0PgogICAgICA8L3N2Zz4KICAgIDwvZGl2PgogICk7Cn0K
+interface CompassProps {
+  /** Clockwise rotation of the north needle, in degrees. */
+  rotationDeg?: number;
+  size?: number;
+  className?: string;
+  title?: string;
+}
+
+/** A small architectural compass. The "N" stays upright while the needle turns. */
+export function Compass({ rotationDeg = 0, size = 58, className = '', title = 'North' }: CompassProps) {
+  const angle = ((rotationDeg - 90) * Math.PI) / 180;
+  const needleLength = 17;
+  const labelRadius = 23.5;
+  const tipX = 32 + Math.cos(angle) * needleLength;
+  const tipY = 32 + Math.sin(angle) * needleLength;
+  const tailX = 32 - Math.cos(angle) * (needleLength * 0.82);
+  const tailY = 32 - Math.sin(angle) * (needleLength * 0.82);
+  const perpX = -Math.sin(angle) * 3.1;
+  const perpY = Math.cos(angle) * 3.1;
+  const waistX = 32 + Math.cos(angle) * 1.5;
+  const waistY = 32 + Math.sin(angle) * 1.5;
+  const labelX = 32 + Math.cos(angle) * labelRadius;
+  const labelY = 32 + Math.sin(angle) * labelRadius;
+
+  return (
+    <div className={`compass ${className}`} style={{ width: size, height: size }} title={title}>
+      <svg viewBox="0 0 64 64" width={size} height={size} aria-label="Compass">
+        <circle cx="32" cy="32" r="29" className="compass-ring" />
+        <circle cx="32" cy="32" r="24.5" className="compass-inner-ring" />
+        <line x1="32" y1="3" x2="32" y2="7" className="compass-tick" />
+        <line x1="61" y1="32" x2="57" y2="32" className="compass-tick" />
+        <line x1="32" y1="61" x2="32" y2="57" className="compass-tick" />
+        <line x1="3" y1="32" x2="7" y2="32" className="compass-tick" />
+        <polygon
+          points={`${tipX},${tipY} ${32 + perpX},${32 + perpY} ${waistX},${waistY} ${32 - perpX},${32 - perpY}`}
+          className="compass-north"
+        />
+        <polygon
+          points={`${tailX},${tailY} ${32 + perpX * 0.75},${32 + perpY * 0.75} ${waistX},${waistY} ${32 - perpX * 0.75},${32 - perpY * 0.75}`}
+          className="compass-south"
+        />
+        <circle cx="32" cy="32" r="2.2" className="compass-hub" />
+        <text
+          x={labelX}
+          y={labelY}
+          textAnchor="middle"
+          dominantBaseline="central"
+          className="compass-letter"
+        >
+          N
+        </text>
+      </svg>
+    </div>
+  );
+}

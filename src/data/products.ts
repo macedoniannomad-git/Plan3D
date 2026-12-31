@@ -1,1 +1,395 @@
-ZXhwb3J0IHR5cGUgRmxvb3JDYXRlZ29yeSA9ICdoYXJkd29vZCcgfCAnbGFtaW5hdGUnIHwgJ3ZpbnlsJyB8ICd0aWxlJyB8ICdjYXJwZXQnIHwgJ2NvbmNyZXRlJzsKCmV4cG9ydCB0eXBlIEZsb29yUGF0dGVybiA9CiAgfCAnb2FrJwogIHwgJ3dhbG51dCcKICB8ICdsYW1pbmF0ZScKICB8ICdoZXJyaW5nYm9uZScKICB8ICdsdnAnCiAgfCAnc2hlZXQnCiAgfCAndGlsZS13b29kJwogIHwgJ3RpbGUtc3RvbmUnCiAgfCAnY2FycGV0JwogIHwgJ2NhcnBldC10aWxlJwogIHwgJ2NvbmNyZXRlJzsKCmV4cG9ydCB0eXBlIFNhbGVVbml0ID0gJ2Nhc2UnIHwgJ2xpbmVhciBmdCcgfCAnc3EgZnQnIHwgJ2JhZyc7CgpleHBvcnQgaW50ZXJmYWNlIEZsb29yaW5nUHJvZHVjdCB7CiAgaWQ6IHN0cmluZzsKICBjYXRlZ29yeTogRmxvb3JDYXRlZ29yeTsKICBicmFuZDogc3RyaW5nOwogIG5hbWU6IHN0cmluZzsKICBzaG9ydE5hbWU6IHN0cmluZzsKICBkZXNjcmlwdGlvbjogc3RyaW5nOwogIGRpbWVuc2lvbnM6IHN0cmluZzsKICB0aGlja25lc3M6IHN0cmluZzsKICAvKiogU3F1YXJlIGZlZXQgY292ZXJlZCBieSBvbmUgcHVyY2hhc2UgdW5pdC4gKi8KICBjb3ZlcmFnZVNxZnQ6IG51bWJlcjsKICBjb3ZlcmFnZUxhYmVsOiBzdHJpbmc7CiAgc2FsZVVuaXQ6IFNhbGVVbml0OwogIC8qKiBFc3RpbWF0ZWQgcHJpY2UgZm9yIG9uZSBwdXJjaGFzZSB1bml0LiAqLwogIHByaWNlOiBudW1iZXI7CiAgLyoqIEhvbWUgRGVwb3Qgc2VhcmNoIGxpbmsgZm9yIHRoaXMgcHJvZHVjdCBsaW5lLiAqLwogIGxpbms6IHN0cmluZzsKICBwYXR0ZXJuOiBGbG9vclBhdHRlcm47CiAgcGFsZXR0ZTogW3N0cmluZywgc3RyaW5nLCBzdHJpbmcsIHN0cmluZ107CiAgcmVjb21tZW5kZWRXYXN0ZTogbnVtYmVyOwogIGJhZGdlPzogc3RyaW5nOwogIG5vdGU/OiBzdHJpbmc7Cn0KCmV4cG9ydCBpbnRlcmZhY2UgRmxvb3JDYXRlZ29yeU1ldGEgewogIGlkOiBGbG9vckNhdGVnb3J5IHwgJ2FsbCc7CiAgbGFiZWw6IHN0cmluZzsKICBibHVyYjogc3RyaW5nOwp9CgpleHBvcnQgY29uc3QgRkxPT1JfQ0FURUdPUklFUzogRmxvb3JDYXRlZ29yeU1ldGFbXSA9IFsKICB7IGlkOiAnYWxsJywgbGFiZWw6ICdBbGwgZmxvb3JzJywgYmx1cmI6ICdFdmVyeSBmaW5pc2ggaW4gdGhlIGNhdGFsb2cnIH0sCiAgeyBpZDogJ2hhcmR3b29kJywgbGFiZWw6ICdIYXJkd29vZCcsIGJsdXJiOiAnU29saWQgYW5kIGVuZ2luZWVyZWQgcGxhbmtzJyB9LAogIHsgaWQ6ICdsYW1pbmF0ZScsIGxhYmVsOiAnTGFtaW5hdGUnLCBibHVyYjogJ0NsaWNrLWxvY2sgd29vZCBsb29rcycgfSwKICB7IGlkOiAndmlueWwnLCBsYWJlbDogJ1ZpbnlsICYgbGlub2xldW0nLCBibHVyYjogJ1dhdGVycHJvb2YgTFZQIGFuZCBzaGVldCBnb29kcycgfSwKICB7IGlkOiAndGlsZScsIGxhYmVsOiAnVGlsZScsIGJsdXJiOiAnUG9yY2VsYWluIGFuZCBjZXJhbWljJyB9LAogIHsgaWQ6ICdjYXJwZXQnLCBsYWJlbDogJ0NhcnBldCcsIGJsdXJiOiAnUm9sbCBnb29kcyBhbmQgY2FycGV0IHRpbGUnIH0sCiAgeyBpZDogJ2NvbmNyZXRlJywgbGFiZWw6ICdDb25jcmV0ZScsIGJsdXJiOiAnT3ZlcmxheSBhbmQgc2xhYiBtaXhlcycgfSwKXTsKCmV4cG9ydCBmdW5jdGlvbiBob21lRGVwb3RTZWFyY2hMaW5rKHF1ZXJ5OiBzdHJpbmcpOiBzdHJpbmcgewogIHJldHVybiBgaHR0cHM6Ly93d3cuaG9tZWRlcG90LmNvbS9zLyR7ZW5jb2RlVVJJQ29tcG9uZW50KHF1ZXJ5KX1gOwp9CgpleHBvcnQgY29uc3QgRkxPT1JJTkdfUFJPRFVDVFM6IEZsb29yaW5nUHJvZHVjdFtdID0gWwogIHsKICAgIGlkOiAnaGFyZHdvb2Qtb2FrLW5hdHVyYWwnLAogICAgY2F0ZWdvcnk6ICdoYXJkd29vZCcsCiAgICBicmFuZDogJ0hvbWUgTGVnZW5kJywKICAgIG5hbWU6ICdPYWsgTmF0dXJhbCBTb2xpZCBIYXJkd29vZCBGbG9vcmluZycsCiAgICBzaG9ydE5hbWU6ICdPYWsgTmF0dXJhbCBoYXJkd29vZCcsCiAgICBkZXNjcmlwdGlvbjoKICAgICAgJ0Egd2FybSwgbGlnaHQgb2FrIHRoYXQgd29ya3MgaW4gbGl2aW5nIHJvb21zLCBkaW5pbmcgcm9vbXMgYW5kIGJlZHJvb21zLiBTb2xpZCAzLzQgaW4uIHBsYW5rcyBjYW4gYmUgc2FuZGVkIGFuZCByZWZpbmlzaGVkIGxhdGVyLicsCiAgICBkaW1lbnNpb25zOiAnMy80IGluLiB0aGljayDDlyA1IGluLiB3aWRlIMK3IHJhbmRvbSBsZW5ndGhzJywKICAgIHRoaWNrbmVzczogJzMvNCBpbi4nLAogICAgY292ZXJhZ2VTcWZ0OiAyMy41LAogICAgY292ZXJhZ2VMYWJlbDogJzIzLjUgc3EgZnQgcGVyIGNhc2UnLAogICAgc2FsZVVuaXQ6ICdjYXNlJywKICAgIHByaWNlOiAxMTksCiAgICBsaW5rOiBob21lRGVwb3RTZWFyY2hMaW5rKCdIb21lIExlZ2VuZCBPYWsgTmF0dXJhbCAzLzQgaW4uIHggNSBpbi4gU29saWQgSGFyZHdvb2QgRmxvb3JpbmcgMjMuNSBzcSBmdCBjYXNlJyksCiAgICBwYXR0ZXJuOiAnb2FrJywKICAgIHBhbGV0dGU6IFsnI2M5OWE2MicsICcjYjc4NzUwJywgJyNkZGI5ODcnLCAnI2ExNzQ0MCddLAogICAgcmVjb21tZW5kZWRXYXN0ZTogMTAsCiAgICBiYWRnZTogJ01vc3QgcmVjb21tZW5kZWQnLAogIH0sCiAgewogICAgaWQ6ICdoYXJkd29vZC13YWxudXQtZW5naW5lZXJlZCcsCiAgICBjYXRlZ29yeTogJ2hhcmR3b29kJywKICAgIGJyYW5kOiAnQnJ1Y2UnLAogICAgbmFtZTogJ05hdHVyYWwgUmVmbGVjdGlvbnMgV2FsbnV0IEVuZ2luZWVyZWQgSGFyZHdvb2QnLAogICAgc2hvcnROYW1lOiAnV2FsbnV0IGVuZ2luZWVyZWQgaGFyZHdvb2QnLAogICAgZGVzY3JpcHRpb246CiAgICAgICdBIGRlZXBlciBicm93biBlbmdpbmVlcmVkIHBsYW5rIHdpdGggYSBzbW9vdGggZmluaXNoLiBHb29kIGZvciBtYWluIHJvb21zIGFuZCBoYWxsd2F5cyB3aGVyZSBhIHJpY2hlciB0b25lIGlzIHdhbnRlZC4nLAogICAgZGltZW5zaW9uczogJzMvOCBpbi4gdGhpY2sgw5cgNSBpbi4gd2lkZSDCtyB2YXJ5aW5nIGxlbmd0aHMnLAogICAgdGhpY2tuZXNzOiAnMy84IGluLicsCiAgICBjb3ZlcmFnZVNxZnQ6IDI1LjkyLAogICAgY292ZXJhZ2VMYWJlbDogJzI1LjkyIHNxIGZ0IHBlciBjYXNlJywKICAgIHNhbGVVbml0OiAnY2FzZScsCiAgICBwcmljZTogMTEyLAogICAgbGluazogaG9tZURlcG90U2VhcmNoTGluaygnQnJ1Y2UgTmF0dXJhbCBSZWZsZWN0aW9ucyBlbmdpbmVlcmVkIGhhcmR3b29kIDUgaW4uIDI1LjkyIHNxIGZ0IGNhc2UnKSwKICAgIHBhdHRlcm46ICd3YWxudXQnLAogICAgcGFsZXR0ZTogWycjODA1YjQxJywgJyM2ZDRiMzQnLCAnIzljNzY1OCcsICcjNWQ0MDJkJ10sCiAgICByZWNvbW1lbmRlZFdhc3RlOiAxMCwKICB9LAogIHsKICAgIGlkOiAnbGFtaW5hdGUtZ3JheS1vYWsnLAogICAgY2F0ZWdvcnk6ICdsYW1pbmF0ZScsCiAgICBicmFuZDogJ0hvbWUgRGVjb3JhdG9ycyBDb2xsZWN0aW9uJywKICAgIG5hbWU6ICdHcmF5IE9hayBDbGljay1Mb2NrIExhbWluYXRlIEZsb29yaW5nJywKICAgIHNob3J0TmFtZTogJ0dyYXkgT2FrIGxhbWluYXRlJywKICAgIGRlc2NyaXB0aW9uOgogICAgICAnQSBjb29sIGdyYXktYnJvd24gbGFtaW5hdGUgdGhhdCBoaWRlcyBkdXN0IGFuZCBmb290cHJpbnRzLiBUaGUgY2xpY2stbG9jayBlZGdlIGlzIGEgcHJhY3RpY2FsIGNob2ljZSBmb3IgYnVzeSBmYW1pbHkgcm9vbXMuJywKICAgIGRpbWVuc2lvbnM6ICcxMiBtbSB0aGljayDDlyA3LjUgaW4uIHdpZGUgw5cgNTAuNzUgaW4uIGxvbmcnLAogICAgdGhpY2tuZXNzOiAnMTIgbW0nLAogICAgY292ZXJhZ2VTcWZ0OiAyMi44NCwKICAgIGNvdmVyYWdlTGFiZWw6ICcyMi44NCBzcSBmdCBwZXIgY2FzZScsCiAgICBzYWxlVW5pdDogJ2Nhc2UnLAogICAgcHJpY2U6IDY0LAogICAgbGluazogaG9tZURlcG90U2VhcmNoTGluaygnSG9tZSBEZWNvcmF0b3JzIENvbGxlY3Rpb24gR3JheSBPYWsgMTIgbW0gNy41IGluLiBsYW1pbmF0ZSBmbG9vcmluZyAyMi44NCBzcSBmdCBjYXNlJyksCiAgICBwYXR0ZXJuOiAnbGFtaW5hdGUnLAogICAgcGFsZXR0ZTogWycjYTQ5YThjJywgJyM4Zjg1NzgnLCAnI2I5YjBhMycsICcjN2M3MzY4J10sCiAgICByZWNvbW1lbmRlZFdhc3RlOiA4LAogICAgYmFkZ2U6ICdCZXN0IHZhbHVlJywKICB9LAogIHsKICAgIGlkOiAnbGFtaW5hdGUtaG9uZXktb2FrJywKICAgIGNhdGVnb3J5OiAnbGFtaW5hdGUnLAogICAgYnJhbmQ6ICdNb2hhd2snLAogICAgbmFtZTogJ1Jldldvb2QgSG9uZXkgT2FrIFdhdGVycHJvb2YgTGFtaW5hdGUnLAogICAgc2hvcnROYW1lOiAnSG9uZXkgT2FrIGxhbWluYXRlJywKICAgIGRlc2NyaXB0aW9uOgogICAgICAnQSBnb2xkZW4gb2FrIGxhbWluYXRlIHdpdGggYSB3YXRlci1yZXNpc3RhbnQgY29yZS4gQSBidWRnZXQtZnJpZW5kbHkgbG9vayBmb3IgcmVudGFscywgaGFsbHdheXMgYW5kIGZhbWlseSByb29tcy4nLAogICAgZGltZW5zaW9uczogJzkuNSBpbi4gd2lkZSDDlyA1NC4zIGluLiBsb25nIMK3IDEyIG1tIHRoaWNrJywKICAgIHRoaWNrbmVzczogJzEyIG1tJywKICAgIGNvdmVyYWdlU3FmdDogMjYuMiwKICAgIGNvdmVyYWdlTGFiZWw6ICcyNi4yIHNxIGZ0IHBlciBjYXNlJywKICAgIHNhbGVVbml0OiAnY2FzZScsCiAgICBwcmljZTogOTEsCiAgICBsaW5rOiBob21lRGVwb3RTZWFyY2hMaW5rKCdNb2hhd2sgUmV2V29vZCBIb25leSBPYWsgd2F0ZXJwcm9vZiBsYW1pbmF0ZSBmbG9vcmluZyBjYXNlJyksCiAgICBwYXR0ZXJuOiAnbGFtaW5hdGUnLAogICAgcGFsZXR0ZTogWycjYzU5NjVkJywgJyNiMjgzNGMnLCAnI2Q3YWU3YScsICcjOWI2ZTNlJ10sCiAgICByZWNvbW1lbmRlZFdhc3RlOiA4LAogIH0sCiAgewogICAgaWQ6ICd2aW55bC1zdGVybGluZy1vYWsnLAogICAgY2F0ZWdvcnk6ICd2aW55bCcsCiAgICBicmFuZDogJ0xpZmVQcm9vZicsCiAgICBuYW1lOiAnU3RlcmxpbmcgT2FrIEx1eHVyeSBWaW55bCBQbGFuaycsCiAgICBzaG9ydE5hbWU6ICdTdGVybGluZyBPYWsgTFZQJywKICAgIGRlc2NyaXB0aW9uOgogICAgICAnQSB3YXRlcnByb29mIHJpZ2lkLWNvcmUgcGxhbmsgd2l0aCBhIHNvZnQgZ3JheS1icm93biBvYWsgbG9vay4gR29vZCBmb3Iga2l0Y2hlbnMsIGJhdGhzLCBsYXVuZHJ5IHJvb21zIGFuZCBiYXNlbWVudHMuJywKICAgIGRpbWVuc2lvbnM6ICc4LjcgaW4uIHdpZGUgw5cgNTIuOCBpbi4gbG9uZyDCtyA3IG1tIHRoaWNrJywKICAgIHRoaWNrbmVzczogJzcgbW0nLAogICAgY292ZXJhZ2VTcWZ0OiAzMC41LAogICAgY292ZXJhZ2VMYWJlbDogJzMwLjUgc3EgZnQgcGVyIGNhc2UnLAogICAgc2FsZVVuaXQ6ICdjYXNlJywKICAgIHByaWNlOiAxMTMsCiAgICBsaW5rOiBob21lRGVwb3RTZWFyY2hMaW5rKCdMaWZlUHJvb2YgU3RlcmxpbmcgT2FrIDguNyBpbi4geCA1Mi44IGluLiBMdXh1cnkgVmlueWwgUGxhbmsgRmxvb3JpbmcgMzAuNSBzcSBmdCBjYXNlJyksCiAgICBwYXR0ZXJuOiAnbHZwJywKICAgIHBhbGV0dGU6IFsnI2I5YWQ5YycsICcjYTc5YTg4JywgJyNjZWMzYjQnLCAnIzk1ODg3NyddLAogICAgcmVjb21tZW5kZWRXYXN0ZTogOCwKICAgIGJhZGdlOiAnTW9zdCBwb3B1bGFyJywKICB9LAogIHsKICAgIGlkOiAndmlueWwtbGltZXN0b25lLXRpbGUnLAogICAgY2F0ZWdvcnk6ICd2aW55bCcsCiAgICBicmFuZDogJ0xpZmVQcm9vZicsCiAgICBuYW1lOiAnTGltZXN0b25lIEdyb3V0YWJsZSBMdXh1cnkgVmlueWwgVGlsZScsCiAgICBzaG9ydE5hbWU6ICdMaW1lc3RvbmUgdmlueWwgdGlsZScsCiAgICBkZXNjcmlwdGlvbjoKICAgICAgJ0Egc3RvbmUtbG9vayB2aW55bCB0aWxlIHdpdGggZ3JvdXQgbGluZXMuIEEgcXVpZXQsIHdhcm0gY2hvaWNlIGZvciBiYXNlbWVudHMgYW5kIHV0aWxpdHkgcm9vbXMuJywKICAgIGRpbWVuc2lvbnM6ICcxMiBpbi4gw5cgMjQgaW4uIMK3IDYgbW0gdGhpY2snLAogICAgdGhpY2tuZXNzOiAnNiBtbScsCiAgICBjb3ZlcmFnZVNxZnQ6IDI0LAogICAgY292ZXJhZ2VMYWJlbDogJzI0IHNxIGZ0IHBlciBjYXNlJywKICAgIHNhbGVVbml0OiAnY2FzZScsCiAgICBwcmljZTogNzIsCiAgICBsaW5rOiBob21lRGVwb3RTZWFyY2hMaW5rKCdMaWZlUHJvb2YgbGltZXN0b25lIDEyIGluLiB4IDI0IGluLiBncm91dGFibGUgbHV4dXJ5IHZpbnlsIHRpbGUgY2FzZScpLAogICAgcGF0dGVybjogJ3RpbGUtc3RvbmUnLAogICAgcGFsZXR0ZTogWycjYjdiM2E4JywgJyNhMzllOTInLCAnI2M5YzViYScsICcjOGQ4ODdjJ10sCiAgICByZWNvbW1lbmRlZFdhc3RlOiAxMCwKICB9LAogIHsKICAgIGlkOiAndmlueWwtc2hlZXQtcGVybWFzdG9uZScsCiAgICBjYXRlZ29yeTogJ3ZpbnlsJywKICAgIGJyYW5kOiAnVGFya2V0dCcsCiAgICBuYW1lOiAnUGVybWFzdG9uZSBTaGVldCBWaW55bCAoMTIgZnQuIHJvbGwpJywKICAgIHNob3J0TmFtZTogJ1Blcm1hc3RvbmUgc2hlZXQgdmlueWwnLAogICAgZGVzY3JpcHRpb246CiAgICAgICdBIHNpbmdsZS1zaGVldCB2aW55bCBmbG9vciB3aXRoIGEgc3RvbmUtbG9vayBwcmludC4gRmV3ZXIgc2VhbXMgdGhhbiB0aWxlIGFuZCBlYXN5IHRvIGNsZWFuLiBSb29tcyB3aWRlciB0aGFuIDEyIGZ0LiBuZWVkIGEgc2VhbSBwbGFuLicsCiAgICBkaW1lbnNpb25zOiAnMTIgZnQuIHdpZGUgcm9sbCDCtyBjdXQgdG8gbGVuZ3RoJywKICAgIHRoaWNrbmVzczogJzAuMDggaW4uJywKICAgIGNvdmVyYWdlU3FmdDogMTIsCiAgICBjb3ZlcmFnZUxhYmVsOiAnMTIgc3EgZnQgcGVyIGxpbmVhciBmdCAoMTIgZnQuIHJvbGwpJywKICAgIHNhbGVVbml0OiAnbGluZWFyIGZ0JywKICAgIHByaWNlOiAyOS45LAogICAgbGluazogaG9tZURlcG90U2VhcmNoTGluaygnVGFya2V0dCBQZXJtYXN0b25lIDEyIGZ0LiBzaGVldCB2aW55bCBmbG9vcmluZyBjdXQgdG8gbGVuZ3RoJyksCiAgICBwYXR0ZXJuOiAnc2hlZXQnLAogICAgcGFsZXR0ZTogWycjZDhjZmJmJywgJyNjOGJkYTknLCAnI2U3ZGZkMicsICcjYjhhYjk2J10sCiAgICByZWNvbW1lbmRlZFdhc3RlOiAxMCwKICAgIG5vdGU6ICdTaGVldCBnb29kcyBhcmUgZXN0aW1hdGVkIGJ5IHJvbGwgd2lkdGguIENvbmZpcm0gc2VhbXMgYW5kIGN1dCBkaXJlY3Rpb24gYmVmb3JlIG9yZGVyaW5nLicsCiAgfSwKICB7CiAgICBpZDogJ3RpbGUtd29vZC1sb29rJywKICAgIGNhdGVnb3J5OiAndGlsZScsCiAgICBicmFuZDogJ01hcmF6emknLAogICAgbmFtZTogJ01vbnRhZ25hIFdvb2QgVmludGFnZSBDaGljIFBvcmNlbGFpbiBUaWxlJywKICAgIHNob3J0TmFtZTogJ1dvb2QtbG9vayBwb3JjZWxhaW4nLAogICAgZGVzY3JpcHRpb246CiAgICAgICdBIHdvb2QtZ3JhaW4gcG9yY2VsYWluIHBsYW5rIHRoYXQgaGFuZGxlcyB3YXRlciwgcGV0cyBhbmQgaGVhdnkgdHJhZmZpYy4gQSBzdHJvbmcgcGljayBmb3Iga2l0Y2hlbnMsIGhhbGxzIGFuZCBtdWRyb29tcy4nLAogICAgZGltZW5zaW9uczogJzYgaW4uIMOXIDI0IGluLiDCtyAzLzggaW4uIHRoaWNrJywKICAgIHRoaWNrbmVzczogJzMvOCBpbi4nLAogICAgY292ZXJhZ2VTcWZ0OiAxNS4zNiwKICAgIGNvdmVyYWdlTGFiZWw6ICcxNS4zNiBzcSBmdCBwZXIgY2FzZScsCiAgICBzYWxlVW5pdDogJ2Nhc2UnLAogICAgcHJpY2U6IDUxLAogICAgbGluazogaG9tZURlcG90U2VhcmNoTGluaygnTWFyYXp6aSBNb250YWduYSBXb29kIFZpbnRhZ2UgQ2hpYyA2IGluLiB4IDI0IGluLiBwb3JjZWxhaW4gdGlsZSAxNS4zNiBzcSBmdCBjYXNlJyksCiAgICBwYXR0ZXJuOiAndGlsZS13b29kJywKICAgIHBhbGV0dGU6IFsnI2E3ODY2MicsICcjOTI3MzRmJywgJyNiZWEwN2QnLCAnIzdlNjI0MyddLAogICAgcmVjb21tZW5kZWRXYXN0ZTogMTIsCiAgICBiYWRnZTogJ01vc3QgcmVjb21tZW5kZWQnLAogIH0sCiAgewogICAgaWQ6ICd0aWxlLWNhc3RsZS1ncmF5JywKICAgIGNhdGVnb3J5OiAndGlsZScsCiAgICBicmFuZDogJ1RyYWZmaWNNYXN0ZXInLAogICAgbmFtZTogJ0Nhc3RsZSBHcmF5IEdsYXplZCBQb3JjZWxhaW4gRmxvb3IgVGlsZScsCiAgICBzaG9ydE5hbWU6ICdDYXN0bGUgR3JheSBwb3JjZWxhaW4nLAogICAgZGVzY3JpcHRpb246CiAgICAgICdBIGxhcmdlLWZvcm1hdCBzdG9uZS1sb29rIHRpbGUgZm9yIGJhdGhyb29tcywgZW50cmllcyBhbmQgbGF1bmRyeSByb29tcy4gVXNlIGEgZ3JvdXQgY29sb3IgdGhhdCBtYXRjaGVzIHRoZSB0aWxlIGZvciBhIGNhbG0gbG9vay4nLAogICAgZGltZW5zaW9uczogJzEyIGluLiDDlyAyNCBpbi4gwrcgMy84IGluLiB0aGljaycsCiAgICB0aGlja25lc3M6ICczLzggaW4uJywKICAgIGNvdmVyYWdlU3FmdDogMTYsCiAgICBjb3ZlcmFnZUxhYmVsOiAnMTYgc3EgZnQgcGVyIGNhc2UnLAogICAgc2FsZVVuaXQ6ICdjYXNlJywKICAgIHByaWNlOiAzNSwKICAgIGxpbms6IGhvbWVEZXBvdFNlYXJjaExpbmsoJ1RyYWZmaWNNYXN0ZXIgQ2FzdGxlIEdyYXkgMTIgaW4uIHggMjQgaW4uIGdsYXplZCBwb3JjZWxhaW4gZmxvb3IgdGlsZSBjYXNlJyksCiAgICBwYXR0ZXJuOiAndGlsZS1zdG9uZScsCiAgICBwYWxldHRlOiBbJyNhOGE3YTEnLCAnIzk2OTU4ZicsICcjYmRiY2I2JywgJyM4MjgxN2InXSwKICAgIHJlY29tbWVuZGVkV2FzdGU6IDEyLAogIH0sCiAgewogICAgaWQ6ICdjYXJwZXQtc29mdC10YXVwZScsCiAgICBjYXRlZ29yeTogJ2NhcnBldCcsCiAgICBicmFuZDogJ1NUQUlOTUFTVEVSJywKICAgIG5hbWU6ICdFc3NlbnRpYWxzIFNvZnQgQ2hhcm0gVGV4dHVyZWQgQ2FycGV0JywKICAgIHNob3J0TmFtZTogJ1NvZnQgQ2hhcm0gY2FycGV0JywKICAgIGRlc2NyaXB0aW9uOgogICAgICAnQSBzb2Z0LCBsb3ctcGF0dGVybiBjYXJwZXQgc29sZCBjdXQgdG8gbGVuZ3RoLiBHb29kIGZvciBiZWRyb29tcywgY2xvc2V0cyBhbmQgZmFtaWx5IHJvb21zLiBTdGFpbi1yZXNpc3RhbnQgZmliZXJzIHN1aXQgYnVzeSBob21lcy4nLAogICAgZGltZW5zaW9uczogJzEyIGZ0LiByb2xsIHdpZHRoIMK3IGN1dCB0byBsZW5ndGgnLAogICAgdGhpY2tuZXNzOiAnUGx1c2ggdGV4dHVyZWQgcGlsZScsCiAgICBjb3ZlcmFnZVNxZnQ6IDEsCiAgICBjb3ZlcmFnZUxhYmVsOiAnUHJpY2VkIGFuZCBjdXQgcGVyIHNxIGZ0JywKICAgIHNhbGVVbml0OiAnc3EgZnQnLAogICAgcHJpY2U6IDIuNzksCiAgICBsaW5rOiBob21lRGVwb3RTZWFyY2hMaW5rKCdTVEFJTk1BU1RFUiBFc3NlbnRpYWxzIFNvZnQgQ2hhcm0gdGV4dHVyZWQgY2FycGV0IHBlciBzcSBmdCcpLAogICAgcGF0dGVybjogJ2NhcnBldCcsCiAgICBwYWxldHRlOiBbJyNiOGFiOWMnLCAnI2E4OWE4YicsICcjYzliZGFmJywgJyM5NzhhN2MnXSwKICAgIHJlY29tbWVuZGVkV2FzdGU6IDEyLAogICAgYmFkZ2U6ICdNb3N0IHJlY29tbWVuZGVkJywKICAgIG5vdGU6ICdDYXJwZXQgaXMgZXN0aW1hdGVkIGJ5IGFyZWEuIFRoZSBpbnN0YWxsZXIgd2lsbCBjb25maXJtIHJvbGwgd2lkdGgsIHNlYW1zIGFuZCBzdHJldGNoIGRpcmVjdGlvbi4nLAogIH0sCiAgewogICAgaWQ6ICdjYXJwZXQtcGx1c2gtY3JlYW0nLAogICAgY2F0ZWdvcnk6ICdjYXJwZXQnLAogICAgYnJhbmQ6ICdNb2hhd2snLAogICAgbmFtZTogJ1NtYXJ0U3RyYW5kIFNpbGsgUGx1c2ggQ2FycGV0JywKICAgIHNob3J0TmFtZTogJ1NtYXJ0U3RyYW5kIHBsdXNoJywKICAgIGRlc2NyaXB0aW9uOgogICAgICAnQSBkZW5zZXIsIHNvZnRlciBjYXJwZXQgd2l0aCBhIGxpZ2h0IGNyZWFtIHRvbmUuIEEgY29tZm9ydGFibGUgdXBncmFkZSBmb3IgcHJpbWFyeSBiZWRyb29tcyBhbmQgc3RhaXJzLicsCiAgICBkaW1lbnNpb25zOiAnMTIgZnQuIHJvbGwgd2lkdGggwrcgY3V0IHRvIGxlbmd0aCcsCiAgICB0aGlja25lc3M6ICdEZWVwIHBsdXNoIHBpbGUnLAogICAgY292ZXJhZ2VTcWZ0OiAxLAogICAgY292ZXJhZ2VMYWJlbDogJ1ByaWNlZCBhbmQgY3V0IHBlciBzcSBmdCcsCiAgICBzYWxlVW5pdDogJ3NxIGZ0JywKICAgIHByaWNlOiA0LjI5LAogICAgbGluazogaG9tZURlcG90U2VhcmNoTGluaygnTW9oYXdrIFNtYXJ0U3RyYW5kIFNpbGsgcGx1c2ggY2FycGV0IHBlciBzcSBmdCcpLAogICAgcGF0dGVybjogJ2NhcnBldCcsCiAgICBwYWxldHRlOiBbJyNkOGNkYmMnLCAnI2M5YmRhYicsICcjZTZkY2NkJywgJyNiOWFkOWInXSwKICAgIHJlY29tbWVuZGVkV2FzdGU6IDEyLAogIH0sCiAgewogICAgaWQ6ICdjYXJwZXQtdGlsZS1ncmVpZ2UnLAogICAgY2F0ZWdvcnk6ICdjYXJwZXQnLAogICAgYnJhbmQ6ICdIb21lIERlY29yYXRvcnMgQ29sbGVjdGlvbicsCiAgICBuYW1lOiAnU2t5bGluZSBHcmVpZ2UgUGVlbC1hbmQtU3RpY2sgQ2FycGV0IFRpbGUnLAogICAgc2hvcnROYW1lOiAnU2t5bGluZSBjYXJwZXQgdGlsZScsCiAgICBkZXNjcmlwdGlvbjoKICAgICAgJ0EgRElZLWZyaWVuZGx5IGNhcnBldCB0aWxlIGZvciBiYXNlbWVudHMsIHBsYXlyb29tcyBhbmQgaG9tZSBvZmZpY2VzLiBSZXBsYWNlIG9uZSB0aWxlIGluc3RlYWQgb2YgdGhlIHdob2xlIHJvb20gYWZ0ZXIgYSBzcGlsbC4nLAogICAgZGltZW5zaW9uczogJzI0IGluLiDDlyAyNCBpbi4gdGlsZXMgwrcgMTkgdGlsZXMgcGVyIGNhc2UnLAogICAgdGhpY2tuZXNzOiAnUGVlbC1hbmQtc3RpY2sgYmFja2luZycsCiAgICBjb3ZlcmFnZVNxZnQ6IDE2LjE1LAogICAgY292ZXJhZ2VMYWJlbDogJzE2LjE1IHNxIGZ0IHBlciBjYXNlJywKICAgIHNhbGVVbml0OiAnY2FzZScsCiAgICBwcmljZTogMjQsCiAgICBsaW5rOiBob21lRGVwb3RTZWFyY2hMaW5rKCdIb21lIERlY29yYXRvcnMgQ29sbGVjdGlvbiBTa3lsaW5lIGdyZWlnZSAyNCBpbi4geCAyNCBpbi4gY2FycGV0IHRpbGUgMTYuMTUgc3EgZnQgY2FzZScpLAogICAgcGF0dGVybjogJ2NhcnBldC10aWxlJywKICAgIHBhbGV0dGU6IFsnI2E3OWU5MicsICcjOTU4YzgwJywgJyNiYmIyYTYnLCAnIzgxNzk2ZSddLAogICAgcmVjb21tZW5kZWRXYXN0ZTogMTAsCiAgfSwKICB7CiAgICBpZDogJ2NvbmNyZXRlLW92ZXJsYXknLAogICAgY2F0ZWdvcnk6ICdjb25jcmV0ZScsCiAgICBicmFuZDogJ0RlY28tQ3JldGUnLAogICAgbmFtZTogJ0NvbmNyZXRlIE92ZXJsYXkgRmluaXNoaW5nIE1peCAoNDAgbGIuIGJhZyknLAogICAgc2hvcnROYW1lOiAnQ29uY3JldGUgb3ZlcmxheScsCiAgICBkZXNjcmlwdGlvbjoKICAgICAgJ0EgdHJvd2VsLW9uIGNlbWVudCBvdmVybGF5IGZvciBnaXZpbmcgYW4gZXhpc3Rpbmcgc2xhYiBhIGZyZXNoLCBzbW9vdGggZmluaXNoLiBEZWNvcmF0aXZlIHN0YWlucyBhbmQgc2VhbGVycyBhcmUgc29sZCBzZXBhcmF0ZWx5LicsCiAgICBkaW1lbnNpb25zOiAnNDAgbGIuIGJhZyDCtyBjb3ZlcnMgYWJvdXQgNDAgc3EgZnQgYXQgMS84IGluLicsCiAgICB0aGlja25lc3M6ICcxLzggaW4uIGZpbmlzaCBjb2F0JywKICAgIGNvdmVyYWdlU3FmdDogNDAsCiAgICBjb3ZlcmFnZUxhYmVsOiAn4omINDAgc3EgZnQgcGVyIDQwIGxiLiBiYWcgYXQgMS84IGluLicsCiAgICBzYWxlVW5pdDogJ2JhZycsCiAgICBwcmljZTogMzUsCiAgICBsaW5rOiBob21lRGVwb3RTZWFyY2hMaW5rKCdEZWNvLUNyZXRlIDQwIGxiLiBjb25jcmV0ZSBvdmVybGF5IGZpbmlzaGluZyBtaXgnKSwKICAgIHBhdHRlcm46ICdjb25jcmV0ZScsCiAgICBwYWxldHRlOiBbJyNiOGI2YjAnLCAnI2E1YTM5ZCcsICcjY2JjOWMzJywgJyM5MThmODknXSwKICAgIHJlY29tbWVuZGVkV2FzdGU6IDEwLAogICAgbm90ZTogJ0ZpbmlzaCBvdmVybGF5IG9ubHkuIEEgc3RydWN0dXJhbCBzbGFiLCByZXBhaXIgb3IgcG91ciBpcyBhIHNlcGFyYXRlIGNvbnRyYWN0b3IgaXRlbS4nLAogIH0sCiAgewogICAgaWQ6ICdjb25jcmV0ZS1zbGFiLW1peCcsCiAgICBjYXRlZ29yeTogJ2NvbmNyZXRlJywKICAgIGJyYW5kOiAnUXVpa3JldGUnLAogICAgbmFtZTogJ0hpZ2ggU3RyZW5ndGggQ29uY3JldGUgTWl4ICg4MCBsYi4gYmFnKScsCiAgICBzaG9ydE5hbWU6ICdDb25jcmV0ZSBzbGFiIG1peCcsCiAgICBkZXNjcmlwdGlvbjoKICAgICAgJ0JhZ2dlZCBjb25jcmV0ZSBmb3IgYSBuZXcgZmxvb3Igc2xhYi4gVGhlIGNhbGN1bGF0aW9uIGJlbG93IGFzc3VtZXMgYSA0IGluLiB0aGljayBzbGFiLiBBZGQgcmViYXIsIGZvcm1zIGFuZCBsYWJvciBzZXBhcmF0ZWx5LicsCiAgICBkaW1lbnNpb25zOiAnODAgbGIuIGJhZyDCtyB5aWVsZHMgYWJvdXQgMC42IGN1IGZ0JywKICAgIHRoaWNrbmVzczogJzQgaW4uIHNsYWIgYXNzdW1lZCcsCiAgICBjb3ZlcmFnZVNxZnQ6IDEuOCwKICAgIGNvdmVyYWdlTGFiZWw6ICfiiYgxLjggc3EgZnQgcGVyIGJhZyBhdCA0IGluLiB0aGljaycsCiAgICBzYWxlVW5pdDogJ2JhZycsCiAgICBwcmljZTogOCwKICAgIGxpbms6IGhvbWVEZXBvdFNlYXJjaExpbmsoJ1F1aWtyZXRlIEhpZ2ggU3RyZW5ndGggQ29uY3JldGUgTWl4IDgwIGxiLiBiYWcnKSwKICAgIHBhdHRlcm46ICdjb25jcmV0ZScsCiAgICBwYWxldHRlOiBbJyNiNWIzYWQnLCAnI2EzYTE5YicsICcjYzhjNmMwJywgJyM4ZjhkODcnXSwKICAgIHJlY29tbWVuZGVkV2FzdGU6IDEwLAogICAgbm90ZTogJ0ZvciBhIG5ldyA0IGluLiBzbGFiLiBNb3N0IHByb2plY3RzIGF0IHRoaXMgc2NhbGUgYXJlIHBvdXJlZCBhbmQgZmluaXNoZWQgYnkgYSBjb25jcmV0ZSBjb250cmFjdG9yLicsCiAgfSwKXTsKCmV4cG9ydCBjb25zdCBERUZBVUxUX0ZMT09SSU5HX0lEID0gJ2hhcmR3b29kLW9hay1uYXR1cmFsJzsKCmV4cG9ydCBmdW5jdGlvbiBnZXRGbG9vcmluZ1Byb2R1Y3QoaWQ6IHN0cmluZyB8IHVuZGVmaW5lZCk6IEZsb29yaW5nUHJvZHVjdCB7CiAgcmV0dXJuIEZMT09SSU5HX1BST0RVQ1RTLmZpbmQoKHApID0+IHAuaWQgPT09IGlkKSA/PyBGTE9PUklOR19QUk9EVUNUU1swXTsKfQoKZXhwb3J0IGZ1bmN0aW9uIGZsb29yaW5nQ2F0ZWdvcnlMYWJlbChjYXRlZ29yeTogRmxvb3JDYXRlZ29yeSk6IHN0cmluZyB7CiAgcmV0dXJuIEZMT09SX0NBVEVHT1JJRVMuZmluZCgoYykgPT4gYy5pZCA9PT0gY2F0ZWdvcnkpPy5sYWJlbCA/PyBjYXRlZ29yeTsKfQoKLyoqIFNob3J0IHRleHR1cmUgaGludCB1c2VkIGJ5IHRoZSAzRCBzY2VuZSBhbmQgdGhlIDJEIHBhdHRlcm5zLiAqLwpleHBvcnQgZnVuY3Rpb24gZmxvb3JUZXh0dXJlS2V5KHByb2R1Y3Q6IEZsb29yaW5nUHJvZHVjdCk6IHN0cmluZyB7CiAgcmV0dXJuIHByb2R1Y3QucGF0dGVybjsKfQoKZXhwb3J0IGZ1bmN0aW9uIHRha2VvZmZGb3IoCiAgYXJlYVNxZnQ6IG51bWJlciwKICB3YXN0ZVBjdDogbnVtYmVyLAogIHByb2R1Y3Q6IEZsb29yaW5nUHJvZHVjdCwKKTogewogIGFyZWFTcWZ0OiBudW1iZXI7CiAgd2FzdGVTcWZ0OiBudW1iZXI7CiAgcmVxdWlyZWRTcWZ0OiBudW1iZXI7CiAgcXVhbnRpdHk6IG51bWJlcjsKICBwdXJjaGFzZWRTcWZ0OiBudW1iZXI7CiAgbGVmdG92ZXJTcWZ0OiBudW1iZXI7CiAgY29zdDogbnVtYmVyOwp9IHsKICBjb25zdCB3YXN0ZVNxZnQgPSBhcmVhU3FmdCAqICh3YXN0ZVBjdCAvIDEwMCk7CiAgY29uc3QgcmVxdWlyZWRTcWZ0ID0gYXJlYVNxZnQgKyB3YXN0ZVNxZnQ7CiAgY29uc3QgcmF3UXVhbnRpdHkgPSBwcm9kdWN0LmNvdmVyYWdlU3FmdCA+IDAgPyByZXF1aXJlZFNxZnQgLyBwcm9kdWN0LmNvdmVyYWdlU3FmdCA6IDA7CiAgY29uc3QgcXVhbnRpdHkgPSBNYXRoLm1heCgwLCBNYXRoLmNlaWwocmF3UXVhbnRpdHkgLSAxZS05KSk7CiAgY29uc3QgcHVyY2hhc2VkU3FmdCA9IHF1YW50aXR5ICogcHJvZHVjdC5jb3ZlcmFnZVNxZnQ7CiAgcmV0dXJuIHsKICAgIGFyZWFTcWZ0LAogICAgd2FzdGVTcWZ0LAogICAgcmVxdWlyZWRTcWZ0LAogICAgcXVhbnRpdHksCiAgICBwdXJjaGFzZWRTcWZ0LAogICAgbGVmdG92ZXJTcWZ0OiBwdXJjaGFzZWRTcWZ0IC0gcmVxdWlyZWRTcWZ0LAogICAgY29zdDogcXVhbnRpdHkgKiBwcm9kdWN0LnByaWNlLAogIH07Cn0KCmV4cG9ydCBmdW5jdGlvbiBxdWFudGl0eVVuaXRMYWJlbChwcm9kdWN0OiBGbG9vcmluZ1Byb2R1Y3QsIHF1YW50aXR5OiBudW1iZXIpOiBzdHJpbmcgewogIHN3aXRjaCAocHJvZHVjdC5zYWxlVW5pdCkgewogICAgY2FzZSAnY2FzZSc6CiAgICAgIHJldHVybiBxdWFudGl0eSA9PT0gMSA/ICdjYXNlJyA6ICdjYXNlcyc7CiAgICBjYXNlICdiYWcnOgogICAgICByZXR1cm4gcXVhbnRpdHkgPT09IDEgPyAnYmFnJyA6ICdiYWdzJzsKICAgIGNhc2UgJ2xpbmVhciBmdCc6CiAgICAgIHJldHVybiAnbGluZWFyIGZ0JzsKICAgIGNhc2UgJ3NxIGZ0JzoKICAgICAgcmV0dXJuICdzcSBmdCc7CiAgfQp9Cg==
+export type FloorCategory = 'hardwood' | 'laminate' | 'vinyl' | 'tile' | 'carpet' | 'concrete';
+
+export type FloorPattern =
+  | 'oak'
+  | 'walnut'
+  | 'laminate'
+  | 'herringbone'
+  | 'lvp'
+  | 'sheet'
+  | 'tile-wood'
+  | 'tile-stone'
+  | 'carpet'
+  | 'carpet-tile'
+  | 'concrete';
+
+export type SaleUnit = 'case' | 'linear ft' | 'sq ft' | 'bag';
+
+export interface FlooringProduct {
+  id: string;
+  category: FloorCategory;
+  brand: string;
+  name: string;
+  shortName: string;
+  description: string;
+  dimensions: string;
+  thickness: string;
+  /** Square feet covered by one purchase unit. */
+  coverageSqft: number;
+  coverageLabel: string;
+  saleUnit: SaleUnit;
+  /** Estimated price for one purchase unit. */
+  price: number;
+  /** Home Depot search link for this product line. */
+  link: string;
+  pattern: FloorPattern;
+  palette: [string, string, string, string];
+  recommendedWaste: number;
+  badge?: string;
+  note?: string;
+}
+
+export interface FloorCategoryMeta {
+  id: FloorCategory | 'all';
+  label: string;
+  blurb: string;
+}
+
+export const FLOOR_CATEGORIES: FloorCategoryMeta[] = [
+  { id: 'all', label: 'All floors', blurb: 'Every finish in the catalog' },
+  { id: 'hardwood', label: 'Hardwood', blurb: 'Solid and engineered planks' },
+  { id: 'laminate', label: 'Laminate', blurb: 'Click-lock wood looks' },
+  { id: 'vinyl', label: 'Vinyl & linoleum', blurb: 'Waterproof LVP and sheet goods' },
+  { id: 'tile', label: 'Tile', blurb: 'Porcelain and ceramic' },
+  { id: 'carpet', label: 'Carpet', blurb: 'Roll goods and carpet tile' },
+  { id: 'concrete', label: 'Concrete', blurb: 'Overlay and slab mixes' },
+];
+
+export function homeDepotSearchLink(query: string): string {
+  return `https://www.homedepot.com/s/${encodeURIComponent(query)}`;
+}
+
+export const FLOORING_PRODUCTS: FlooringProduct[] = [
+  {
+    id: 'hardwood-oak-natural',
+    category: 'hardwood',
+    brand: 'Home Legend',
+    name: 'Oak Natural Solid Hardwood Flooring',
+    shortName: 'Oak Natural hardwood',
+    description:
+      'A warm, light oak that works in living rooms, dining rooms and bedrooms. Solid 3/4 in. planks can be sanded and refinished later.',
+    dimensions: '3/4 in. thick × 5 in. wide · random lengths',
+    thickness: '3/4 in.',
+    coverageSqft: 23.5,
+    coverageLabel: '23.5 sq ft per case',
+    saleUnit: 'case',
+    price: 119,
+    link: homeDepotSearchLink('Home Legend Oak Natural 3/4 in. x 5 in. Solid Hardwood Flooring 23.5 sq ft case'),
+    pattern: 'oak',
+    palette: ['#c99a62', '#b78750', '#ddb987', '#a17440'],
+    recommendedWaste: 10,
+    badge: 'Most recommended',
+  },
+  {
+    id: 'hardwood-walnut-engineered',
+    category: 'hardwood',
+    brand: 'Bruce',
+    name: 'Natural Reflections Walnut Engineered Hardwood',
+    shortName: 'Walnut engineered hardwood',
+    description:
+      'A deeper brown engineered plank with a smooth finish. Good for main rooms and hallways where a richer tone is wanted.',
+    dimensions: '3/8 in. thick × 5 in. wide · varying lengths',
+    thickness: '3/8 in.',
+    coverageSqft: 25.92,
+    coverageLabel: '25.92 sq ft per case',
+    saleUnit: 'case',
+    price: 112,
+    link: homeDepotSearchLink('Bruce Natural Reflections engineered hardwood 5 in. 25.92 sq ft case'),
+    pattern: 'walnut',
+    palette: ['#805b41', '#6d4b34', '#9c7658', '#5d402d'],
+    recommendedWaste: 10,
+  },
+  {
+    id: 'laminate-gray-oak',
+    category: 'laminate',
+    brand: 'Home Decorators Collection',
+    name: 'Gray Oak Click-Lock Laminate Flooring',
+    shortName: 'Gray Oak laminate',
+    description:
+      'A cool gray-brown laminate that hides dust and footprints. The click-lock edge is a practical choice for busy family rooms.',
+    dimensions: '12 mm thick × 7.5 in. wide × 50.75 in. long',
+    thickness: '12 mm',
+    coverageSqft: 22.84,
+    coverageLabel: '22.84 sq ft per case',
+    saleUnit: 'case',
+    price: 64,
+    link: homeDepotSearchLink('Home Decorators Collection Gray Oak 12 mm 7.5 in. laminate flooring 22.84 sq ft case'),
+    pattern: 'laminate',
+    palette: ['#a49a8c', '#8f8578', '#b9b0a3', '#7c7368'],
+    recommendedWaste: 8,
+    badge: 'Best value',
+  },
+  {
+    id: 'laminate-honey-oak',
+    category: 'laminate',
+    brand: 'Mohawk',
+    name: 'RevWood Honey Oak Waterproof Laminate',
+    shortName: 'Honey Oak laminate',
+    description:
+      'A golden oak laminate with a water-resistant core. A budget-friendly look for rentals, hallways and family rooms.',
+    dimensions: '9.5 in. wide × 54.3 in. long · 12 mm thick',
+    thickness: '12 mm',
+    coverageSqft: 26.2,
+    coverageLabel: '26.2 sq ft per case',
+    saleUnit: 'case',
+    price: 91,
+    link: homeDepotSearchLink('Mohawk RevWood Honey Oak waterproof laminate flooring case'),
+    pattern: 'laminate',
+    palette: ['#c5965d', '#b2834c', '#d7ae7a', '#9b6e3e'],
+    recommendedWaste: 8,
+  },
+  {
+    id: 'vinyl-sterling-oak',
+    category: 'vinyl',
+    brand: 'LifeProof',
+    name: 'Sterling Oak Luxury Vinyl Plank',
+    shortName: 'Sterling Oak LVP',
+    description:
+      'A waterproof rigid-core plank with a soft gray-brown oak look. Good for kitchens, baths, laundry rooms and basements.',
+    dimensions: '8.7 in. wide × 52.8 in. long · 7 mm thick',
+    thickness: '7 mm',
+    coverageSqft: 30.5,
+    coverageLabel: '30.5 sq ft per case',
+    saleUnit: 'case',
+    price: 113,
+    link: homeDepotSearchLink('LifeProof Sterling Oak 8.7 in. x 52.8 in. Luxury Vinyl Plank Flooring 30.5 sq ft case'),
+    pattern: 'lvp',
+    palette: ['#b9ad9c', '#a79a88', '#cec3b4', '#958877'],
+    recommendedWaste: 8,
+    badge: 'Most popular',
+  },
+  {
+    id: 'vinyl-limestone-tile',
+    category: 'vinyl',
+    brand: 'LifeProof',
+    name: 'Limestone Groutable Luxury Vinyl Tile',
+    shortName: 'Limestone vinyl tile',
+    description:
+      'A stone-look vinyl tile with grout lines. A quiet, warm choice for basements and utility rooms.',
+    dimensions: '12 in. × 24 in. · 6 mm thick',
+    thickness: '6 mm',
+    coverageSqft: 24,
+    coverageLabel: '24 sq ft per case',
+    saleUnit: 'case',
+    price: 72,
+    link: homeDepotSearchLink('LifeProof limestone 12 in. x 24 in. groutable luxury vinyl tile case'),
+    pattern: 'tile-stone',
+    palette: ['#b7b3a8', '#a39e92', '#c9c5ba', '#8d887c'],
+    recommendedWaste: 10,
+  },
+  {
+    id: 'vinyl-sheet-permastone',
+    category: 'vinyl',
+    brand: 'Tarkett',
+    name: 'Permastone Sheet Vinyl (12 ft. roll)',
+    shortName: 'Permastone sheet vinyl',
+    description:
+      'A single-sheet vinyl floor with a stone-look print. Fewer seams than tile and easy to clean. Rooms wider than 12 ft. need a seam plan.',
+    dimensions: '12 ft. wide roll · cut to length',
+    thickness: '0.08 in.',
+    coverageSqft: 12,
+    coverageLabel: '12 sq ft per linear ft (12 ft. roll)',
+    saleUnit: 'linear ft',
+    price: 29.9,
+    link: homeDepotSearchLink('Tarkett Permastone 12 ft. sheet vinyl flooring cut to length'),
+    pattern: 'sheet',
+    palette: ['#d8cfbf', '#c8bda9', '#e7dfd2', '#b8ab96'],
+    recommendedWaste: 10,
+    note: 'Sheet goods are estimated by roll width. Confirm seams and cut direction before ordering.',
+  },
+  {
+    id: 'tile-wood-look',
+    category: 'tile',
+    brand: 'Marazzi',
+    name: 'Montagna Wood Vintage Chic Porcelain Tile',
+    shortName: 'Wood-look porcelain',
+    description:
+      'A wood-grain porcelain plank that handles water, pets and heavy traffic. A strong pick for kitchens, halls and mudrooms.',
+    dimensions: '6 in. × 24 in. · 3/8 in. thick',
+    thickness: '3/8 in.',
+    coverageSqft: 15.36,
+    coverageLabel: '15.36 sq ft per case',
+    saleUnit: 'case',
+    price: 51,
+    link: homeDepotSearchLink('Marazzi Montagna Wood Vintage Chic 6 in. x 24 in. porcelain tile 15.36 sq ft case'),
+    pattern: 'tile-wood',
+    palette: ['#a78662', '#92734f', '#bea07d', '#7e6243'],
+    recommendedWaste: 12,
+    badge: 'Most recommended',
+  },
+  {
+    id: 'tile-castle-gray',
+    category: 'tile',
+    brand: 'TrafficMaster',
+    name: 'Castle Gray Glazed Porcelain Floor Tile',
+    shortName: 'Castle Gray porcelain',
+    description:
+      'A large-format stone-look tile for bathrooms, entries and laundry rooms. Use a grout color that matches the tile for a calm look.',
+    dimensions: '12 in. × 24 in. · 3/8 in. thick',
+    thickness: '3/8 in.',
+    coverageSqft: 16,
+    coverageLabel: '16 sq ft per case',
+    saleUnit: 'case',
+    price: 35,
+    link: homeDepotSearchLink('TrafficMaster Castle Gray 12 in. x 24 in. glazed porcelain floor tile case'),
+    pattern: 'tile-stone',
+    palette: ['#a8a7a1', '#96958f', '#bdbcb6', '#82817b'],
+    recommendedWaste: 12,
+  },
+  {
+    id: 'carpet-soft-taupe',
+    category: 'carpet',
+    brand: 'STAINMASTER',
+    name: 'Essentials Soft Charm Textured Carpet',
+    shortName: 'Soft Charm carpet',
+    description:
+      'A soft, low-pattern carpet sold cut to length. Good for bedrooms, closets and family rooms. Stain-resistant fibers suit busy homes.',
+    dimensions: '12 ft. roll width · cut to length',
+    thickness: 'Plush textured pile',
+    coverageSqft: 1,
+    coverageLabel: 'Priced and cut per sq ft',
+    saleUnit: 'sq ft',
+    price: 2.79,
+    link: homeDepotSearchLink('STAINMASTER Essentials Soft Charm textured carpet per sq ft'),
+    pattern: 'carpet',
+    palette: ['#b8ab9c', '#a89a8b', '#c9bdaf', '#978a7c'],
+    recommendedWaste: 12,
+    badge: 'Most recommended',
+    note: 'Carpet is estimated by area. The installer will confirm roll width, seams and stretch direction.',
+  },
+  {
+    id: 'carpet-plush-cream',
+    category: 'carpet',
+    brand: 'Mohawk',
+    name: 'SmartStrand Silk Plush Carpet',
+    shortName: 'SmartStrand plush',
+    description:
+      'A denser, softer carpet with a light cream tone. A comfortable upgrade for primary bedrooms and stairs.',
+    dimensions: '12 ft. roll width · cut to length',
+    thickness: 'Deep plush pile',
+    coverageSqft: 1,
+    coverageLabel: 'Priced and cut per sq ft',
+    saleUnit: 'sq ft',
+    price: 4.29,
+    link: homeDepotSearchLink('Mohawk SmartStrand Silk plush carpet per sq ft'),
+    pattern: 'carpet',
+    palette: ['#d8cdbc', '#c9bdab', '#e6dccd', '#b9ad9b'],
+    recommendedWaste: 12,
+  },
+  {
+    id: 'carpet-tile-greige',
+    category: 'carpet',
+    brand: 'Home Decorators Collection',
+    name: 'Skyline Greige Peel-and-Stick Carpet Tile',
+    shortName: 'Skyline carpet tile',
+    description:
+      'A DIY-friendly carpet tile for basements, playrooms and home offices. Replace one tile instead of the whole room after a spill.',
+    dimensions: '24 in. × 24 in. tiles · 19 tiles per case',
+    thickness: 'Peel-and-stick backing',
+    coverageSqft: 16.15,
+    coverageLabel: '16.15 sq ft per case',
+    saleUnit: 'case',
+    price: 24,
+    link: homeDepotSearchLink('Home Decorators Collection Skyline greige 24 in. x 24 in. carpet tile 16.15 sq ft case'),
+    pattern: 'carpet-tile',
+    palette: ['#a79e92', '#958c80', '#bbb2a6', '#81796e'],
+    recommendedWaste: 10,
+  },
+  {
+    id: 'concrete-overlay',
+    category: 'concrete',
+    brand: 'Deco-Crete',
+    name: 'Concrete Overlay Finishing Mix (40 lb. bag)',
+    shortName: 'Concrete overlay',
+    description:
+      'A trowel-on cement overlay for giving an existing slab a fresh, smooth finish. Decorative stains and sealers are sold separately.',
+    dimensions: '40 lb. bag · covers about 40 sq ft at 1/8 in.',
+    thickness: '1/8 in. finish coat',
+    coverageSqft: 40,
+    coverageLabel: '≈40 sq ft per 40 lb. bag at 1/8 in.',
+    saleUnit: 'bag',
+    price: 35,
+    link: homeDepotSearchLink('Deco-Crete 40 lb. concrete overlay finishing mix'),
+    pattern: 'concrete',
+    palette: ['#b8b6b0', '#a5a39d', '#cbc9c3', '#918f89'],
+    recommendedWaste: 10,
+    note: 'Finish overlay only. A structural slab, repair or pour is a separate contractor item.',
+  },
+  {
+    id: 'concrete-slab-mix',
+    category: 'concrete',
+    brand: 'Quikrete',
+    name: 'High Strength Concrete Mix (80 lb. bag)',
+    shortName: 'Concrete slab mix',
+    description:
+      'Bagged concrete for a new floor slab. The calculation below assumes a 4 in. thick slab. Add rebar, forms and labor separately.',
+    dimensions: '80 lb. bag · yields about 0.6 cu ft',
+    thickness: '4 in. slab assumed',
+    coverageSqft: 1.8,
+    coverageLabel: '≈1.8 sq ft per bag at 4 in. thick',
+    saleUnit: 'bag',
+    price: 8,
+    link: homeDepotSearchLink('Quikrete High Strength Concrete Mix 80 lb. bag'),
+    pattern: 'concrete',
+    palette: ['#b5b3ad', '#a3a19b', '#c8c6c0', '#8f8d87'],
+    recommendedWaste: 10,
+    note: 'For a new 4 in. slab. Most projects at this scale are poured and finished by a concrete contractor.',
+  },
+];
+
+export const DEFAULT_FLOORING_ID = 'hardwood-oak-natural';
+
+export function getFlooringProduct(id: string | undefined): FlooringProduct {
+  return FLOORING_PRODUCTS.find((p) => p.id === id) ?? FLOORING_PRODUCTS[0];
+}
+
+export function flooringCategoryLabel(category: FloorCategory): string {
+  return FLOOR_CATEGORIES.find((c) => c.id === category)?.label ?? category;
+}
+
+/** Short texture hint used by the 3D scene and the 2D patterns. */
+export function floorTextureKey(product: FlooringProduct): string {
+  return product.pattern;
+}
+
+export function takeoffFor(
+  areaSqft: number,
+  wastePct: number,
+  product: FlooringProduct,
+): {
+  areaSqft: number;
+  wasteSqft: number;
+  requiredSqft: number;
+  quantity: number;
+  purchasedSqft: number;
+  leftoverSqft: number;
+  cost: number;
+} {
+  const wasteSqft = areaSqft * (wastePct / 100);
+  const requiredSqft = areaSqft + wasteSqft;
+  const rawQuantity = product.coverageSqft > 0 ? requiredSqft / product.coverageSqft : 0;
+  const quantity = Math.max(0, Math.ceil(rawQuantity - 1e-9));
+  const purchasedSqft = quantity * product.coverageSqft;
+  return {
+    areaSqft,
+    wasteSqft,
+    requiredSqft,
+    quantity,
+    purchasedSqft,
+    leftoverSqft: purchasedSqft - requiredSqft,
+    cost: quantity * product.price,
+  };
+}
+
+export function quantityUnitLabel(product: FlooringProduct, quantity: number): string {
+  switch (product.saleUnit) {
+    case 'case':
+      return quantity === 1 ? 'case' : 'cases';
+    case 'bag':
+      return quantity === 1 ? 'bag' : 'bags';
+    case 'linear ft':
+      return 'linear ft';
+    case 'sq ft':
+      return 'sq ft';
+  }
+}

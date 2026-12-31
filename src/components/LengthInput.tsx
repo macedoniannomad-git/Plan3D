@@ -1,1 +1,104 @@
-aW1wb3J0IHsgY2xhbXAsIGNtVG9GdEluLCBmdEluVG9DbSB9IGZyb20gJy4uL2xpYi9mb3JtYXQnOwppbXBvcnQgdHlwZSB7IFVuaXRzIH0gZnJvbSAnLi4vdHlwZXMnOwoKaW50ZXJmYWNlIExlbmd0aElucHV0UHJvcHMgewogIHZhbHVlQ206IG51bWJlcjsKICBvbkNoYW5nZTogKHZhbHVlQ206IG51bWJlcikgPT4gdm9pZDsKICB1bml0czogVW5pdHM7CiAgbWluPzogbnVtYmVyOwogIG1heD86IG51bWJlcjsKICBpZD86IHN0cmluZzsKICBhcmlhTGFiZWw/OiBzdHJpbmc7CiAgY29tcGFjdD86IGJvb2xlYW47Cn0KCi8qKgogKiBUd28tcGFydCBmZWV0IGFuZCBpbmNoZXMgaW5wdXQsIG9yIGEgc2luZ2xlIGNlbnRpbWV0ZXIgaW5wdXQuIFZhbHVlcyBhcmUKICogYWx3YXlzIHN0b3JlZCBpbiBjZW50aW1ldGVycy4KICovCmV4cG9ydCBmdW5jdGlvbiBMZW5ndGhJbnB1dCh7CiAgdmFsdWVDbSwKICBvbkNoYW5nZSwKICB1bml0cywKICBtaW4gPSAwLAogIG1heCA9IDEwMDAwMCwKICBpZCwKICBhcmlhTGFiZWwsCiAgY29tcGFjdCA9IGZhbHNlLAp9OiBMZW5ndGhJbnB1dFByb3BzKSB7CiAgaWYgKHVuaXRzID09PSAnbWV0cmljJykgewogICAgY29uc3QgZGlzcGxheSA9IE1hdGgucm91bmQodmFsdWVDbSAqIDEwKSAvIDEwOwogICAgcmV0dXJuICgKICAgICAgPHNwYW4gY2xhc3NOYW1lPXtgbGVuZ3RoLWlucHV0ICR7Y29tcGFjdCA/ICdpcy1jb21wYWN0JyA6ICcnfWB9PgogICAgICAgIDxpbnB1dAogICAgICAgICAgaWQ9e2lkfQogICAgICAgICAgY2xhc3NOYW1lPSJpbnB1dCBsZW5ndGgtcGFydCBsZW5ndGgtbWV0cmljIgogICAgICAgICAgdHlwZT0ibnVtYmVyIgogICAgICAgICAgaW5wdXRNb2RlPSJkZWNpbWFsIgogICAgICAgICAgbWluPXtNYXRoLnJvdW5kKG1pbil9CiAgICAgICAgICBtYXg9e01hdGgucm91bmQobWF4KX0KICAgICAgICAgIHN0ZXA9ezF9CiAgICAgICAgICB2YWx1ZT17TnVtYmVyLmlzRmluaXRlKGRpc3BsYXkpID8gZGlzcGxheSA6IDB9CiAgICAgICAgICBhcmlhLWxhYmVsPXthcmlhTGFiZWwgPz8gJ0xlbmd0aCBpbiBjZW50aW1ldGVycyd9CiAgICAgICAgICBvbkNoYW5nZT17KGV2ZW50KSA9PiB7CiAgICAgICAgICAgIGNvbnN0IHJhdyA9IGV2ZW50LnRhcmdldC52YWx1ZUFzTnVtYmVyOwogICAgICAgICAgICBpZiAoTnVtYmVyLmlzTmFOKHJhdykpIHJldHVybjsKICAgICAgICAgICAgb25DaGFuZ2UoY2xhbXAocmF3LCBtaW4sIG1heCkpOwogICAgICAgICAgfX0KICAgICAgICAvPgogICAgICAgIDxzcGFuIGNsYXNzTmFtZT0ibGVuZ3RoLXVuaXQiPmNtPC9zcGFuPgogICAgICA8L3NwYW4+CiAgICApOwogIH0KCiAgbGV0IHRvdGFsSW5jaGVzID0gTWF0aC5tYXgoMCwgdmFsdWVDbSAvIDIuNTQpOwogIGxldCBmdCA9IE1hdGguZmxvb3IodG90YWxJbmNoZXMgLyAxMiArIDFlLTYpOwogIGxldCBpbmNoZXMgPSBNYXRoLnJvdW5kKCh0b3RhbEluY2hlcyAtIGZ0ICogMTIpICogMTApIC8gMTA7CiAgaWYgKGluY2hlcyA+PSAxMikgewogICAgZnQgKz0gMTsKICAgIGluY2hlcyA9IDA7CiAgfQoKICBjb25zdCB1cGRhdGUgPSAobmV4dEZ0OiBudW1iZXIsIG5leHRJbjogbnVtYmVyKSA9PiB7CiAgICBjb25zdCBuZXh0Q20gPSBjbGFtcChmdEluVG9DbShuZXh0RnQsIGNsYW1wKG5leHRJbiwgMCwgMTEuOSkpLCBtaW4sIG1heCk7CiAgICBvbkNoYW5nZShNYXRoLnJvdW5kKG5leHRDbSAqIDEwKSAvIDEwKTsKICB9OwoKICByZXR1cm4gKAogICAgPHNwYW4gY2xhc3NOYW1lPXtgbGVuZ3RoLWlucHV0ICR7Y29tcGFjdCA/ICdpcy1jb21wYWN0JyA6ICcnfWB9PgogICAgICA8aW5wdXQKICAgICAgICBpZD17aWR9CiAgICAgICAgY2xhc3NOYW1lPSJpbnB1dCBsZW5ndGgtcGFydCIKICAgICAgICB0eXBlPSJudW1iZXIiCiAgICAgICAgaW5wdXRNb2RlPSJudW1lcmljIgogICAgICAgIG1pbj17MH0KICAgICAgICBtYXg9e01hdGguY2VpbChtYXggLyAzMC40OCl9CiAgICAgICAgc3RlcD17MX0KICAgICAgICB2YWx1ZT17ZnR9CiAgICAgICAgYXJpYS1sYWJlbD17YXJpYUxhYmVsID8gYCR7YXJpYUxhYmVsfSAoZmVldClgIDogJ0ZlZXQnfQogICAgICAgIG9uQ2hhbmdlPXsoZXZlbnQpID0+IHsKICAgICAgICAgIGNvbnN0IHJhdyA9IGV2ZW50LnRhcmdldC52YWx1ZUFzTnVtYmVyOwogICAgICAgICAgaWYgKE51bWJlci5pc05hTihyYXcpKSByZXR1cm47CiAgICAgICAgICB1cGRhdGUoTWF0aC5tYXgoMCwgcmF3KSwgaW5jaGVzKTsKICAgICAgICB9fQogICAgICAvPgogICAgICA8c3BhbiBjbGFzc05hbWU9Imxlbmd0aC11bml0Ij5mdDwvc3Bhbj4KICAgICAgPGlucHV0CiAgICAgICAgY2xhc3NOYW1lPSJpbnB1dCBsZW5ndGgtcGFydCIKICAgICAgICB0eXBlPSJudW1iZXIiCiAgICAgICAgaW5wdXRNb2RlPSJkZWNpbWFsIgogICAgICAgIG1pbj17MH0KICAgICAgICBtYXg9ezExLjl9CiAgICAgICAgc3RlcD17MC41fQogICAgICAgIHZhbHVlPXtpbmNoZXN9CiAgICAgICAgYXJpYS1sYWJlbD17YXJpYUxhYmVsID8gYCR7YXJpYUxhYmVsfSAoaW5jaGVzKWAgOiAnSW5jaGVzJ30KICAgICAgICBvbkNoYW5nZT17KGV2ZW50KSA9PiB7CiAgICAgICAgICBjb25zdCByYXcgPSBldmVudC50YXJnZXQudmFsdWVBc051bWJlcjsKICAgICAgICAgIGlmIChOdW1iZXIuaXNOYU4ocmF3KSkgcmV0dXJuOwogICAgICAgICAgdXBkYXRlKGZ0LCByYXcpOwogICAgICAgIH19CiAgICAgIC8+CiAgICAgIDxzcGFuIGNsYXNzTmFtZT0ibGVuZ3RoLXVuaXQiPmluPC9zcGFuPgogICAgPC9zcGFuPgogICk7Cn0K
+import { clamp, cmToFtIn, ftInToCm } from '../lib/format';
+import type { Units } from '../types';
+
+interface LengthInputProps {
+  valueCm: number;
+  onChange: (valueCm: number) => void;
+  units: Units;
+  min?: number;
+  max?: number;
+  id?: string;
+  ariaLabel?: string;
+  compact?: boolean;
+}
+
+/**
+ * Two-part feet and inches input, or a single centimeter input. Values are
+ * always stored in centimeters.
+ */
+export function LengthInput({
+  valueCm,
+  onChange,
+  units,
+  min = 0,
+  max = 100000,
+  id,
+  ariaLabel,
+  compact = false,
+}: LengthInputProps) {
+  if (units === 'metric') {
+    const display = Math.round(valueCm * 10) / 10;
+    return (
+      <span className={`length-input ${compact ? 'is-compact' : ''}`}>
+        <input
+          id={id}
+          className="input length-part length-metric"
+          type="number"
+          inputMode="decimal"
+          min={Math.round(min)}
+          max={Math.round(max)}
+          step={1}
+          value={Number.isFinite(display) ? display : 0}
+          aria-label={ariaLabel ?? 'Length in centimeters'}
+          onChange={(event) => {
+            const raw = event.target.valueAsNumber;
+            if (Number.isNaN(raw)) return;
+            onChange(clamp(raw, min, max));
+          }}
+        />
+        <span className="length-unit">cm</span>
+      </span>
+    );
+  }
+
+  let totalInches = Math.max(0, valueCm / 2.54);
+  let ft = Math.floor(totalInches / 12 + 1e-6);
+  let inches = Math.round((totalInches - ft * 12) * 10) / 10;
+  if (inches >= 12) {
+    ft += 1;
+    inches = 0;
+  }
+
+  const update = (nextFt: number, nextIn: number) => {
+    const nextCm = clamp(ftInToCm(nextFt, clamp(nextIn, 0, 11.9)), min, max);
+    onChange(Math.round(nextCm * 10) / 10);
+  };
+
+  return (
+    <span className={`length-input ${compact ? 'is-compact' : ''}`}>
+      <input
+        id={id}
+        className="input length-part"
+        type="number"
+        inputMode="numeric"
+        min={0}
+        max={Math.ceil(max / 30.48)}
+        step={1}
+        value={ft}
+        aria-label={ariaLabel ? `${ariaLabel} (feet)` : 'Feet'}
+        onChange={(event) => {
+          const raw = event.target.valueAsNumber;
+          if (Number.isNaN(raw)) return;
+          update(Math.max(0, raw), inches);
+        }}
+      />
+      <span className="length-unit">ft</span>
+      <input
+        className="input length-part"
+        type="number"
+        inputMode="decimal"
+        min={0}
+        max={11.9}
+        step={0.5}
+        value={inches}
+        aria-label={ariaLabel ? `${ariaLabel} (inches)` : 'Inches'}
+        onChange={(event) => {
+          const raw = event.target.valueAsNumber;
+          if (Number.isNaN(raw)) return;
+          update(ft, raw);
+        }}
+      />
+      <span className="length-unit">in</span>
+    </span>
+  );
+}

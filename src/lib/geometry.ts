@@ -1,1 +1,327 @@
-aW1wb3J0IHR5cGUgeyBPcGVuaW5nLCBPcGVuaW5nVHlwZSwgUG9pbnQsIFdhbGwgfSBmcm9tICcuLi90eXBlcyc7CmltcG9ydCB7IGNsYW1wIH0gZnJvbSAnLi9mb3JtYXQnOwoKbGV0IHNlcXVlbmNlID0gMDsKCmV4cG9ydCBmdW5jdGlvbiB1aWQocHJlZml4OiBzdHJpbmcpOiBzdHJpbmcgewogIHNlcXVlbmNlICs9IDE7CiAgcmV0dXJuIGAke3ByZWZpeH0tJHtEYXRlLm5vdygpLnRvU3RyaW5nKDM2KX0tJHtzZXF1ZW5jZS50b1N0cmluZygzNil9YDsKfQoKZXhwb3J0IGZ1bmN0aW9uIGRpc3QoYTogUG9pbnQsIGI6IFBvaW50KTogbnVtYmVyIHsKICByZXR1cm4gTWF0aC5oeXBvdChhLnggLSBiLngsIGEueSAtIGIueSk7Cn0KCmV4cG9ydCBmdW5jdGlvbiB3YWxsU3RhcnQodzogV2FsbCk6IFBvaW50IHsKICByZXR1cm4geyB4OiB3LngxLCB5OiB3LnkxIH07Cn0KCmV4cG9ydCBmdW5jdGlvbiB3YWxsRW5kKHc6IFdhbGwpOiBQb2ludCB7CiAgcmV0dXJuIHsgeDogdy54MiwgeTogdy55MiB9Owp9CgpleHBvcnQgZnVuY3Rpb24gd2FsbExlbmd0aCh3OiBXYWxsKTogbnVtYmVyIHsKICByZXR1cm4gTWF0aC5oeXBvdCh3LngyIC0gdy54MSwgdy55MiAtIHcueTEpOwp9CgpleHBvcnQgZnVuY3Rpb24gd2FsbEFuZ2xlKHc6IFdhbGwpOiBudW1iZXIgewogIHJldHVybiBNYXRoLmF0YW4yKHcueTIgLSB3LnkxLCB3LngyIC0gdy54MSk7Cn0KCmV4cG9ydCBmdW5jdGlvbiBwb2ludE9uV2FsbCh3OiBXYWxsLCBwb3M6IG51bWJlciwgb2Zmc2V0ID0gMCk6IFBvaW50IHsKICBjb25zdCBsZW4gPSB3YWxsTGVuZ3RoKHcpIHx8IDE7CiAgY29uc3QgdXggPSAody54MiAtIHcueDEpIC8gbGVuOwogIGNvbnN0IHV5ID0gKHcueTIgLSB3LnkxKSAvIGxlbjsKICByZXR1cm4gewogICAgeDogdy54MSArIHV4ICogcG9zIC0gdXkgKiBvZmZzZXQsCiAgICB5OiB3LnkxICsgdXkgKiBwb3MgKyB1eCAqIG9mZnNldCwKICB9Owp9CgpleHBvcnQgZnVuY3Rpb24gcHJvamVjdE9uV2FsbCh3OiBXYWxsLCBwOiBQb2ludCk6IHsgcG9zOiBudW1iZXI7IGRpc3RhbmNlOiBudW1iZXIgfSB7CiAgY29uc3QgbGVuID0gd2FsbExlbmd0aCh3KSB8fCAxOwogIGNvbnN0IHV4ID0gKHcueDIgLSB3LngxKSAvIGxlbjsKICBjb25zdCB1eSA9ICh3LnkyIC0gdy55MSkgLyBsZW47CiAgY29uc3QgcmF3ID0gKHAueCAtIHcueDEpICogdXggKyAocC55IC0gdy55MSkgKiB1eTsKICBjb25zdCBwb3MgPSBjbGFtcChyYXcsIDAsIGxlbik7CiAgY29uc3QgcSA9IHsgeDogdy54MSArIHV4ICogcG9zLCB5OiB3LnkxICsgdXkgKiBwb3MgfTsKICByZXR1cm4geyBwb3MsIGRpc3RhbmNlOiBkaXN0KHAsIHEpIH07Cn0KCmV4cG9ydCBmdW5jdGlvbiBkaXN0VG9TZWdtZW50KHA6IFBvaW50LCBhOiBQb2ludCwgYjogUG9pbnQpOiBudW1iZXIgewogIGNvbnN0IGR4ID0gYi54IC0gYS54OwogIGNvbnN0IGR5ID0gYi55IC0gYS55OwogIGNvbnN0IGxlbjIgPSBkeCAqIGR4ICsgZHkgKiBkeTsKICBpZiAobGVuMiA9PT0gMCkgcmV0dXJuIGRpc3QocCwgYSk7CiAgbGV0IHQgPSAoKHAueCAtIGEueCkgKiBkeCArIChwLnkgLSBhLnkpICogZHkpIC8gbGVuMjsKICB0ID0gY2xhbXAodCwgMCwgMSk7CiAgcmV0dXJuIE1hdGguaHlwb3QocC54IC0gKGEueCArIHQgKiBkeCksIHAueSAtIChhLnkgKyB0ICogZHkpKTsKfQoKZXhwb3J0IGludGVyZmFjZSBPcGVuaW5nRGVmYXVsdHMgewogIHdpZHRoOiBudW1iZXI7CiAgaGVpZ2h0OiBudW1iZXI7CiAgc2lsbDogbnVtYmVyOwogIGxhYmVsOiBzdHJpbmc7CiAgc2hvcnRMYWJlbDogc3RyaW5nOwp9CgpleHBvcnQgY29uc3QgT1BFTklOR19ERUZBVUxUUzogUmVjb3JkPE9wZW5pbmdUeXBlLCBPcGVuaW5nRGVmYXVsdHM+ID0gewogIGRvb3I6IHsgd2lkdGg6IDkwLCBoZWlnaHQ6IDIxMCwgc2lsbDogMCwgbGFiZWw6ICdTd2luZyBkb29yJywgc2hvcnRMYWJlbDogJ0Rvb3InIH0sCiAgZG91YmxlOiB7IHdpZHRoOiAxNjAsIGhlaWdodDogMjEwLCBzaWxsOiAwLCBsYWJlbDogJ0RvdWJsZSBkb29yJywgc2hvcnRMYWJlbDogJ0RvdWJsZSBkb29yJyB9LAogIHNsaWRpbmc6IHsgd2lkdGg6IDE4MCwgaGVpZ2h0OiAyMjAsIHNpbGw6IDAsIGxhYmVsOiAnU2xpZGluZyBnbGFzcyBkb29yJywgc2hvcnRMYWJlbDogJ1NsaWRpbmcgZG9vcicgfSwKICBvcGVuaW5nOiB7IHdpZHRoOiAxNTAsIGhlaWdodDogMjMwLCBzaWxsOiAwLCBsYWJlbDogJ09wZW4gcGFzc2FnZScsIHNob3J0TGFiZWw6ICdPcGVuIHBhc3NhZ2UnIH0sCiAgd2luZG93OiB7IHdpZHRoOiAxMjAsIGhlaWdodDogMTIwLCBzaWxsOiA5MCwgbGFiZWw6ICdXaW5kb3cnLCBzaG9ydExhYmVsOiAnV2luZG93JyB9LAogICdzbGlkaW5nLXdpbmRvdyc6IHsKICAgIHdpZHRoOiAxNjAsCiAgICBoZWlnaHQ6IDEyMCwKICAgIHNpbGw6IDkwLAogICAgbGFiZWw6ICdTbGlkaW5nIHdpbmRvdycsCiAgICBzaG9ydExhYmVsOiAnU2xpZGluZyB3aW5kb3cnLAogIH0sCiAgJ3ZlcnRpY2FsLXdpbmRvdyc6IHsKICAgIHdpZHRoOiA5MCwKICAgIGhlaWdodDogMTMwLAogICAgc2lsbDogOTAsCiAgICBsYWJlbDogJ1ZlcnRpY2FsIHNsaWRpbmcgd2luZG93JywKICAgIHNob3J0TGFiZWw6ICdWZXJ0aWNhbCBzbGlkZXInLAogIH0sCiAgJ2ZpeGVkLXdpbmRvdyc6IHsKICAgIHdpZHRoOiAxNDAsCiAgICBoZWlnaHQ6IDEyMCwKICAgIHNpbGw6IDkwLAogICAgbGFiZWw6ICdGaXhlZCB3aW5kb3cnLAogICAgc2hvcnRMYWJlbDogJ0ZpeGVkIHdpbmRvdycsCiAgfSwKICAnYmF0aC13aW5kb3cnOiB7CiAgICB3aWR0aDogMTUwLAogICAgaGVpZ2h0OiA0NSwKICAgIHNpbGw6IDE2MCwKICAgIGxhYmVsOiAnTG9uZyBzbGlkaW5nIGJhdGhyb29tIHdpbmRvdycsCiAgICBzaG9ydExhYmVsOiAnQmF0aCB3aW5kb3cnLAogIH0sCiAgJ2ZlbmNlLWRvb3InOiB7CiAgICB3aWR0aDogMTAwLAogICAgaGVpZ2h0OiAxMDUsCiAgICBzaWxsOiAwLAogICAgbGFiZWw6ICdGZW5jZSBkb29yJywKICAgIHNob3J0TGFiZWw6ICdGZW5jZSBkb29yJywKICB9LAogIGZyZW5jaDogewogICAgd2lkdGg6IDE4MCwKICAgIGhlaWdodDogMjEwLAogICAgc2lsbDogMCwKICAgIGxhYmVsOiAnRG91YmxlIGdsYXNzIGRvb3InLAogICAgc2hvcnRMYWJlbDogJ0RvdWJsZSBnbGFzcycsCiAgfSwKICAnY2xvc2V0LWRvb3InOiB7CiAgICB3aWR0aDogMTUwLAogICAgaGVpZ2h0OiAyMTAsCiAgICBzaWxsOiAwLAogICAgbGFiZWw6ICdTbGlkaW5nIGNsb3NldCBkb29yJywKICAgIHNob3J0TGFiZWw6ICdDbG9zZXQgZG9vcicsCiAgfSwKICAnYmFybi1kb29yJzogewogICAgd2lkdGg6IDEwMCwKICAgIGhlaWdodDogMjEwLAogICAgc2lsbDogMCwKICAgIGxhYmVsOiAnQmFybiBkb29yJywKICAgIHNob3J0TGFiZWw6ICdCYXJuIGRvb3InLAogIH0sCiAgcGFuZWw6IHsgd2lkdGg6IDYwLCBoZWlnaHQ6IDkwLCBzaWxsOiAzMCwgbGFiZWw6ICdQYW5lbCBkb29yJywgc2hvcnRMYWJlbDogJ1BhbmVsIGRvb3InIH0sCn07CgpleHBvcnQgY29uc3QgV0lORE9XX1RZUEVTOiBPcGVuaW5nVHlwZVtdID0gWwogICd3aW5kb3cnLAogICdzbGlkaW5nLXdpbmRvdycsCiAgJ3ZlcnRpY2FsLXdpbmRvdycsCiAgJ2ZpeGVkLXdpbmRvdycsCiAgJ2JhdGgtd2luZG93JywKXTsKCmV4cG9ydCBjb25zdCBPUEVOSU5HX1RZUEVfTElTVDogT3BlbmluZ1R5cGVbXSA9IFsKICAnZG9vcicsCiAgJ2RvdWJsZScsCiAgJ2ZyZW5jaCcsCiAgJ3NsaWRpbmcnLAogICdiYXJuLWRvb3InLAogICdjbG9zZXQtZG9vcicsCiAgJ2ZlbmNlLWRvb3InLAogICdvcGVuaW5nJywKICAnd2luZG93JywKICAnc2xpZGluZy13aW5kb3cnLAogICd2ZXJ0aWNhbC13aW5kb3cnLAogICdmaXhlZC13aW5kb3cnLAogICdiYXRoLXdpbmRvdycsCiAgJ3BhbmVsJywKXTsKCmV4cG9ydCBmdW5jdGlvbiBpc0Rvb3JMaWtlKHR5cGU6IE9wZW5pbmdUeXBlKTogYm9vbGVhbiB7CiAgcmV0dXJuICgKICAgIHR5cGUgPT09ICdkb29yJyB8fAogICAgdHlwZSA9PT0gJ2RvdWJsZScgfHwKICAgIHR5cGUgPT09ICdmcmVuY2gnIHx8CiAgICB0eXBlID09PSAnc2xpZGluZycgfHwKICAgIHR5cGUgPT09ICdiYXJuLWRvb3InIHx8CiAgICB0eXBlID09PSAnY2xvc2V0LWRvb3InIHx8CiAgICB0eXBlID09PSAnZmVuY2UtZG9vcicgfHwKICAgIHR5cGUgPT09ICdwYW5lbCcKICApOwp9CgpleHBvcnQgZnVuY3Rpb24gaXNXaW5kb3dMaWtlKHR5cGU6IE9wZW5pbmdUeXBlKTogYm9vbGVhbiB7CiAgcmV0dXJuIFdJTkRPV19UWVBFUy5pbmNsdWRlcyh0eXBlKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIGlzT3BlbmluZ1Rvb2wodG9vbDogc3RyaW5nKTogdG9vbCBpcyBPcGVuaW5nVHlwZSB7CiAgcmV0dXJuIE9QRU5JTkdfVFlQRV9MSVNULmluY2x1ZGVzKHRvb2wgYXMgT3BlbmluZ1R5cGUpOwp9CgovKiogU29saWQgd2FsbCBzcGFucyBhcyBbc3RhcnQsIGVuZF0gcGFpcnMsIHdpdGggb3BlbmluZ3MgcmVtb3ZlZC4gKi8KZXhwb3J0IGZ1bmN0aW9uIHNvbGlkSW50ZXJ2YWxzKHc6IFdhbGwsIG9wZW5pbmdzOiBPcGVuaW5nW10pOiBbbnVtYmVyLCBudW1iZXJdW10gewogIGNvbnN0IGxlbiA9IHdhbGxMZW5ndGgodyk7CiAgY29uc3Qgc3BhbnMgPSBvcGVuaW5ncwogICAgLmZpbHRlcigobykgPT4gby53YWxsSWQgPT09IHcuaWQpCiAgICAubWFwKChvKSA9PiBbY2xhbXAoby5wb3MgLSBvLndpZHRoIC8gMiwgMCwgbGVuKSwgY2xhbXAoby5wb3MgKyBvLndpZHRoIC8gMiwgMCwgbGVuKV0gYXMgW251bWJlciwgbnVtYmVyXSkKICAgIC5maWx0ZXIoKFthLCBiXSkgPT4gYiA+IGEpCiAgICAuc29ydCgoYSwgYikgPT4gYVswXSAtIGJbMF0pOwoKICBjb25zdCBzb2xpZDogW251bWJlciwgbnVtYmVyXVtdID0gW107CiAgbGV0IGN1cnNvciA9IDA7CiAgZm9yIChjb25zdCBbYSwgYl0gb2Ygc3BhbnMpIHsKICAgIGlmIChhID4gY3Vyc29yICsgMC4wMSkgc29saWQucHVzaChbY3Vyc29yLCBNYXRoLm1pbihhLCBsZW4pXSk7CiAgICBjdXJzb3IgPSBNYXRoLm1heChjdXJzb3IsIGIpOwogIH0KICBpZiAoY3Vyc29yIDwgbGVuIC0gMC4wMSkgc29saWQucHVzaChbY3Vyc29yLCBsZW5dKTsKICByZXR1cm4gc29saWQuZmlsdGVyKChbYSwgYl0pID0+IGIgLSBhID4gMC4wMSk7Cn0KCi8qKgogKiBJbiAzRCBhbmQgMkQsIHdhbGxzIHRoYXQgbWVldCBhdCB0aGVpciBlbmRzIGFyZSBleHRlbmRlZCBieSBoYWxmIGEgd2FsbAogKiB0aGlja25lc3Mgc28gY29ybmVycyBjbG9zZSBjbGVhbmx5LiBULWpvaW50cyBhbmQgb3BlbmluZ3MgYXJlIHVudG91Y2hlZC4KICovCmV4cG9ydCBmdW5jdGlvbiB3YWxsRXh0ZW5zaW9uKHc6IFdhbGwsIHdhbGxzOiBXYWxsW10pOiB7IHN0YXJ0OiBudW1iZXI7IGVuZDogbnVtYmVyIH0gewogIGlmICh3LmtpbmQgIT09ICd3YWxsJykgcmV0dXJuIHsgc3RhcnQ6IDAsIGVuZDogMCB9OwogIGNvbnN0IHMgPSB3YWxsU3RhcnQodyk7CiAgY29uc3QgZSA9IHdhbGxFbmQodyk7CiAgY29uc3QgdGhyZXNob2xkID0gTWF0aC5tYXgoMTAsIHcudGhpY2tuZXNzICogMC44NSk7CiAgY29uc3QgaGFzTmVpZ2hib3VyID0gKHA6IFBvaW50KSA9PgogICAgd2FsbHMuc29tZSgKICAgICAgKG8pID0+CiAgICAgICAgby5pZCAhPT0gdy5pZCAmJgogICAgICAgIG8ua2luZCA9PT0gJ3dhbGwnICYmCiAgICAgICAgKGRpc3QoeyB4OiBvLngxLCB5OiBvLnkxIH0sIHApIDw9IHRocmVzaG9sZCB8fCBkaXN0KHsgeDogby54MiwgeTogby55MiB9LCBwKSA8PSB0aHJlc2hvbGQpLAogICAgKTsKICBjb25zdCBleHQgPSB3LnRoaWNrbmVzcyAvIDI7CiAgcmV0dXJuIHsKICAgIHN0YXJ0OiBoYXNOZWlnaGJvdXIocykgPyBleHQgOiAwLAogICAgZW5kOiBoYXNOZWlnaGJvdXIoZSkgPyBleHQgOiAwLAogIH07Cn0KCmV4cG9ydCBmdW5jdGlvbiBvcGVuaW5nUG9pbnQodzogV2FsbCwgbzogT3BlbmluZyk6IFBvaW50IHsKICByZXR1cm4gcG9pbnRPbldhbGwodywgby5wb3MpOwp9CgpleHBvcnQgZnVuY3Rpb24gYm91bmRzT2YocG9pbnRzOiBQb2ludFtdKTogeyBtaW5YOiBudW1iZXI7IG1pblk6IG51bWJlcjsgbWF4WDogbnVtYmVyOyBtYXhZOiBudW1iZXIgfSB7CiAgaWYgKHBvaW50cy5sZW5ndGggPT09IDApIHJldHVybiB7IG1pblg6IDAsIG1pblk6IDAsIG1heFg6IDAsIG1heFk6IDAgfTsKICBsZXQgbWluWCA9IEluZmluaXR5OwogIGxldCBtaW5ZID0gSW5maW5pdHk7CiAgbGV0IG1heFggPSAtSW5maW5pdHk7CiAgbGV0IG1heFkgPSAtSW5maW5pdHk7CiAgZm9yIChjb25zdCBwIG9mIHBvaW50cykgewogICAgaWYgKHAueCA8IG1pblgpIG1pblggPSBwLng7CiAgICBpZiAocC55IDwgbWluWSkgbWluWSA9IHAueTsKICAgIGlmIChwLnggPiBtYXhYKSBtYXhYID0gcC54OwogICAgaWYgKHAueSA+IG1heFkpIG1heFkgPSBwLnk7CiAgfQogIHJldHVybiB7IG1pblgsIG1pblksIG1heFgsIG1heFkgfTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHJvb21CQm94KHdhbGxzOiBXYWxsW10sIGZ1cm5pdHVyZT86IHsgeDogbnVtYmVyOyB5OiBudW1iZXI7IHdpZHRoOiBudW1iZXI7IGRlcHRoOiBudW1iZXIgfVtdKTogewogIG1pblg6IG51bWJlcjsKICBtaW5ZOiBudW1iZXI7CiAgbWF4WDogbnVtYmVyOwogIG1heFk6IG51bWJlcjsKfSB7CiAgY29uc3QgcG9pbnRzOiBQb2ludFtdID0gW107CiAgZm9yIChjb25zdCB3IG9mIHdhbGxzKSB7CiAgICBwb2ludHMucHVzaCh7IHg6IHcueDEsIHk6IHcueTEgfSwgeyB4OiB3LngyLCB5OiB3LnkyIH0pOwogIH0KICBpZiAocG9pbnRzLmxlbmd0aCA9PT0gMCAmJiBmdXJuaXR1cmUpIHsKICAgIGZvciAoY29uc3QgZiBvZiBmdXJuaXR1cmUpIHsKICAgICAgY29uc3QgciA9IE1hdGguaHlwb3QoZi53aWR0aCwgZi5kZXB0aCkgLyAyOwogICAgICBwb2ludHMucHVzaCh7IHg6IGYueCAtIHIsIHk6IGYueSAtIHIgfSwgeyB4OiBmLnggKyByLCB5OiBmLnkgKyByIH0pOwogICAgfQogIH0KICByZXR1cm4gYm91bmRzT2YocG9pbnRzKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHBvbHlnb25BcmVhKHBvaW50czogUG9pbnRbXSk6IG51bWJlciB7CiAgaWYgKHBvaW50cy5sZW5ndGggPCAzKSByZXR1cm4gMDsKICBsZXQgc3VtID0gMDsKICBmb3IgKGxldCBpID0gMDsgaSA8IHBvaW50cy5sZW5ndGg7IGkgKz0gMSkgewogICAgY29uc3QgYSA9IHBvaW50c1tpXTsKICAgIGNvbnN0IGIgPSBwb2ludHNbKGkgKyAxKSAlIHBvaW50cy5sZW5ndGhdOwogICAgc3VtICs9IGEueCAqIGIueSAtIGIueCAqIGEueTsKICB9CiAgcmV0dXJuIE1hdGguYWJzKHN1bSkgLyAyOwp9CgpleHBvcnQgZnVuY3Rpb24gcG9seWdvbkNlbnRyb2lkKHBvaW50czogUG9pbnRbXSk6IFBvaW50IHsKICBpZiAocG9pbnRzLmxlbmd0aCA9PT0gMCkgcmV0dXJuIHsgeDogMCwgeTogMCB9OwogIGxldCBhcmVhID0gMDsKICBsZXQgY3ggPSAwOwogIGxldCBjeSA9IDA7CiAgZm9yIChsZXQgaSA9IDA7IGkgPCBwb2ludHMubGVuZ3RoOyBpICs9IDEpIHsKICAgIGNvbnN0IGEgPSBwb2ludHNbaV07CiAgICBjb25zdCBiID0gcG9pbnRzWyhpICsgMSkgJSBwb2ludHMubGVuZ3RoXTsKICAgIGNvbnN0IGNyb3NzID0gYS54ICogYi55IC0gYi54ICogYS55OwogICAgYXJlYSArPSBjcm9zczsKICAgIGN4ICs9IChhLnggKyBiLngpICogY3Jvc3M7CiAgICBjeSArPSAoYS55ICsgYi55KSAqIGNyb3NzOwogIH0KICBpZiAoTWF0aC5hYnMoYXJlYSkgPCAxZS02KSB7CiAgICBjb25zdCBhdmcgPSBwb2ludHMucmVkdWNlKChhY2MsIHApID0+ICh7IHg6IGFjYy54ICsgcC54LCB5OiBhY2MueSArIHAueSB9KSwgeyB4OiAwLCB5OiAwIH0pOwogICAgcmV0dXJuIHsgeDogYXZnLnggLyBwb2ludHMubGVuZ3RoLCB5OiBhdmcueSAvIHBvaW50cy5sZW5ndGggfTsKICB9CiAgcmV0dXJuIHsgeDogY3ggLyAoMyAqIGFyZWEpLCB5OiBjeSAvICgzICogYXJlYSkgfTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHBvaW50SW5Qb2x5Z29uKHA6IFBvaW50LCBwb2x5Z29uOiBQb2ludFtdKTogYm9vbGVhbiB7CiAgbGV0IGluc2lkZSA9IGZhbHNlOwogIGZvciAobGV0IGkgPSAwLCBqID0gcG9seWdvbi5sZW5ndGggLSAxOyBpIDwgcG9seWdvbi5sZW5ndGg7IGogPSBpLCBpICs9IDEpIHsKICAgIGNvbnN0IGEgPSBwb2x5Z29uW2ldOwogICAgY29uc3QgYiA9IHBvbHlnb25bal07CiAgICBjb25zdCBjcm9zc2VzID0gYS55ID4gcC55ICE9PSBiLnkgPiBwLnk7CiAgICBpZiAoY3Jvc3NlcyAmJiBwLnggPCAoKGIueCAtIGEueCkgKiAocC55IC0gYS55KSkgLyAoYi55IC0gYS55KSArIGEueCkgewogICAgICBpbnNpZGUgPSAhaW5zaWRlOwogICAgfQogIH0KICByZXR1cm4gaW5zaWRlOwp9CgpleHBvcnQgZnVuY3Rpb24gbmV4dE9wZW5pbmdJZCgpOiBzdHJpbmcgewogIHJldHVybiB1aWQoJ29wJyk7Cn0KCmV4cG9ydCBmdW5jdGlvbiBtYWtlT3BlbmluZyh3YWxsSWQ6IHN0cmluZywgdHlwZTogT3BlbmluZ1R5cGUsIHBvczogbnVtYmVyLCBvdmVycmlkZXM6IFBhcnRpYWw8T3BlbmluZz4gPSB7fSk6IE9wZW5pbmcgewogIGNvbnN0IGQgPSBPUEVOSU5HX0RFRkFVTFRTW3R5cGVdOwogIHJldHVybiB7CiAgICBpZDogdWlkKCdvcCcpLAogICAgd2FsbElkLAogICAgcG9zLAogICAgd2lkdGg6IGQud2lkdGgsCiAgICBoZWlnaHQ6IGQuaGVpZ2h0LAogICAgc2lsbDogZC5zaWxsLAogICAgdHlwZSwKICAgIGhpbmdlRmxpcDogZmFsc2UsCiAgICBzd2luZ0ZsaXA6IGZhbHNlLAogICAgc2xpZGVSaWdodDogZmFsc2UsCiAgICAuLi5vdmVycmlkZXMsCiAgfTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHBvaW50RnJvbVBvbGFyKGNlbnRlcjogUG9pbnQsIHJhZGl1czogbnVtYmVyLCBhbmdsZVJhZDogbnVtYmVyKTogUG9pbnQgewogIHJldHVybiB7IHg6IGNlbnRlci54ICsgTWF0aC5jb3MoYW5nbGVSYWQpICogcmFkaXVzLCB5OiBjZW50ZXIueSArIE1hdGguc2luKGFuZ2xlUmFkKSAqIHJhZGl1cyB9Owp9Cg==
+import type { Opening, OpeningType, Point, Wall } from '../types';
+import { clamp } from './format';
+
+let sequence = 0;
+
+export function uid(prefix: string): string {
+  sequence += 1;
+  return `${prefix}-${Date.now().toString(36)}-${sequence.toString(36)}`;
+}
+
+export function dist(a: Point, b: Point): number {
+  return Math.hypot(a.x - b.x, a.y - b.y);
+}
+
+export function wallStart(w: Wall): Point {
+  return { x: w.x1, y: w.y1 };
+}
+
+export function wallEnd(w: Wall): Point {
+  return { x: w.x2, y: w.y2 };
+}
+
+export function wallLength(w: Wall): number {
+  return Math.hypot(w.x2 - w.x1, w.y2 - w.y1);
+}
+
+export function wallAngle(w: Wall): number {
+  return Math.atan2(w.y2 - w.y1, w.x2 - w.x1);
+}
+
+export function pointOnWall(w: Wall, pos: number, offset = 0): Point {
+  const len = wallLength(w) || 1;
+  const ux = (w.x2 - w.x1) / len;
+  const uy = (w.y2 - w.y1) / len;
+  return {
+    x: w.x1 + ux * pos - uy * offset,
+    y: w.y1 + uy * pos + ux * offset,
+  };
+}
+
+export function projectOnWall(w: Wall, p: Point): { pos: number; distance: number } {
+  const len = wallLength(w) || 1;
+  const ux = (w.x2 - w.x1) / len;
+  const uy = (w.y2 - w.y1) / len;
+  const raw = (p.x - w.x1) * ux + (p.y - w.y1) * uy;
+  const pos = clamp(raw, 0, len);
+  const q = { x: w.x1 + ux * pos, y: w.y1 + uy * pos };
+  return { pos, distance: dist(p, q) };
+}
+
+export function distToSegment(p: Point, a: Point, b: Point): number {
+  const dx = b.x - a.x;
+  const dy = b.y - a.y;
+  const len2 = dx * dx + dy * dy;
+  if (len2 === 0) return dist(p, a);
+  let t = ((p.x - a.x) * dx + (p.y - a.y) * dy) / len2;
+  t = clamp(t, 0, 1);
+  return Math.hypot(p.x - (a.x + t * dx), p.y - (a.y + t * dy));
+}
+
+export interface OpeningDefaults {
+  width: number;
+  height: number;
+  sill: number;
+  label: string;
+  shortLabel: string;
+}
+
+export const OPENING_DEFAULTS: Record<OpeningType, OpeningDefaults> = {
+  door: { width: 90, height: 210, sill: 0, label: 'Swing door', shortLabel: 'Door' },
+  double: { width: 160, height: 210, sill: 0, label: 'Double door', shortLabel: 'Double door' },
+  sliding: { width: 180, height: 220, sill: 0, label: 'Sliding glass door', shortLabel: 'Sliding door' },
+  opening: { width: 150, height: 230, sill: 0, label: 'Open passage', shortLabel: 'Open passage' },
+  window: { width: 120, height: 120, sill: 90, label: 'Window', shortLabel: 'Window' },
+  'sliding-window': {
+    width: 160,
+    height: 120,
+    sill: 90,
+    label: 'Sliding window',
+    shortLabel: 'Sliding window',
+  },
+  'vertical-window': {
+    width: 90,
+    height: 130,
+    sill: 90,
+    label: 'Vertical sliding window',
+    shortLabel: 'Vertical slider',
+  },
+  'fixed-window': {
+    width: 140,
+    height: 120,
+    sill: 90,
+    label: 'Fixed window',
+    shortLabel: 'Fixed window',
+  },
+  'bath-window': {
+    width: 150,
+    height: 45,
+    sill: 160,
+    label: 'Long sliding bathroom window',
+    shortLabel: 'Bath window',
+  },
+  'fence-door': {
+    width: 100,
+    height: 105,
+    sill: 0,
+    label: 'Fence door',
+    shortLabel: 'Fence door',
+  },
+  french: {
+    width: 180,
+    height: 210,
+    sill: 0,
+    label: 'Double glass door',
+    shortLabel: 'Double glass',
+  },
+  'closet-door': {
+    width: 150,
+    height: 210,
+    sill: 0,
+    label: 'Sliding closet door',
+    shortLabel: 'Closet door',
+  },
+  'barn-door': {
+    width: 100,
+    height: 210,
+    sill: 0,
+    label: 'Barn door',
+    shortLabel: 'Barn door',
+  },
+  panel: { width: 60, height: 90, sill: 30, label: 'Panel door', shortLabel: 'Panel door' },
+};
+
+export const WINDOW_TYPES: OpeningType[] = [
+  'window',
+  'sliding-window',
+  'vertical-window',
+  'fixed-window',
+  'bath-window',
+];
+
+export const OPENING_TYPE_LIST: OpeningType[] = [
+  'door',
+  'double',
+  'french',
+  'sliding',
+  'barn-door',
+  'closet-door',
+  'fence-door',
+  'opening',
+  'window',
+  'sliding-window',
+  'vertical-window',
+  'fixed-window',
+  'bath-window',
+  'panel',
+];
+
+export function isDoorLike(type: OpeningType): boolean {
+  return (
+    type === 'door' ||
+    type === 'double' ||
+    type === 'french' ||
+    type === 'sliding' ||
+    type === 'barn-door' ||
+    type === 'closet-door' ||
+    type === 'fence-door' ||
+    type === 'panel'
+  );
+}
+
+export function isWindowLike(type: OpeningType): boolean {
+  return WINDOW_TYPES.includes(type);
+}
+
+export function isOpeningTool(tool: string): tool is OpeningType {
+  return OPENING_TYPE_LIST.includes(tool as OpeningType);
+}
+
+/** Solid wall spans as [start, end] pairs, with openings removed. */
+export function solidIntervals(w: Wall, openings: Opening[]): [number, number][] {
+  const len = wallLength(w);
+  const spans = openings
+    .filter((o) => o.wallId === w.id)
+    .map((o) => [clamp(o.pos - o.width / 2, 0, len), clamp(o.pos + o.width / 2, 0, len)] as [number, number])
+    .filter(([a, b]) => b > a)
+    .sort((a, b) => a[0] - b[0]);
+
+  const solid: [number, number][] = [];
+  let cursor = 0;
+  for (const [a, b] of spans) {
+    if (a > cursor + 0.01) solid.push([cursor, Math.min(a, len)]);
+    cursor = Math.max(cursor, b);
+  }
+  if (cursor < len - 0.01) solid.push([cursor, len]);
+  return solid.filter(([a, b]) => b - a > 0.01);
+}
+
+/**
+ * In 3D and 2D, walls that meet at their ends are extended by half a wall
+ * thickness so corners close cleanly. T-joints and openings are untouched.
+ */
+export function wallExtension(w: Wall, walls: Wall[]): { start: number; end: number } {
+  if (w.kind !== 'wall') return { start: 0, end: 0 };
+  const s = wallStart(w);
+  const e = wallEnd(w);
+  const threshold = Math.max(10, w.thickness * 0.85);
+  const hasNeighbour = (p: Point) =>
+    walls.some(
+      (o) =>
+        o.id !== w.id &&
+        o.kind === 'wall' &&
+        (dist({ x: o.x1, y: o.y1 }, p) <= threshold || dist({ x: o.x2, y: o.y2 }, p) <= threshold),
+    );
+  const ext = w.thickness / 2;
+  return {
+    start: hasNeighbour(s) ? ext : 0,
+    end: hasNeighbour(e) ? ext : 0,
+  };
+}
+
+export function openingPoint(w: Wall, o: Opening): Point {
+  return pointOnWall(w, o.pos);
+}
+
+export function boundsOf(points: Point[]): { minX: number; minY: number; maxX: number; maxY: number } {
+  if (points.length === 0) return { minX: 0, minY: 0, maxX: 0, maxY: 0 };
+  let minX = Infinity;
+  let minY = Infinity;
+  let maxX = -Infinity;
+  let maxY = -Infinity;
+  for (const p of points) {
+    if (p.x < minX) minX = p.x;
+    if (p.y < minY) minY = p.y;
+    if (p.x > maxX) maxX = p.x;
+    if (p.y > maxY) maxY = p.y;
+  }
+  return { minX, minY, maxX, maxY };
+}
+
+export function roomBBox(walls: Wall[], furniture?: { x: number; y: number; width: number; depth: number }[]): {
+  minX: number;
+  minY: number;
+  maxX: number;
+  maxY: number;
+} {
+  const points: Point[] = [];
+  for (const w of walls) {
+    points.push({ x: w.x1, y: w.y1 }, { x: w.x2, y: w.y2 });
+  }
+  if (points.length === 0 && furniture) {
+    for (const f of furniture) {
+      const r = Math.hypot(f.width, f.depth) / 2;
+      points.push({ x: f.x - r, y: f.y - r }, { x: f.x + r, y: f.y + r });
+    }
+  }
+  return boundsOf(points);
+}
+
+export function polygonArea(points: Point[]): number {
+  if (points.length < 3) return 0;
+  let sum = 0;
+  for (let i = 0; i < points.length; i += 1) {
+    const a = points[i];
+    const b = points[(i + 1) % points.length];
+    sum += a.x * b.y - b.x * a.y;
+  }
+  return Math.abs(sum) / 2;
+}
+
+export function polygonCentroid(points: Point[]): Point {
+  if (points.length === 0) return { x: 0, y: 0 };
+  let area = 0;
+  let cx = 0;
+  let cy = 0;
+  for (let i = 0; i < points.length; i += 1) {
+    const a = points[i];
+    const b = points[(i + 1) % points.length];
+    const cross = a.x * b.y - b.x * a.y;
+    area += cross;
+    cx += (a.x + b.x) * cross;
+    cy += (a.y + b.y) * cross;
+  }
+  if (Math.abs(area) < 1e-6) {
+    const avg = points.reduce((acc, p) => ({ x: acc.x + p.x, y: acc.y + p.y }), { x: 0, y: 0 });
+    return { x: avg.x / points.length, y: avg.y / points.length };
+  }
+  return { x: cx / (3 * area), y: cy / (3 * area) };
+}
+
+export function pointInPolygon(p: Point, polygon: Point[]): boolean {
+  let inside = false;
+  for (let i = 0, j = polygon.length - 1; i < polygon.length; j = i, i += 1) {
+    const a = polygon[i];
+    const b = polygon[j];
+    const crosses = a.y > p.y !== b.y > p.y;
+    if (crosses && p.x < ((b.x - a.x) * (p.y - a.y)) / (b.y - a.y) + a.x) {
+      inside = !inside;
+    }
+  }
+  return inside;
+}
+
+export function nextOpeningId(): string {
+  return uid('op');
+}
+
+export function makeOpening(wallId: string, type: OpeningType, pos: number, overrides: Partial<Opening> = {}): Opening {
+  const d = OPENING_DEFAULTS[type];
+  return {
+    id: uid('op'),
+    wallId,
+    pos,
+    width: d.width,
+    height: d.height,
+    sill: d.sill,
+    type,
+    hingeFlip: false,
+    swingFlip: false,
+    slideRight: false,
+    ...overrides,
+  };
+}
+
+export function pointFromPolar(center: Point, radius: number, angleRad: number): Point {
+  return { x: center.x + Math.cos(angleRad) * radius, y: center.y + Math.sin(angleRad) * radius };
+}

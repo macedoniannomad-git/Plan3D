@@ -1,1 +1,587 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VJZCwgdXNlTWVtbywgdXNlU3RhdGUgfSBmcm9tICdyZWFjdCc7CmltcG9ydCB7CiAgQXJyb3dSaWdodCwKICBDYWxjdWxhdG9yLAogIENoZWNrLAogIENoZWNrU3F1YXJlMiwKICBFeHRlcm5hbExpbmssCiAgSW5mbywKICBMYXllcnMsCiAgUnVsZXIsCiAgU2VhcmNoLAogIFNxdWFyZSwKfSBmcm9tICdsdWNpZGUtcmVhY3QnOwppbXBvcnQgdHlwZSB7IFByb2plY3QgfSBmcm9tICcuLi90eXBlcyc7CmltcG9ydCB7CiAgRkxPT1JJTkdfUFJPRFVDVFMsCiAgRkxPT1JfQ0FURUdPUklFUywKICBmbG9vcmluZ0NhdGVnb3J5TGFiZWwsCiAgZ2V0Rmxvb3JpbmdQcm9kdWN0LAogIHF1YW50aXR5VW5pdExhYmVsLAogIHRha2VvZmZGb3IsCiAgdHlwZSBGbG9vckNhdGVnb3J5LAogIHR5cGUgRmxvb3JpbmdQcm9kdWN0LAp9IGZyb20gJy4uL2RhdGEvcHJvZHVjdHMnOwppbXBvcnQgeyBTUUZUX1BFUl9NMiwgY2xhbXAsIGZvcm1hdEFyZWEsIGZvcm1hdEN1cnJlbmN5LCBmb3JtYXROdW1iZXIsIGZvcm1hdFNxZnQgfSBmcm9tICcuLi9saWIvZm9ybWF0JzsKCmludGVyZmFjZSBGbG9vcmluZ1ZpZXdQcm9wcyB7CiAgcHJvamVjdDogUHJvamVjdDsKICBvblByb2plY3RDaGFuZ2U6ICh1cGRhdGVyOiAocHJvamVjdDogUHJvamVjdCkgPT4gUHJvamVjdCkgPT4gdm9pZDsKICBvbk5vdGlmeTogKHRleHQ6IHN0cmluZywgdG9uZT86ICdpbmZvJyB8ICdzdWNjZXNzJyB8ICd3YXJuJykgPT4gdm9pZDsKICBvbkdvVG9QbGFuOiAoKSA9PiB2b2lkOwogIG9uR29UbzNEOiAoKSA9PiB2b2lkOwp9CgppbnRlcmZhY2UgUHJldmlld1Byb3BzIHsKICBwcm9kdWN0OiBGbG9vcmluZ1Byb2R1Y3Q7CiAgY2xhc3NOYW1lPzogc3RyaW5nOwp9CgovKiogQW4gaW4tYXBwIHByZXZpZXcgb2YgdGhlIGZpbmlzaC4gTm8gcmVtb3RlIGltYWdlIGlzIGxvYWRlZC4gKi8KZXhwb3J0IGZ1bmN0aW9uIEZsb29yUHJldmlldyh7IHByb2R1Y3QsIGNsYXNzTmFtZSA9ICcnIH06IFByZXZpZXdQcm9wcykgewogIGNvbnN0IHVpZCA9IHVzZUlkKCkucmVwbGFjZSgvOi9nLCAnJyk7CiAgY29uc3QgW2Jhc2UsIGRhcmssIGxpZ2h0LCBkZWVwZXJdID0gcHJvZHVjdC5wYWxldHRlOwogIGNvbnN0IHBhdHRlcm4gPSBwcm9kdWN0LnBhdHRlcm47CgogIGlmIChwYXR0ZXJuID09PSAnb2FrJyB8fCBwYXR0ZXJuID09PSAnd2FsbnV0JyB8fCBwYXR0ZXJuID09PSAnbGFtaW5hdGUnIHx8IHBhdHRlcm4gPT09ICdsdnAnIHx8IHBhdHRlcm4gPT09ICd0aWxlLXdvb2QnKSB7CiAgICBjb25zdCByb3dzID0gNjsKICAgIGNvbnN0IGNvbHMgPSBwYXR0ZXJuID09PSAndGlsZS13b29kJyA/IDQgOiAzOwogICAgcmV0dXJuICgKICAgICAgPHN2ZyBjbGFzc05hbWU9e2BmbG9vci1wcmV2aWV3ICR7Y2xhc3NOYW1lfWB9IHZpZXdCb3g9IjAgMCAzMjAgMTIwIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJ4TWlkWU1pZCBzbGljZSIgYXJpYS1oaWRkZW49InRydWUiPgogICAgICAgIDxkZWZzPgogICAgICAgICAgPGxpbmVhckdyYWRpZW50IGlkPXtgZy0ke3VpZH1gfSB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+CiAgICAgICAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcENvbG9yPSIjZmZmZmZmIiBzdG9wT3BhY2l0eT0iMC4yMiIgLz4KICAgICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwLjU1IiBzdG9wQ29sb3I9IiNmZmZmZmYiIHN0b3BPcGFjaXR5PSIwIiAvPgogICAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3BDb2xvcj0iIzAwMDAwMCIgc3RvcE9wYWNpdHk9IjAuMTIiIC8+CiAgICAgICAgICA8L2xpbmVhckdyYWRpZW50PgogICAgICAgIDwvZGVmcz4KICAgICAgICA8cmVjdCB3aWR0aD0iMzIwIiBoZWlnaHQ9IjEyMCIgZmlsbD17YmFzZX0gLz4KICAgICAgICB7QXJyYXkuZnJvbSh7IGxlbmd0aDogcm93cyB9KS5tYXAoKF8sIHIpID0+IHsKICAgICAgICAgIGNvbnN0IHJoID0gMTIwIC8gcm93czsKICAgICAgICAgIGNvbnN0IHkgPSByICogcmg7CiAgICAgICAgICBjb25zdCBvZmZzZXQgPSAociAlIDIpICogKDMyMCAvIGNvbHMgLyAyKTsKICAgICAgICAgIHJldHVybiAoCiAgICAgICAgICAgIDxnIGtleT17cn0+CiAgICAgICAgICAgICAgPHJlY3QgeD0iMCIgeT17eX0gd2lkdGg9IjMyMCIgaGVpZ2h0PXtyaH0gZmlsbD17ciAlIDIgPT09IDAgPyBsaWdodCA6IGRhcmt9IG9wYWNpdHk9e3IgJSAzID09PSAwID8gMC4yOCA6IDAuMTV9IC8+CiAgICAgICAgICAgICAge0FycmF5LmZyb20oeyBsZW5ndGg6IGNvbHMgKyAxIH0pLm1hcCgoX18sIGMpID0+ICgKICAgICAgICAgICAgICAgIDxsaW5lCiAgICAgICAgICAgICAgICAgIGtleT17Y30KICAgICAgICAgICAgICAgICAgeDE9e29mZnNldCArIChjICogMzIwKSAvIGNvbHN9CiAgICAgICAgICAgICAgICAgIHkxPXt5fQogICAgICAgICAgICAgICAgICB4Mj17b2Zmc2V0ICsgKGMgKiAzMjApIC8gY29sc30KICAgICAgICAgICAgICAgICAgeTI9e3kgKyByaH0KICAgICAgICAgICAgICAgICAgc3Ryb2tlPXtkZWVwZXJ9CiAgICAgICAgICAgICAgICAgIHN0cm9rZVdpZHRoPXtwYXR0ZXJuID09PSAndGlsZS13b29kJyA/IDIgOiAxfQogICAgICAgICAgICAgICAgICBvcGFjaXR5PXtwYXR0ZXJuID09PSAndGlsZS13b29kJyA/IDAuNTUgOiAwLjR9CiAgICAgICAgICAgICAgICAvPgogICAgICAgICAgICAgICkpfQogICAgICAgICAgICAgIDxsaW5lIHgxPSIwIiB5MT17eX0geDI9IjMyMCIgeTI9e3l9IHN0cm9rZT17ZGVlcGVyfSBzdHJva2VXaWR0aD17cGF0dGVybiA9PT0gJ3RpbGUtd29vZCcgPyAyIDogMS4zfSBvcGFjaXR5PSIwLjU1IiAvPgogICAgICAgICAgICAgIDxsaW5lIHgxPSI4IiB5MT17eSArIHJoICogMC40Mn0geDI9IjI1MCIgeTI9e3kgKyByaCAqIDAuNDh9IHN0cm9rZT17bGlnaHR9IHN0cm9rZVdpZHRoPSIwLjgiIG9wYWNpdHk9IjAuNDUiIC8+CiAgICAgICAgICAgICAgPGxpbmUgeDE9IjUwIiB5MT17eSArIHJoICogMC42OH0geDI9IjMwNiIgeTI9e3kgKyByaCAqIDAuNjR9IHN0cm9rZT17ZGVlcGVyfSBzdHJva2VXaWR0aD0iMC43IiBvcGFjaXR5PSIwLjI1IiAvPgogICAgICAgICAgICA8L2c+CiAgICAgICAgICApOwogICAgICAgIH0pfQogICAgICAgIDxyZWN0IHdpZHRoPSIzMjAiIGhlaWdodD0iMTIwIiBmaWxsPXtgdXJsKCNnLSR7dWlkfSlgfSAvPgogICAgICA8L3N2Zz4KICAgICk7CiAgfQoKICBpZiAocGF0dGVybiA9PT0gJ3RpbGUtc3RvbmUnIHx8IHBhdHRlcm4gPT09ICdzaGVldCcpIHsKICAgIGNvbnN0IGNvbHMgPSBwYXR0ZXJuID09PSAnc2hlZXQnID8gMiA6IDM7CiAgICBjb25zdCByb3dzID0gcGF0dGVybiA9PT0gJ3NoZWV0JyA/IDIgOiAyOwogICAgcmV0dXJuICgKICAgICAgPHN2ZyBjbGFzc05hbWU9e2BmbG9vci1wcmV2aWV3ICR7Y2xhc3NOYW1lfWB9IHZpZXdCb3g9IjAgMCAzMjAgMTIwIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJ4TWlkWU1pZCBzbGljZSIgYXJpYS1oaWRkZW49InRydWUiPgogICAgICAgIDxkZWZzPgogICAgICAgICAgPGxpbmVhckdyYWRpZW50IGlkPXtgZy0ke3VpZH1gfSB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+CiAgICAgICAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcENvbG9yPSIjZmZmZmZmIiBzdG9wT3BhY2l0eT0iMC4yMiIgLz4KICAgICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wQ29sb3I9IiMwMDAwMDAiIHN0b3BPcGFjaXR5PSIwLjEyIiAvPgogICAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgICA8L2RlZnM+CiAgICAgICAgPHJlY3Qgd2lkdGg9IjMyMCIgaGVpZ2h0PSIxMjAiIGZpbGw9e3BhdHRlcm4gPT09ICdzaGVldCcgPyBiYXNlIDogZGVlcGVyfSAvPgogICAgICAgIHtBcnJheS5mcm9tKHsgbGVuZ3RoOiByb3dzICogY29scyB9KS5tYXAoKF8sIGkpID0+IHsKICAgICAgICAgIGNvbnN0IGMgPSBpICUgY29sczsKICAgICAgICAgIGNvbnN0IHIgPSBNYXRoLmZsb29yKGkgLyBjb2xzKTsKICAgICAgICAgIGNvbnN0IGN3ID0gMzIwIC8gY29sczsKICAgICAgICAgIGNvbnN0IGNoID0gMTIwIC8gcm93czsKICAgICAgICAgIHJldHVybiAoCiAgICAgICAgICAgIDxnIGtleT17aX0+CiAgICAgICAgICAgICAgPHJlY3QgeD17YyAqIGN3ICsgMS44fSB5PXtyICogY2ggKyAxLjh9IHdpZHRoPXtjdyAtIDMuNn0gaGVpZ2h0PXtjaCAtIDMuNn0gZmlsbD17aSAlIDMgPT09IDAgPyBkYXJrIDogaSAlIDMgPT09IDEgPyBiYXNlIDogbGlnaHR9IC8+CiAgICAgICAgICAgICAgPGVsbGlwc2UgY3g9e2MgKiBjdyArIGN3ICogMC4zNX0gY3k9e3IgKiBjaCArIGNoICogMC40fSByeD17Y3cgKiAwLjI1fSByeT17Y2ggKiAwLjE2fSBmaWxsPXtsaWdodH0gb3BhY2l0eT0iMC4yNSIgLz4KICAgICAgICAgICAgICA8ZWxsaXBzZSBjeD17YyAqIGN3ICsgY3cgKiAwLjd9IGN5PXtyICogY2ggKyBjaCAqIDAuNjh9IHJ4PXtjdyAqIDAuMn0gcnk9e2NoICogMC4xNH0gZmlsbD17ZGVlcGVyfSBvcGFjaXR5PSIwLjE2IiAvPgogICAgICAgICAgICAgIDxwYXRoIGQ9e2BNJHtjICogY3cgKyA4fSAke3IgKiBjaCArIGNoIC0gNH0gUSR7YyAqIGN3ICsgY3cgKiAwLjV9ICR7ciAqIGNoICsgY2ggKiAwLjcyfSAkeyhjICsgMSkgKiBjdyAtIDh9ICR7ciAqIGNoICsgY2ggKiAwLjU1fWB9IGZpbGw9Im5vbmUiIHN0cm9rZT17bGlnaHR9IHN0cm9rZVdpZHRoPSIwLjgiIG9wYWNpdHk9IjAuMyIgLz4KICAgICAgICAgICAgPC9nPgogICAgICAgICAgKTsKICAgICAgICB9KX0KICAgICAgICA8cmVjdCB3aWR0aD0iMzIwIiBoZWlnaHQ9IjEyMCIgZmlsbD17YHVybCgjZy0ke3VpZH0pYH0gLz4KICAgICAgPC9zdmc+CiAgICApOwogIH0KCiAgaWYgKHBhdHRlcm4gPT09ICdjYXJwZXQnIHx8IHBhdHRlcm4gPT09ICdjYXJwZXQtdGlsZScpIHsKICAgIHJldHVybiAoCiAgICAgIDxzdmcgY2xhc3NOYW1lPXtgZmxvb3ItcHJldmlldyAke2NsYXNzTmFtZX1gfSB2aWV3Qm94PSIwIDAgMzIwIDEyMCIgcHJlc2VydmVBc3BlY3RSYXRpbz0ieE1pZFlNaWQgc2xpY2UiIGFyaWEtaGlkZGVuPSJ0cnVlIj4KICAgICAgICA8ZGVmcz4KICAgICAgICAgIDxwYXR0ZXJuIGlkPXtgcC0ke3VpZH1gfSB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICAgICAgICA8cmVjdCB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIGZpbGw9e2Jhc2V9IC8+CiAgICAgICAgICAgIDxyZWN0IHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgZmlsbD17bGlnaHR9IG9wYWNpdHk9IjAuMjUiIC8+CiAgICAgICAgICAgIDxwYXRoIGQ9Ik0xIDNsMyAtMSBNOCAybDIgMSBNNCA4bDIgMSBNMTAgN2wzIC0xIE0yIDEybDMgMCBNOSAxMmwzIC0xIE01IDVsMSAyIE0xMiA0bDEgMiIgc3Ryb2tlPXtsaWdodH0gc3Ryb2tlV2lkdGg9IjAuOSIgb3BhY2l0eT0iMC42NSIgLz4KICAgICAgICAgICAgPHBhdGggZD0iTTMgNmwyIDEgTTEwIDEwbDIgLTEgTTYgMmwxIDIiIHN0cm9rZT17ZGVlcGVyfSBzdHJva2VXaWR0aD0iMC43IiBvcGFjaXR5PSIwLjMyIiAvPgogICAgICAgICAgPC9wYXR0ZXJuPgogICAgICAgICAgPGxpbmVhckdyYWRpZW50IGlkPXtgZy0ke3VpZH1gfSB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+CiAgICAgICAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcENvbG9yPSIjZmZmZmZmIiBzdG9wT3BhY2l0eT0iMC4xNiIgLz4KICAgICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wQ29sb3I9IiMwMDAwMDAiIHN0b3BPcGFjaXR5PSIwLjE2IiAvPgogICAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgICA8L2RlZnM+CiAgICAgICAgPHJlY3Qgd2lkdGg9IjMyMCIgaGVpZ2h0PSIxMjAiIGZpbGw9e2B1cmwoI3AtJHt1aWR9KWB9IC8+CiAgICAgICAge3BhdHRlcm4gPT09ICdjYXJwZXQtdGlsZScgJiYgKAogICAgICAgICAgPD4KICAgICAgICAgICAgPGxpbmUgeDE9IjAiIHkxPSI2MCIgeDI9IjMyMCIgeTI9IjYwIiBzdHJva2U9e2RlZXBlcn0gc3Ryb2tlV2lkdGg9IjIiIG9wYWNpdHk9IjAuNCIgLz4KICAgICAgICAgICAgPGxpbmUgeDE9IjgwIiB5MT0iMCIgeDI9IjgwIiB5Mj0iMTIwIiBzdHJva2U9e2RlZXBlcn0gc3Ryb2tlV2lkdGg9IjIiIG9wYWNpdHk9IjAuNCIgLz4KICAgICAgICAgICAgPGxpbmUgeDE9IjI0MCIgeTE9IjAiIHgyPSIyNDAiIHkyPSIxMjAiIHN0cm9rZT17ZGVlcGVyfSBzdHJva2VXaWR0aD0iMiIgb3BhY2l0eT0iMC40IiAvPgogICAgICAgICAgPC8+CiAgICAgICAgKX0KICAgICAgICA8cmVjdCB3aWR0aD0iMzIwIiBoZWlnaHQ9IjEyMCIgZmlsbD17YHVybCgjZy0ke3VpZH0pYH0gLz4KICAgICAgPC9zdmc+CiAgICApOwogIH0KCiAgLy8gY29uY3JldGUKICByZXR1cm4gKAogICAgPHN2ZyBjbGFzc05hbWU9e2BmbG9vci1wcmV2aWV3ICR7Y2xhc3NOYW1lfWB9IHZpZXdCb3g9IjAgMCAzMjAgMTIwIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJ4TWlkWU1pZCBzbGljZSIgYXJpYS1oaWRkZW49InRydWUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbnQgaWQ9e2BnLSR7dWlkfWB9IHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcENvbG9yPSIjZmZmZmZmIiBzdG9wT3BhY2l0eT0iMC4yIiAvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wQ29sb3I9IiMwMDAwMDAiIHN0b3BPcGFjaXR5PSIwLjE2IiAvPgogICAgICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICAgICAgPGZpbHRlciBpZD17YGJsdXItJHt1aWR9YH0+CiAgICAgICAgICA8ZmVHYXVzc2lhbkJsdXIgc3RkRGV2aWF0aW9uPSI4IiAvPgogICAgICAgIDwvZmlsdGVyPgogICAgICA8L2RlZnM+CiAgICAgIDxyZWN0IHdpZHRoPSIzMjAiIGhlaWdodD0iMTIwIiBmaWxsPXtiYXNlfSAvPgogICAgICA8ZyBmaWx0ZXI9e2B1cmwoI2JsdXItJHt1aWR9KWB9IG9wYWNpdHk9IjAuNTUiPgogICAgICAgIDxlbGxpcHNlIGN4PSI3MCIgY3k9IjM2IiByeD0iNTgiIHJ5PSIyNiIgZmlsbD17bGlnaHR9IC8+CiAgICAgICAgPGVsbGlwc2UgY3g9IjIyMCIgY3k9Ijc4IiByeD0iNzYiIHJ5PSIzNCIgZmlsbD17ZGFya30gLz4KICAgICAgICA8ZWxsaXBzZSBjeD0iMjkwIiBjeT0iMjQiIHJ4PSI0NCIgcnk9IjIwIiBmaWxsPXtsaWdodH0gLz4KICAgICAgICA8ZWxsaXBzZSBjeD0iMTIwIiBjeT0iMTAwIiByeD0iNTYiIHJ5PSIyMiIgZmlsbD17ZGVlcGVyfSBvcGFjaXR5PSIwLjQ1IiAvPgogICAgICA8L2c+CiAgICAgIDxwYXRoIGQ9Ik00MiAyMiBRODAgNTQgMTMyIDU2IFQyMjYgOTIgTTE5NiAxOCBRMjEwIDQwIDI1MiA0NiBUMzA0IDY4IiBmaWxsPSJub25lIiBzdHJva2U9e2RlZXBlcn0gc3Ryb2tlV2lkdGg9IjEuMiIgb3BhY2l0eT0iMC4yOCIgLz4KICAgICAgPHJlY3Qgd2lkdGg9IjMyMCIgaGVpZ2h0PSIxMjAiIGZpbGw9e2B1cmwoI2ctJHt1aWR9KWB9IC8+CiAgICA8L3N2Zz4KICApOwp9CgpmdW5jdGlvbiBQcm9kdWN0Q2FyZCh7CiAgcHJvZHVjdCwKICBzZWxlY3RlZCwKICBvblNlbGVjdCwKfTogewogIHByb2R1Y3Q6IEZsb29yaW5nUHJvZHVjdDsKICBzZWxlY3RlZDogYm9vbGVhbjsKICBvblNlbGVjdDogKCkgPT4gdm9pZDsKfSkgewogIHJldHVybiAoCiAgICA8YXJ0aWNsZQogICAgICBjbGFzc05hbWU9e2BmbG9vci1jYXJkICR7c2VsZWN0ZWQgPyAnaXMtc2VsZWN0ZWQnIDogJyd9YH0KICAgICAgb25DbGljaz17b25TZWxlY3R9CiAgICAgIHJvbGU9InJhZGlvIgogICAgICBhcmlhLWNoZWNrZWQ9e3NlbGVjdGVkfQogICAgICB0YWJJbmRleD17MH0KICAgICAgb25LZXlEb3duPXsoZXZlbnQpID0+IHsKICAgICAgICBpZiAoZXZlbnQua2V5ID09PSAnRW50ZXInIHx8IGV2ZW50LmtleSA9PT0gJyAnKSB7CiAgICAgICAgICBldmVudC5wcmV2ZW50RGVmYXVsdCgpOwogICAgICAgICAgb25TZWxlY3QoKTsKICAgICAgICB9CiAgICAgIH19CiAgICA+CiAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbG9vci1jYXJkLXByZXZpZXciPgogICAgICAgIDxGbG9vclByZXZpZXcgcHJvZHVjdD17cHJvZHVjdH0gLz4KICAgICAgICB7cHJvZHVjdC5iYWRnZSAmJiA8c3BhbiBjbGFzc05hbWU9ImZsb29yLWNhcmQtYmFkZ2UiPntwcm9kdWN0LmJhZGdlfTwvc3Bhbj59CiAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJmbG9vci1jYXJkLWNoZWNrIiBhcmlhLWhpZGRlbj0idHJ1ZSI+CiAgICAgICAgICB7c2VsZWN0ZWQgPyA8Q2hlY2sgc2l6ZT17MTR9IHN0cm9rZVdpZHRoPXszfSAvPiA6IG51bGx9CiAgICAgICAgPC9zcGFuPgogICAgICA8L2Rpdj4KICAgICAgPGRpdiBjbGFzc05hbWU9ImZsb29yLWNhcmQtYm9keSI+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsb29yLWNhcmQtYnJhbmQiPntwcm9kdWN0LmJyYW5kfTwvZGl2PgogICAgICAgIDxoMz57cHJvZHVjdC5uYW1lfTwvaDM+CiAgICAgICAgPHAgY2xhc3NOYW1lPSJmbG9vci1jYXJkLWRpbXMiPgogICAgICAgICAgPFJ1bGVyIHNpemU9ezEzfSAvPgogICAgICAgICAge3Byb2R1Y3QuZGltZW5zaW9uc30KICAgICAgICA8L3A+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsb29yLWNhcmQtbWV0YSI+CiAgICAgICAgICA8c3Bhbj57cHJvZHVjdC5jb3ZlcmFnZUxhYmVsfTwvc3Bhbj4KICAgICAgICAgIDxzdHJvbmc+CiAgICAgICAgICAgIHtmb3JtYXRDdXJyZW5jeShwcm9kdWN0LnByaWNlKX0KICAgICAgICAgICAgPHNtYWxsPiBlc3QuIC8ge3Byb2R1Y3Quc2FsZVVuaXR9PC9zbWFsbD4KICAgICAgICAgIDwvc3Ryb25nPgogICAgICAgIDwvZGl2PgogICAgICAgIDxhCiAgICAgICAgICBjbGFzc05hbWU9ImZsb29yLWNhcmQtbGluayIKICAgICAgICAgIGhyZWY9e3Byb2R1Y3QubGlua30KICAgICAgICAgIHRhcmdldD0iX2JsYW5rIgogICAgICAgICAgcmVsPSJub3JlZmVycmVyIG5vb3BlbmVyIgogICAgICAgICAgb25DbGljaz17KGV2ZW50KSA9PiBldmVudC5zdG9wUHJvcGFnYXRpb24oKX0KICAgICAgICA+CiAgICAgICAgICBTZWFyY2ggb24gSG9tZSBEZXBvdAogICAgICAgICAgPEV4dGVybmFsTGluayBzaXplPXsxM30gLz4KICAgICAgICA8L2E+CiAgICAgIDwvZGl2PgogICAgPC9hcnRpY2xlPgogICk7Cn0KCmV4cG9ydCBmdW5jdGlvbiBGbG9vcmluZ1ZpZXcoeyBwcm9qZWN0LCBvblByb2plY3RDaGFuZ2UsIG9uTm90aWZ5LCBvbkdvVG9QbGFuLCBvbkdvVG8zRCB9OiBGbG9vcmluZ1ZpZXdQcm9wcykgewogIGNvbnN0IFtzZWxlY3RlZFJvb21JZHMsIHNldFNlbGVjdGVkUm9vbUlkc10gPSB1c2VTdGF0ZTxTZXQ8c3RyaW5nPj4oKCkgPT4gewogICAgY29uc3QgY2FycGV0Um9vbXMgPSBwcm9qZWN0LnJvb21zLmZpbHRlcigocm9vbSkgPT4gewogICAgICBjb25zdCBjYXRlZ29yeSA9IGdldEZsb29yaW5nUHJvZHVjdChyb29tLmZsb29yaW5nSWQpLmNhdGVnb3J5OwogICAgICByZXR1cm4gY2F0ZWdvcnkgPT09ICdjYXJwZXQnOwogICAgfSk7CiAgICBjb25zdCBpbml0aWFsID0gY2FycGV0Um9vbXMubGVuZ3RoID4gMCA/IGNhcnBldFJvb21zIDogcHJvamVjdC5yb29tczsKICAgIHJldHVybiBuZXcgU2V0KGluaXRpYWwubWFwKChyb29tKSA9PiByb29tLmlkKSk7CiAgfSk7CiAgY29uc3QgW3NlbGVjdGVkUHJvZHVjdElkLCBzZXRTZWxlY3RlZFByb2R1Y3RJZF0gPSB1c2VTdGF0ZSgnaGFyZHdvb2Qtb2FrLW5hdHVyYWwnKTsKICBjb25zdCBbd2FzdGVQY3QsIHNldFdhc3RlUGN0XSA9IHVzZVN0YXRlKDEwKTsKICBjb25zdCBbY2F0ZWdvcnksIHNldENhdGVnb3J5XSA9IHVzZVN0YXRlPEZsb29yQ2F0ZWdvcnkgfCAnYWxsJz4oJ2FsbCcpOwogIGNvbnN0IFtxdWVyeSwgc2V0UXVlcnldID0gdXNlU3RhdGUoJycpOwoKICBjb25zdCBwcm9kdWN0ID0gZ2V0Rmxvb3JpbmdQcm9kdWN0KHNlbGVjdGVkUHJvZHVjdElkKTsKICBjb25zdCB2YWxpZFJvb21JZHMgPSB1c2VNZW1vKCgpID0+IG5ldyBTZXQocHJvamVjdC5yb29tcy5tYXAoKHIpID0+IHIuaWQpKSwgW3Byb2plY3Qucm9vbXNdKTsKICBjb25zdCBhY3RpdmVSb29tcyA9IHVzZU1lbW8oCiAgICAoKSA9PiBwcm9qZWN0LnJvb21zLmZpbHRlcigocm9vbSkgPT4gc2VsZWN0ZWRSb29tSWRzLmhhcyhyb29tLmlkKSAmJiB2YWxpZFJvb21JZHMuaGFzKHJvb20uaWQpKSwKICAgIFtwcm9qZWN0LnJvb21zLCBzZWxlY3RlZFJvb21JZHMsIHZhbGlkUm9vbUlkc10sCiAgKTsKCiAgLy8gRHJvcCByb29tIGlkcyB0aGF0IG5vIGxvbmdlciBleGlzdCBhZnRlciB0aGUgd2FsbCBsYXlvdXQgY2hhbmdlcy4KICB1c2VFZmZlY3QoKCkgPT4gewogICAgc2V0U2VsZWN0ZWRSb29tSWRzKChwcmV2KSA9PiB7CiAgICAgIGNvbnN0IG5leHQgPSBuZXcgU2V0KFsuLi5wcmV2XS5maWx0ZXIoKGlkKSA9PiB2YWxpZFJvb21JZHMuaGFzKGlkKSkpOwogICAgICByZXR1cm4gbmV4dC5zaXplID09PSBwcmV2LnNpemUgPyBwcmV2IDogbmV4dDsKICAgIH0pOwogIH0sIFt2YWxpZFJvb21JZHNdKTsKCiAgY29uc3QgdG90YWxBcmVhTTIgPSBhY3RpdmVSb29tcy5yZWR1Y2UoKHN1bSwgcm9vbSkgPT4gc3VtICsgcm9vbS5hcmVhTTIsIDApOwogIGNvbnN0IGFyZWFTcWZ0ID0gdG90YWxBcmVhTTIgKiBTUUZUX1BFUl9NMjsKICBjb25zdCB0YWtlb2ZmID0gdGFrZW9mZkZvcihhcmVhU3FmdCwgd2FzdGVQY3QsIHByb2R1Y3QpOwogIGNvbnN0IGFscmVhZHlBcHBsaWVkID0KICAgIGFjdGl2ZVJvb21zLmxlbmd0aCA+IDAgJiYgYWN0aXZlUm9vbXMuZXZlcnkoKHJvb20pID0+IHJvb20uZmxvb3JpbmdJZCA9PT0gcHJvZHVjdC5pZCk7CgogIGNvbnN0IGZpbHRlcmVkID0gdXNlTWVtbygoKSA9PiB7CiAgICBjb25zdCBxID0gcXVlcnkudHJpbSgpLnRvTG93ZXJDYXNlKCk7CiAgICByZXR1cm4gRkxPT1JJTkdfUFJPRFVDVFMuZmlsdGVyKChwKSA9PiB7CiAgICAgIGlmIChjYXRlZ29yeSAhPT0gJ2FsbCcgJiYgcC5jYXRlZ29yeSAhPT0gY2F0ZWdvcnkpIHJldHVybiBmYWxzZTsKICAgICAgaWYgKCFxKSByZXR1cm4gdHJ1ZTsKICAgICAgcmV0dXJuIGAke3AuYnJhbmR9ICR7cC5uYW1lfSAke3AuZGVzY3JpcHRpb259ICR7cC5kaW1lbnNpb25zfWAudG9Mb3dlckNhc2UoKS5pbmNsdWRlcyhxKTsKICAgIH0pOwogIH0sIFtjYXRlZ29yeSwgcXVlcnldKTsKCiAgY29uc3QgY2F0ZWdvcnlNZXRhID0gRkxPT1JfQ0FURUdPUklFUy5maW5kKChjKSA9PiBjLmlkID09PSBjYXRlZ29yeSkhOwoKICBjb25zdCB0b2dnbGVSb29tID0gKGlkOiBzdHJpbmcpID0+IHsKICAgIHNldFNlbGVjdGVkUm9vbUlkcygocHJldikgPT4gewogICAgICBjb25zdCBuZXh0ID0gbmV3IFNldChwcmV2KTsKICAgICAgaWYgKG5leHQuaGFzKGlkKSkgbmV4dC5kZWxldGUoaWQpOwogICAgICBlbHNlIG5leHQuYWRkKGlkKTsKICAgICAgcmV0dXJuIG5leHQ7CiAgICB9KTsKICB9OwoKICBjb25zdCBzZWxlY3RBbGwgPSAoKSA9PiBzZXRTZWxlY3RlZFJvb21JZHMobmV3IFNldChwcm9qZWN0LnJvb21zLm1hcCgocikgPT4gci5pZCkpKTsKICBjb25zdCBjbGVhckFsbCA9ICgpID0+IHNldFNlbGVjdGVkUm9vbUlkcyhuZXcgU2V0KCkpOwoKICBjb25zdCBjaG9vc2VQcm9kdWN0ID0gKHA6IEZsb29yaW5nUHJvZHVjdCkgPT4gewogICAgc2V0U2VsZWN0ZWRQcm9kdWN0SWQocC5pZCk7CiAgICBzZXRXYXN0ZVBjdChwLnJlY29tbWVuZGVkV2FzdGUpOwogIH07CgogIGNvbnN0IGFwcGx5UHJvZHVjdCA9ICgpID0+IHsKICAgIGlmIChhY3RpdmVSb29tcy5sZW5ndGggPT09IDApIHJldHVybjsKICAgIGNvbnN0IGlkcyA9IG5ldyBTZXQoYWN0aXZlUm9vbXMubWFwKChyKSA9PiByLmlkKSk7CiAgICBvblByb2plY3RDaGFuZ2UoKHByZXYpID0+ICh7CiAgICAgIC4uLnByZXYsCiAgICAgIHJvb21zOiBwcmV2LnJvb21zLm1hcCgocm9vbSkgPT4gKGlkcy5oYXMocm9vbS5pZCkgPyB7IC4uLnJvb20sIGZsb29yaW5nSWQ6IHByb2R1Y3QuaWQgfSA6IHJvb20pKSwKICAgIH0pKTsKICAgIG9uTm90aWZ5KAogICAgICBgJHtwcm9kdWN0LnNob3J0TmFtZX0gYXBwbGllZCB0byAke2FjdGl2ZVJvb21zLmxlbmd0aH0gcm9vbSR7YWN0aXZlUm9vbXMubGVuZ3RoID09PSAxID8gJycgOiAncyd9LiBPcGVuIHRoZSAzRCB2aWV3IHRvIHNlZSBpdC5gLAogICAgICAnc3VjY2VzcycsCiAgICApOwogIH07CgogIGNvbnN0IHJvb21zU29ydGVkID0gdXNlTWVtbygoKSA9PiBbLi4ucHJvamVjdC5yb29tc10uc29ydCgoYSwgYikgPT4gYi5hcmVhTTIgLSBhLmFyZWFNMiksIFtwcm9qZWN0LnJvb21zXSk7CgogIHJldHVybiAoCiAgICA8ZGl2IGNsYXNzTmFtZT0iZmxvb3JpbmctdmlldyI+CiAgICAgIHsvKiBMZWZ0IGNvbHVtbjogcm9vbSBzY29wZSAqL30KICAgICAgPGFzaWRlIGNsYXNzTmFtZT0iZmxvb3Jpbmctcm9vbXMgcGFuZWwiPgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJwYW5lbC1oZWFkaW5nIj4KICAgICAgICAgIDxkaXY+CiAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0iZXllYnJvdyI+U3RlcCAxPC9wPgogICAgICAgICAgICA8aDI+Um9vbXMgdG8gY292ZXI8L2gyPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9ImNvdW50LXBpbGwiPnthY3RpdmVSb29tcy5sZW5ndGh9L3twcm9qZWN0LnJvb21zLmxlbmd0aH08L3NwYW4+CiAgICAgICAgPC9kaXY+CiAgICAgICAgPHAgY2xhc3NOYW1lPSJwYW5lbC1jb3B5Ij4KICAgICAgICAgIFNlbGVjdCB0aGUgcm9vbXMgdGhhdCBnZXQgdGhlIG5ldyBmbG9vci4gQXJlYXMgY29tZSBmcm9tIHRoZSBpbnNpZGUgZmFjZXMgb2YgdGhlIHdhbGxzIGluIHlvdXIgcGxhbi4KICAgICAgICA8L3A+CgogICAgICAgIHtwcm9qZWN0LnJvb21zLmxlbmd0aCA9PT0gMCA/ICgKICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJlbXB0eS1jYXJkIj4KICAgICAgICAgICAgPExheWVycyBzaXplPXsyMn0gLz4KICAgICAgICAgICAgPGgzPk5vIGNsb3NlZCByb29tcyB5ZXQ8L2gzPgogICAgICAgICAgICA8cD5DbG9zZSB0aGUgd2FsbHMgYXJvdW5kIGEgc3BhY2UgaW4gdGhlIFBsYW4gdGFiLiBUaGUgcm9vbSB3aWxsIHNob3cgdXAgaGVyZSB3aXRoIGl0cyBhcmVhLjwvcD4KICAgICAgICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIGNsYXNzTmFtZT0iYnRuIGJ0bi1wcmltYXJ5IGJ0bi1ibG9jayIgb25DbGljaz17b25Hb1RvUGxhbn0+CiAgICAgICAgICAgICAgT3BlbiB0aGUgcGxhbgogICAgICAgICAgICAgIDxBcnJvd1JpZ2h0IHNpemU9ezE1fSAvPgogICAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgIDwvZGl2PgogICAgICAgICkgOiAoCiAgICAgICAgICA8PgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0icm9vbS1zY29wZS1hY3Rpb25zIj4KICAgICAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3NOYW1lPSJ0ZXh0LWJ1dHRvbiIgb25DbGljaz17c2VsZWN0QWxsfT4KICAgICAgICAgICAgICAgIFNlbGVjdCBhbGwKICAgICAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgICAgICA8c3Bhbj7Ctzwvc3Bhbj4KICAgICAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3NOYW1lPSJ0ZXh0LWJ1dHRvbiIgb25DbGljaz17Y2xlYXJBbGx9PgogICAgICAgICAgICAgICAgQ2xlYXIKICAgICAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJyb29tLXNjb3BlLWxpc3QiPgogICAgICAgICAgICAgIHtyb29tc1NvcnRlZC5tYXAoKHJvb20pID0+IHsKICAgICAgICAgICAgICAgIGNvbnN0IGNoZWNrZWQgPSBzZWxlY3RlZFJvb21JZHMuaGFzKHJvb20uaWQpOwogICAgICAgICAgICAgICAgY29uc3QgY3VycmVudCA9IGdldEZsb29yaW5nUHJvZHVjdChyb29tLmZsb29yaW5nSWQpOwogICAgICAgICAgICAgICAgcmV0dXJuICgKICAgICAgICAgICAgICAgICAgPGJ1dHRvbgogICAgICAgICAgICAgICAgICAgIGtleT17cm9vbS5pZH0KICAgICAgICAgICAgICAgICAgICB0eXBlPSJidXR0b24iCiAgICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPXtgcm9vbS1zY29wZS1pdGVtICR7Y2hlY2tlZCA/ICdpcy1jaGVja2VkJyA6ICcnfWB9CiAgICAgICAgICAgICAgICAgICAgb25DbGljaz17KCkgPT4gdG9nZ2xlUm9vbShyb29tLmlkKX0KICAgICAgICAgICAgICAgICAgICBhcmlhLXByZXNzZWQ9e2NoZWNrZWR9CiAgICAgICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9InJvb20tY2hlY2siPntjaGVja2VkID8gPENoZWNrIHNpemU9ezEzfSBzdHJva2VXaWR0aD17M30gLz4gOiBudWxsfTwvc3Bhbj4KICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9InJvb20tc2NvcGUtbWFpbiI+CiAgICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9InJvb20tc2NvcGUtbmFtZSI+e3Jvb20ubmFtZX08L3NwYW4+CiAgICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9InJvb20tc2NvcGUtZmxvb3IiPgogICAgICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9Im1pbmktc3dhdGNoIiBzdHlsZT17eyBiYWNrZ3JvdW5kOiBgbGluZWFyLWdyYWRpZW50KDEzNWRlZywgJHtjdXJyZW50LnBhbGV0dGVbMF19LCAke2N1cnJlbnQucGFsZXR0ZVsyXX0pYCB9fSAvPgogICAgICAgICAgICAgICAgICAgICAgICBOb3c6IHtjdXJyZW50LnNob3J0TmFtZX0KICAgICAgICAgICAgICAgICAgICAgIDwvc3Bhbj4KICAgICAgICAgICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJyb29tLXNjb3BlLWFyZWEiPntmb3JtYXRBcmVhKHJvb20uYXJlYU0yLCBwcm9qZWN0LmFyZWFVbml0KX08L3NwYW4+CiAgICAgICAgICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgICAgICAgKTsKICAgICAgICAgICAgICB9KX0KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJzY29wZS10b3RhbCI+CiAgICAgICAgICAgICAgPHNwYW4+U2VsZWN0ZWQgZmxvb3IgYXJlYTwvc3Bhbj4KICAgICAgICAgICAgICA8c3Ryb25nPntmb3JtYXRTcWZ0KGFyZWFTcWZ0LCAxKX08L3N0cm9uZz4KICAgICAgICAgICAgICA8c21hbGw+e2Zvcm1hdE51bWJlcih0b3RhbEFyZWFNMiwgMSl9IG3CsiDCtyB7YWN0aXZlUm9vbXMubGVuZ3RofSByb29te2FjdGl2ZVJvb21zLmxlbmd0aCA9PT0gMSA/ICcnIDogJ3MnfTwvc21hbGw+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPC8+CiAgICAgICAgKX0KICAgICAgPC9hc2lkZT4KCiAgICAgIHsvKiBDZW50ZXIgY29sdW1uOiBwcm9kdWN0IGNhdGFsb2cgKi99CiAgICAgIDxzZWN0aW9uIGNsYXNzTmFtZT0iZmxvb3JpbmctY2F0YWxvZyI+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsb29yaW5nLWhlcm8iPgogICAgICAgICAgPGRpdj4KICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJleWVicm93Ij5GbG9vcmluZyB0YWtlb2ZmPC9wPgogICAgICAgICAgICA8aDE+VHVybiByb29tIHNpemVzIGludG8gYW4gb3JkZXIuPC9oMT4KICAgICAgICAgICAgPHA+CiAgICAgICAgICAgICAgQ2hvb3NlIGEgZmluaXNoLCBhZGQgYSB3YXN0ZSBhbGxvd2FuY2UsIGFuZCByb3VuZCB1cCB0byBmdWxsIGNhc2VzLiBUaGUgc2hvcHBpbmcgbGlzdCBpcyByZWFkeSBmb3IgdGhlIHN0b3JlLgogICAgICAgICAgICA8L3A+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbG9vcmluZy1zdGVwcyIgYXJpYS1sYWJlbD0iU3RlcHMiPgogICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9ImlzLWRvbmUiPjxiPjE8L2I+IFJvb21zPC9zcGFuPgogICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9ImlzLWFjdGl2ZSI+PGI+MjwvYj4gRmxvb3I8L3NwYW4+CiAgICAgICAgICAgIDxzcGFuPjxiPjM8L2I+IE9yZGVyPC9zcGFuPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJjYXRhbG9nLXRvb2xiYXIiPgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImNhdGVnb3J5LXRhYnMiIHJvbGU9InRhYmxpc3QiIGFyaWEtbGFiZWw9IkZsb29yIGNhdGVnb3JpZXMiPgogICAgICAgICAgICB7RkxPT1JfQ0FURUdPUklFUy5tYXAoKGl0ZW0pID0+ICgKICAgICAgICAgICAgICA8YnV0dG9uCiAgICAgICAgICAgICAgICBrZXk9e2l0ZW0uaWR9CiAgICAgICAgICAgICAgICB0eXBlPSJidXR0b24iCiAgICAgICAgICAgICAgICByb2xlPSJ0YWIiCiAgICAgICAgICAgICAgICBhcmlhLXNlbGVjdGVkPXtjYXRlZ29yeSA9PT0gaXRlbS5pZH0KICAgICAgICAgICAgICAgIGNsYXNzTmFtZT17YGNhdGVnb3J5LXRhYiAke2NhdGVnb3J5ID09PSBpdGVtLmlkID8gJ2lzLWFjdGl2ZScgOiAnJ31gfQogICAgICAgICAgICAgICAgb25DbGljaz17KCkgPT4gc2V0Q2F0ZWdvcnkoaXRlbS5pZCl9CiAgICAgICAgICAgICAgPgogICAgICAgICAgICAgICAge2l0ZW0ubGFiZWx9CiAgICAgICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICAgICkpfQogICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8bGFiZWwgY2xhc3NOYW1lPSJzZWFyY2gtZmllbGQgY2F0YWxvZy1zZWFyY2giPgogICAgICAgICAgICA8U2VhcmNoIHNpemU9ezE1fSAvPgogICAgICAgICAgICA8aW5wdXQKICAgICAgICAgICAgICB0eXBlPSJzZWFyY2giCiAgICAgICAgICAgICAgdmFsdWU9e3F1ZXJ5fQogICAgICAgICAgICAgIG9uQ2hhbmdlPXsoZXZlbnQpID0+IHNldFF1ZXJ5KGV2ZW50LnRhcmdldC52YWx1ZSl9CiAgICAgICAgICAgICAgcGxhY2Vob2xkZXI9IlNlYXJjaCBvYWssIHRpbGUsIGNhcnBldOKApiIKICAgICAgICAgICAgICBhcmlhLWxhYmVsPSJTZWFyY2ggZmxvb3JpbmciCiAgICAgICAgICAgIC8+CiAgICAgICAgICA8L2xhYmVsPgogICAgICAgIDwvZGl2PgogICAgICAgIDxwIGNsYXNzTmFtZT0iY2F0YWxvZy1ibHVyYiI+e2NhdGVnb3J5TWV0YS5ibHVyYn0uIFByaWNlcyBzaG93biBhcmUgcGxhbm5pbmcgZXN0aW1hdGVzLCBub3QgbGl2ZSBzdG9yZSBxdW90ZXMuPC9wPgoKICAgICAgICB7ZmlsdGVyZWQubGVuZ3RoID09PSAwID8gKAogICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImVtcHR5LWNhcmQgY2F0YWxvZy1lbXB0eSI+CiAgICAgICAgICAgIDxTZWFyY2ggc2l6ZT17MjJ9IC8+CiAgICAgICAgICAgIDxoMz5ObyBmbG9vcnMgbWF0Y2ggdGhhdCBzZWFyY2g8L2gzPgogICAgICAgICAgICA8cD5UcnkgYSBkaWZmZXJlbnQgd29yZCBvciBjaG9vc2Ug4oCcQWxsIGZsb29yc+KAnS48L3A+CiAgICAgICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBjbGFzc05hbWU9ImJ0biIgb25DbGljaz17KCkgPT4geyBzZXRRdWVyeSgnJyk7IHNldENhdGVnb3J5KCdhbGwnKTsgfX0+CiAgICAgICAgICAgICAgQ2xlYXIgZmlsdGVycwogICAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgIDwvZGl2PgogICAgICAgICkgOiAoCiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxvb3ItZ3JpZCIgcm9sZT0icmFkaW9ncm91cCIgYXJpYS1sYWJlbD0iRmxvb3JpbmcgcHJvZHVjdHMiPgogICAgICAgICAgICB7ZmlsdGVyZWQubWFwKChwKSA9PiAoCiAgICAgICAgICAgICAgPFByb2R1Y3RDYXJkIGtleT17cC5pZH0gcHJvZHVjdD17cH0gc2VsZWN0ZWQ9e3AuaWQgPT09IHByb2R1Y3QuaWR9IG9uU2VsZWN0PXsoKSA9PiBjaG9vc2VQcm9kdWN0KHApfSAvPgogICAgICAgICAgICApKX0KICAgICAgICAgIDwvZGl2PgogICAgICAgICl9CiAgICAgIDwvc2VjdGlvbj4KCiAgICAgIHsvKiBSaWdodCBjb2x1bW46IHRha2VvZmYgc3VtbWFyeSAqL30KICAgICAgPGFzaWRlIGNsYXNzTmFtZT0iZmxvb3JpbmctcXVvdGUgcGFuZWwiPgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJwYW5lbC1oZWFkaW5nIj4KICAgICAgICAgIDxkaXY+CiAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0iZXllYnJvdyI+U3RlcCAzPC9wPgogICAgICAgICAgICA8aDI+WW91ciB0YWtlb2ZmPC9oMj4KICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJxdW90ZS1pY29uIj48Q2FsY3VsYXRvciBzaXplPXsxN30gLz48L3NwYW4+CiAgICAgICAgPC9kaXY+CgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJxdW90ZS1wcm9kdWN0Ij4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJxdW90ZS1wcm9kdWN0LXByZXZpZXciPgogICAgICAgICAgICA8Rmxvb3JQcmV2aWV3IHByb2R1Y3Q9e3Byb2R1Y3R9IC8+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDxkaXY+CiAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0icXVvdGUtYnJhbmQiPntwcm9kdWN0LmJyYW5kfTwvc3Bhbj4KICAgICAgICAgICAgPHN0cm9uZz57cHJvZHVjdC5uYW1lfTwvc3Ryb25nPgogICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9InF1b3RlLWNhdGVnb3J5Ij57Zmxvb3JpbmdDYXRlZ29yeUxhYmVsKHByb2R1Y3QuY2F0ZWdvcnkpfTwvc3Bhbj4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgoKICAgICAgICA8ZGl2IGNsYXNzTmFtZT0icXVvdGUtZmllbGQiPgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9InF1b3RlLWxhYmVsLXJvdyI+CiAgICAgICAgICAgIDxsYWJlbCBodG1sRm9yPSJ3YXN0ZS1zbGlkZXIiPldhc3RlIGFsbG93YW5jZTwvbGFiZWw+CiAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0id2FzdGUtdmFsdWUiPnt3YXN0ZVBjdH0lPC9zcGFuPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8aW5wdXQKICAgICAgICAgICAgaWQ9Indhc3RlLXNsaWRlciIKICAgICAgICAgICAgdHlwZT0icmFuZ2UiCiAgICAgICAgICAgIG1pbj17MH0KICAgICAgICAgICAgbWF4PXsyNX0KICAgICAgICAgICAgc3RlcD17MX0KICAgICAgICAgICAgdmFsdWU9e3dhc3RlUGN0fQogICAgICAgICAgICBvbkNoYW5nZT17KGV2ZW50KSA9PiBzZXRXYXN0ZVBjdChjbGFtcChOdW1iZXIoZXZlbnQudGFyZ2V0LnZhbHVlKSwgMCwgMjUpKX0KICAgICAgICAgIC8+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0icmFuZ2UtZW5kcyI+CiAgICAgICAgICAgIDxzcGFuPjAlPC9zcGFuPgogICAgICAgICAgICA8c3Bhbj5SZWNvbW1lbmRlZCBmb3IgdGhpcyBmbG9vcjoge3Byb2R1Y3QucmVjb21tZW5kZWRXYXN0ZX0lPC9zcGFuPgogICAgICAgICAgICA8c3Bhbj4yNSU8L3NwYW4+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICA8L2Rpdj4KCiAgICAgICAge2FjdGl2ZVJvb21zLmxlbmd0aCA9PT0gMCA/ICgKICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJxdW90ZS1lbXB0eSI+CiAgICAgICAgICAgIDxMYXllcnMgc2l6ZT17MjR9IC8+CiAgICAgICAgICAgIDxoMz5QaWNrIGF0IGxlYXN0IG9uZSByb29tPC9oMz4KICAgICAgICAgICAgPHA+U2VsZWN0IHJvb21zIG9uIHRoZSBsZWZ0IHRvIGNhbGN1bGF0ZSB0aGUgc3F1YXJlIGZvb3RhZ2UgYW5kIHRoZSBudW1iZXIgb2YgY2FzZXMgdG8gYnV5LjwvcD4KICAgICAgICAgIDwvZGl2PgogICAgICAgICkgOiAoCiAgICAgICAgICA8PgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0idGFrZW9mZi1lcXVhdGlvbiIgYXJpYS1saXZlPSJwb2xpdGUiPgogICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJ0YWtlb2ZmLWFyZWEiPgogICAgICAgICAgICAgICAgPHNwYW4+Rmxvb3IgYXJlYTwvc3Bhbj4KICAgICAgICAgICAgICAgIDxzdHJvbmc+e2Zvcm1hdFNxZnQoYXJlYVNxZnQsIDEpfTwvc3Ryb25nPgogICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0idGFrZW9mZi1vcCI+Kzwvc3Bhbj4KICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0idGFrZW9mZi1hcmVhIj4KICAgICAgICAgICAgICAgIDxzcGFuPnt3YXN0ZVBjdH0lIHdhc3RlPC9zcGFuPgogICAgICAgICAgICAgICAgPHN0cm9uZz57Zm9ybWF0U3FmdCh0YWtlb2ZmLndhc3RlU3FmdCwgMSl9PC9zdHJvbmc+CiAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJ0YWtlb2ZmLW9wIj49PC9zcGFuPgogICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJ0YWtlb2ZmLWFyZWEgdGFrZW9mZi1hcmVhLXRvdGFsIj4KICAgICAgICAgICAgICAgIDxzcGFuPk9yZGVyIGFyZWE8L3NwYW4+CiAgICAgICAgICAgICAgICA8c3Ryb25nPntmb3JtYXRTcWZ0KHRha2VvZmYucmVxdWlyZWRTcWZ0LCAxKX08L3N0cm9uZz4KICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgPC9kaXY+CgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0idGFrZW9mZi1yZXN1bHQiPgogICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJ0YWtlb2ZmLXJlc3VsdC10b3AiPgogICAgICAgICAgICAgICAgPHNwYW4+QnV5IHRoaXMgbXVjaDwvc3Bhbj4KICAgICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0iZXN0aW1hdGUtZmxhZyI+cGxhbm5pbmcgZXN0aW1hdGU8L3NwYW4+CiAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9InRha2VvZmYtbnVtYmVyIj4KICAgICAgICAgICAgICAgIDxzdHJvbmc+e2Zvcm1hdE51bWJlcih0YWtlb2ZmLnF1YW50aXR5KX08L3N0cm9uZz4KICAgICAgICAgICAgICAgIDxzcGFuPntxdWFudGl0eVVuaXRMYWJlbChwcm9kdWN0LCB0YWtlb2ZmLnF1YW50aXR5KX08L3NwYW4+CiAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9InRha2VvZmYtcmVzdWx0LXJvdyI+CiAgICAgICAgICAgICAgICA8c3Bhbj5Fc3RpbWF0ZWQgbWF0ZXJpYWwgY29zdDwvc3Bhbj4KICAgICAgICAgICAgICAgIDxzdHJvbmc+e2Zvcm1hdEN1cnJlbmN5KHRha2VvZmYuY29zdCl9PC9zdHJvbmc+CiAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9InRha2VvZmYtcmVzdWx0LXJvdyI+CiAgICAgICAgICAgICAgICA8c3Bhbj5Db3ZlcmFnZSBwZXIge3Byb2R1Y3Quc2FsZVVuaXR9PC9zcGFuPgogICAgICAgICAgICAgICAgPHNwYW4+e3Byb2R1Y3QuY292ZXJhZ2VMYWJlbH08L3NwYW4+CiAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9InRha2VvZmYtcmVzdWx0LXJvdyI+CiAgICAgICAgICAgICAgICA8c3Bhbj5Db3ZlcmFnZSB5b3UgYnV5PC9zcGFuPgogICAgICAgICAgICAgICAgPHNwYW4+e2Zvcm1hdFNxZnQodGFrZW9mZi5wdXJjaGFzZWRTcWZ0LCAxKX08L3NwYW4+CiAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9InRha2VvZmYtcmVzdWx0LXJvdyBtdXRlZCI+CiAgICAgICAgICAgICAgICA8c3Bhbj5MZWZ0IG92ZXIgYWZ0ZXIgdGhlIHdhc3RlIGFsbG93YW5jZTwvc3Bhbj4KICAgICAgICAgICAgICAgIDxzcGFuPntmb3JtYXRTcWZ0KE1hdGgubWF4KDAsIHRha2VvZmYubGVmdG92ZXJTcWZ0KSwgMSl9PC9zcGFuPgogICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICA8L2Rpdj4KCiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJ0YWtlb2ZmLW5vdGUiPgogICAgICAgICAgICAgIDxJbmZvIHNpemU9ezE1fSAvPgogICAgICAgICAgICAgIDxwPgogICAgICAgICAgICAgICAge3Byb2R1Y3Qubm90ZSA/PwogICAgICAgICAgICAgICAgICAnVGhpcyBpcyBhIG1hdGVyaWFsIGVzdGltYXRlLiBDaGVjayBzaXRlIG1lYXN1cmVtZW50cywgcGxhbmsgZGlyZWN0aW9uLCBjdXRzIGFuZCB0aHJlc2hvbGQgdHJhbnNpdGlvbnMgYmVmb3JlIHlvdSBvcmRlci4nfQogICAgICAgICAgICAgIDwvcD4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8Lz4KICAgICAgICApfQoKICAgICAgICA8ZGl2IGNsYXNzTmFtZT0icXVvdGUtYWN0aW9ucyI+CiAgICAgICAgICA8YnV0dG9uCiAgICAgICAgICAgIHR5cGU9ImJ1dHRvbiIKICAgICAgICAgICAgY2xhc3NOYW1lPSJidG4gYnRuLXByaW1hcnkgYnRuLWJsb2NrIGJ0bi1sYXJnZSIKICAgICAgICAgICAgb25DbGljaz17YXBwbHlQcm9kdWN0fQogICAgICAgICAgICBkaXNhYmxlZD17YWN0aXZlUm9vbXMubGVuZ3RoID09PSAwIHx8IGFscmVhZHlBcHBsaWVkfQogICAgICAgICAgPgogICAgICAgICAgICB7YWxyZWFkeUFwcGxpZWQgPyAoCiAgICAgICAgICAgICAgPD4KICAgICAgICAgICAgICAgIDxDaGVjayBzaXplPXsxN30gLz4KICAgICAgICAgICAgICAgIEFscmVhZHkgYXBwbGllZCB0byB0aGVzZSByb29tcwogICAgICAgICAgICAgIDwvPgogICAgICAgICAgICApIDogKAogICAgICAgICAgICAgIDw+CiAgICAgICAgICAgICAgICBBcHBseSB7cHJvZHVjdC5zaG9ydE5hbWV9CiAgICAgICAgICAgICAgICA8QXJyb3dSaWdodCBzaXplPXsxN30gLz4KICAgICAgICAgICAgICA8Lz4KICAgICAgICAgICAgKX0KICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIGNsYXNzTmFtZT0iYnRuIGJ0bi1ibG9jayIgb25DbGljaz17b25Hb1RvM0R9PgogICAgICAgICAgICBTZWUgaXQgaW4gM0QKICAgICAgICAgICAgPEFycm93UmlnaHQgc2l6ZT17MTV9IC8+CiAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICA8L2Rpdj4KCiAgICAgICAgPGEgY2xhc3NOYW1lPSJxdW90ZS1zdG9yZS1saW5rIiBocmVmPXtwcm9kdWN0Lmxpbmt9IHRhcmdldD0iX2JsYW5rIiByZWw9Im5vcmVmZXJyZXIgbm9vcGVuZXIiPgogICAgICAgICAgPHNwYW4+CiAgICAgICAgICAgIDxFeHRlcm5hbExpbmsgc2l6ZT17MTV9IC8+CiAgICAgICAgICAgIFZpZXcge3Byb2R1Y3QuYnJhbmR9IGF0IEhvbWUgRGVwb3QKICAgICAgICAgIDwvc3Bhbj4KICAgICAgICAgIDxBcnJvd1JpZ2h0IHNpemU9ezE1fSAvPgogICAgICAgIDwvYT4KCiAgICAgICAgPHAgY2xhc3NOYW1lPSJxdW90ZS1kaXNjbGFpbWVyIj4KICAgICAgICAgIFByaWNlcywgY292ZXJhZ2UgYW5kIHN0b2NrIGFyZSBlc3RpbWF0ZXMgYW5kIGNhbiBjaGFuZ2UuIENvbmZpcm0gdGhlIGV4YWN0IFNLVSwgZHllIGxvdCBhbmQgcmV0dXJuIHBvbGljeSBhdAogICAgICAgICAgSG9tZSBEZXBvdCBiZWZvcmUgeW91IGJ1eS4KICAgICAgICA8L3A+CiAgICAgIDwvYXNpZGU+CiAgICA8L2Rpdj4KICApOwp9Cg==
+import { useEffect, useId, useMemo, useState } from 'react';
+import {
+  ArrowRight,
+  Calculator,
+  Check,
+  CheckSquare2,
+  ExternalLink,
+  Info,
+  Layers,
+  Ruler,
+  Search,
+  Square,
+} from 'lucide-react';
+import type { Project } from '../types';
+import {
+  FLOORING_PRODUCTS,
+  FLOOR_CATEGORIES,
+  flooringCategoryLabel,
+  getFlooringProduct,
+  quantityUnitLabel,
+  takeoffFor,
+  type FloorCategory,
+  type FlooringProduct,
+} from '../data/products';
+import { SQFT_PER_M2, clamp, formatArea, formatCurrency, formatNumber, formatSqft } from '../lib/format';
+
+interface FlooringViewProps {
+  project: Project;
+  onProjectChange: (updater: (project: Project) => Project) => void;
+  onNotify: (text: string, tone?: 'info' | 'success' | 'warn') => void;
+  onGoToPlan: () => void;
+  onGoTo3D: () => void;
+}
+
+interface PreviewProps {
+  product: FlooringProduct;
+  className?: string;
+}
+
+/** An in-app preview of the finish. No remote image is loaded. */
+export function FloorPreview({ product, className = '' }: PreviewProps) {
+  const uid = useId().replace(/:/g, '');
+  const [base, dark, light, deeper] = product.palette;
+  const pattern = product.pattern;
+
+  if (pattern === 'oak' || pattern === 'walnut' || pattern === 'laminate' || pattern === 'lvp' || pattern === 'tile-wood') {
+    const rows = 6;
+    const cols = pattern === 'tile-wood' ? 4 : 3;
+    return (
+      <svg className={`floor-preview ${className}`} viewBox="0 0 320 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id={`g-${uid}`} x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stopColor="#ffffff" stopOpacity="0.22" />
+            <stop offset="0.55" stopColor="#ffffff" stopOpacity="0" />
+            <stop offset="1" stopColor="#000000" stopOpacity="0.12" />
+          </linearGradient>
+        </defs>
+        <rect width="320" height="120" fill={base} />
+        {Array.from({ length: rows }).map((_, r) => {
+          const rh = 120 / rows;
+          const y = r * rh;
+          const offset = (r % 2) * (320 / cols / 2);
+          return (
+            <g key={r}>
+              <rect x="0" y={y} width="320" height={rh} fill={r % 2 === 0 ? light : dark} opacity={r % 3 === 0 ? 0.28 : 0.15} />
+              {Array.from({ length: cols + 1 }).map((__, c) => (
+                <line
+                  key={c}
+                  x1={offset + (c * 320) / cols}
+                  y1={y}
+                  x2={offset + (c * 320) / cols}
+                  y2={y + rh}
+                  stroke={deeper}
+                  strokeWidth={pattern === 'tile-wood' ? 2 : 1}
+                  opacity={pattern === 'tile-wood' ? 0.55 : 0.4}
+                />
+              ))}
+              <line x1="0" y1={y} x2="320" y2={y} stroke={deeper} strokeWidth={pattern === 'tile-wood' ? 2 : 1.3} opacity="0.55" />
+              <line x1="8" y1={y + rh * 0.42} x2="250" y2={y + rh * 0.48} stroke={light} strokeWidth="0.8" opacity="0.45" />
+              <line x1="50" y1={y + rh * 0.68} x2="306" y2={y + rh * 0.64} stroke={deeper} strokeWidth="0.7" opacity="0.25" />
+            </g>
+          );
+        })}
+        <rect width="320" height="120" fill={`url(#g-${uid})`} />
+      </svg>
+    );
+  }
+
+  if (pattern === 'tile-stone' || pattern === 'sheet') {
+    const cols = pattern === 'sheet' ? 2 : 3;
+    const rows = pattern === 'sheet' ? 2 : 2;
+    return (
+      <svg className={`floor-preview ${className}`} viewBox="0 0 320 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id={`g-${uid}`} x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stopColor="#ffffff" stopOpacity="0.22" />
+            <stop offset="1" stopColor="#000000" stopOpacity="0.12" />
+          </linearGradient>
+        </defs>
+        <rect width="320" height="120" fill={pattern === 'sheet' ? base : deeper} />
+        {Array.from({ length: rows * cols }).map((_, i) => {
+          const c = i % cols;
+          const r = Math.floor(i / cols);
+          const cw = 320 / cols;
+          const ch = 120 / rows;
+          return (
+            <g key={i}>
+              <rect x={c * cw + 1.8} y={r * ch + 1.8} width={cw - 3.6} height={ch - 3.6} fill={i % 3 === 0 ? dark : i % 3 === 1 ? base : light} />
+              <ellipse cx={c * cw + cw * 0.35} cy={r * ch + ch * 0.4} rx={cw * 0.25} ry={ch * 0.16} fill={light} opacity="0.25" />
+              <ellipse cx={c * cw + cw * 0.7} cy={r * ch + ch * 0.68} rx={cw * 0.2} ry={ch * 0.14} fill={deeper} opacity="0.16" />
+              <path d={`M${c * cw + 8} ${r * ch + ch - 4} Q${c * cw + cw * 0.5} ${r * ch + ch * 0.72} ${(c + 1) * cw - 8} ${r * ch + ch * 0.55}`} fill="none" stroke={light} strokeWidth="0.8" opacity="0.3" />
+            </g>
+          );
+        })}
+        <rect width="320" height="120" fill={`url(#g-${uid})`} />
+      </svg>
+    );
+  }
+
+  if (pattern === 'carpet' || pattern === 'carpet-tile') {
+    return (
+      <svg className={`floor-preview ${className}`} viewBox="0 0 320 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <pattern id={`p-${uid}`} width="14" height="14" patternUnits="userSpaceOnUse">
+            <rect width="14" height="14" fill={base} />
+            <rect width="14" height="14" fill={light} opacity="0.25" />
+            <path d="M1 3l3 -1 M8 2l2 1 M4 8l2 1 M10 7l3 -1 M2 12l3 0 M9 12l3 -1 M5 5l1 2 M12 4l1 2" stroke={light} strokeWidth="0.9" opacity="0.65" />
+            <path d="M3 6l2 1 M10 10l2 -1 M6 2l1 2" stroke={deeper} strokeWidth="0.7" opacity="0.32" />
+          </pattern>
+          <linearGradient id={`g-${uid}`} x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#ffffff" stopOpacity="0.16" />
+            <stop offset="1" stopColor="#000000" stopOpacity="0.16" />
+          </linearGradient>
+        </defs>
+        <rect width="320" height="120" fill={`url(#p-${uid})`} />
+        {pattern === 'carpet-tile' && (
+          <>
+            <line x1="0" y1="60" x2="320" y2="60" stroke={deeper} strokeWidth="2" opacity="0.4" />
+            <line x1="80" y1="0" x2="80" y2="120" stroke={deeper} strokeWidth="2" opacity="0.4" />
+            <line x1="240" y1="0" x2="240" y2="120" stroke={deeper} strokeWidth="2" opacity="0.4" />
+          </>
+        )}
+        <rect width="320" height="120" fill={`url(#g-${uid})`} />
+      </svg>
+    );
+  }
+
+  // concrete
+  return (
+    <svg className={`floor-preview ${className}`} viewBox="0 0 320 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <linearGradient id={`g-${uid}`} x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stopColor="#ffffff" stopOpacity="0.2" />
+          <stop offset="1" stopColor="#000000" stopOpacity="0.16" />
+        </linearGradient>
+        <filter id={`blur-${uid}`}>
+          <feGaussianBlur stdDeviation="8" />
+        </filter>
+      </defs>
+      <rect width="320" height="120" fill={base} />
+      <g filter={`url(#blur-${uid})`} opacity="0.55">
+        <ellipse cx="70" cy="36" rx="58" ry="26" fill={light} />
+        <ellipse cx="220" cy="78" rx="76" ry="34" fill={dark} />
+        <ellipse cx="290" cy="24" rx="44" ry="20" fill={light} />
+        <ellipse cx="120" cy="100" rx="56" ry="22" fill={deeper} opacity="0.45" />
+      </g>
+      <path d="M42 22 Q80 54 132 56 T226 92 M196 18 Q210 40 252 46 T304 68" fill="none" stroke={deeper} strokeWidth="1.2" opacity="0.28" />
+      <rect width="320" height="120" fill={`url(#g-${uid})`} />
+    </svg>
+  );
+}
+
+function ProductCard({
+  product,
+  selected,
+  onSelect,
+}: {
+  product: FlooringProduct;
+  selected: boolean;
+  onSelect: () => void;
+}) {
+  return (
+    <article
+      className={`floor-card ${selected ? 'is-selected' : ''}`}
+      onClick={onSelect}
+      role="radio"
+      aria-checked={selected}
+      tabIndex={0}
+      onKeyDown={(event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          onSelect();
+        }
+      }}
+    >
+      <div className="floor-card-preview">
+        <FloorPreview product={product} />
+        {product.badge && <span className="floor-card-badge">{product.badge}</span>}
+        <span className="floor-card-check" aria-hidden="true">
+          {selected ? <Check size={14} strokeWidth={3} /> : null}
+        </span>
+      </div>
+      <div className="floor-card-body">
+        <div className="floor-card-brand">{product.brand}</div>
+        <h3>{product.name}</h3>
+        <p className="floor-card-dims">
+          <Ruler size={13} />
+          {product.dimensions}
+        </p>
+        <div className="floor-card-meta">
+          <span>{product.coverageLabel}</span>
+          <strong>
+            {formatCurrency(product.price)}
+            <small> est. / {product.saleUnit}</small>
+          </strong>
+        </div>
+        <a
+          className="floor-card-link"
+          href={product.link}
+          target="_blank"
+          rel="noreferrer noopener"
+          onClick={(event) => event.stopPropagation()}
+        >
+          Search on Home Depot
+          <ExternalLink size={13} />
+        </a>
+      </div>
+    </article>
+  );
+}
+
+export function FlooringView({ project, onProjectChange, onNotify, onGoToPlan, onGoTo3D }: FlooringViewProps) {
+  const [selectedRoomIds, setSelectedRoomIds] = useState<Set<string>>(() => {
+    const carpetRooms = project.rooms.filter((room) => {
+      const category = getFlooringProduct(room.flooringId).category;
+      return category === 'carpet';
+    });
+    const initial = carpetRooms.length > 0 ? carpetRooms : project.rooms;
+    return new Set(initial.map((room) => room.id));
+  });
+  const [selectedProductId, setSelectedProductId] = useState('hardwood-oak-natural');
+  const [wastePct, setWastePct] = useState(10);
+  const [category, setCategory] = useState<FloorCategory | 'all'>('all');
+  const [query, setQuery] = useState('');
+
+  const product = getFlooringProduct(selectedProductId);
+  const validRoomIds = useMemo(() => new Set(project.rooms.map((r) => r.id)), [project.rooms]);
+  const activeRooms = useMemo(
+    () => project.rooms.filter((room) => selectedRoomIds.has(room.id) && validRoomIds.has(room.id)),
+    [project.rooms, selectedRoomIds, validRoomIds],
+  );
+
+  // Drop room ids that no longer exist after the wall layout changes.
+  useEffect(() => {
+    setSelectedRoomIds((prev) => {
+      const next = new Set([...prev].filter((id) => validRoomIds.has(id)));
+      return next.size === prev.size ? prev : next;
+    });
+  }, [validRoomIds]);
+
+  const totalAreaM2 = activeRooms.reduce((sum, room) => sum + room.areaM2, 0);
+  const areaSqft = totalAreaM2 * SQFT_PER_M2;
+  const takeoff = takeoffFor(areaSqft, wastePct, product);
+  const alreadyApplied =
+    activeRooms.length > 0 && activeRooms.every((room) => room.flooringId === product.id);
+
+  const filtered = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return FLOORING_PRODUCTS.filter((p) => {
+      if (category !== 'all' && p.category !== category) return false;
+      if (!q) return true;
+      return `${p.brand} ${p.name} ${p.description} ${p.dimensions}`.toLowerCase().includes(q);
+    });
+  }, [category, query]);
+
+  const categoryMeta = FLOOR_CATEGORIES.find((c) => c.id === category)!;
+
+  const toggleRoom = (id: string) => {
+    setSelectedRoomIds((prev) => {
+      const next = new Set(prev);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      return next;
+    });
+  };
+
+  const selectAll = () => setSelectedRoomIds(new Set(project.rooms.map((r) => r.id)));
+  const clearAll = () => setSelectedRoomIds(new Set());
+
+  const chooseProduct = (p: FlooringProduct) => {
+    setSelectedProductId(p.id);
+    setWastePct(p.recommendedWaste);
+  };
+
+  const applyProduct = () => {
+    if (activeRooms.length === 0) return;
+    const ids = new Set(activeRooms.map((r) => r.id));
+    onProjectChange((prev) => ({
+      ...prev,
+      rooms: prev.rooms.map((room) => (ids.has(room.id) ? { ...room, flooringId: product.id } : room)),
+    }));
+    onNotify(
+      `${product.shortName} applied to ${activeRooms.length} room${activeRooms.length === 1 ? '' : 's'}. Open the 3D view to see it.`,
+      'success',
+    );
+  };
+
+  const roomsSorted = useMemo(() => [...project.rooms].sort((a, b) => b.areaM2 - a.areaM2), [project.rooms]);
+
+  return (
+    <div className="flooring-view">
+      {/* Left column: room scope */}
+      <aside className="flooring-rooms panel">
+        <div className="panel-heading">
+          <div>
+            <p className="eyebrow">Step 1</p>
+            <h2>Rooms to cover</h2>
+          </div>
+          <span className="count-pill">{activeRooms.length}/{project.rooms.length}</span>
+        </div>
+        <p className="panel-copy">
+          Select the rooms that get the new floor. Areas come from the inside faces of the walls in your plan.
+        </p>
+
+        {project.rooms.length === 0 ? (
+          <div className="empty-card">
+            <Layers size={22} />
+            <h3>No closed rooms yet</h3>
+            <p>Close the walls around a space in the Plan tab. The room will show up here with its area.</p>
+            <button type="button" className="btn btn-primary btn-block" onClick={onGoToPlan}>
+              Open the plan
+              <ArrowRight size={15} />
+            </button>
+          </div>
+        ) : (
+          <>
+            <div className="room-scope-actions">
+              <button type="button" className="text-button" onClick={selectAll}>
+                Select all
+              </button>
+              <span>·</span>
+              <button type="button" className="text-button" onClick={clearAll}>
+                Clear
+              </button>
+            </div>
+            <div className="room-scope-list">
+              {roomsSorted.map((room) => {
+                const checked = selectedRoomIds.has(room.id);
+                const current = getFlooringProduct(room.flooringId);
+                return (
+                  <button
+                    key={room.id}
+                    type="button"
+                    className={`room-scope-item ${checked ? 'is-checked' : ''}`}
+                    onClick={() => toggleRoom(room.id)}
+                    aria-pressed={checked}
+                  >
+                    <span className="room-check">{checked ? <Check size={13} strokeWidth={3} /> : null}</span>
+                    <span className="room-scope-main">
+                      <span className="room-scope-name">{room.name}</span>
+                      <span className="room-scope-floor">
+                        <span className="mini-swatch" style={{ background: `linear-gradient(135deg, ${current.palette[0]}, ${current.palette[2]})` }} />
+                        Now: {current.shortName}
+                      </span>
+                    </span>
+                    <span className="room-scope-area">{formatArea(room.areaM2, project.areaUnit)}</span>
+                  </button>
+                );
+              })}
+            </div>
+            <div className="scope-total">
+              <span>Selected floor area</span>
+              <strong>{formatSqft(areaSqft, 1)}</strong>
+              <small>{formatNumber(totalAreaM2, 1)} m² · {activeRooms.length} room{activeRooms.length === 1 ? '' : 's'}</small>
+            </div>
+          </>
+        )}
+      </aside>
+
+      {/* Center column: product catalog */}
+      <section className="flooring-catalog">
+        <div className="flooring-hero">
+          <div>
+            <p className="eyebrow">Flooring takeoff</p>
+            <h1>Turn room sizes into an order.</h1>
+            <p>
+              Choose a finish, add a waste allowance, and round up to full cases. The shopping list is ready for the store.
+            </p>
+          </div>
+          <div className="flooring-steps" aria-label="Steps">
+            <span className="is-done"><b>1</b> Rooms</span>
+            <span className="is-active"><b>2</b> Floor</span>
+            <span><b>3</b> Order</span>
+          </div>
+        </div>
+
+        <div className="catalog-toolbar">
+          <div className="category-tabs" role="tablist" aria-label="Floor categories">
+            {FLOOR_CATEGORIES.map((item) => (
+              <button
+                key={item.id}
+                type="button"
+                role="tab"
+                aria-selected={category === item.id}
+                className={`category-tab ${category === item.id ? 'is-active' : ''}`}
+                onClick={() => setCategory(item.id)}
+              >
+                {item.label}
+              </button>
+            ))}
+          </div>
+          <label className="search-field catalog-search">
+            <Search size={15} />
+            <input
+              type="search"
+              value={query}
+              onChange={(event) => setQuery(event.target.value)}
+              placeholder="Search oak, tile, carpet…"
+              aria-label="Search flooring"
+            />
+          </label>
+        </div>
+        <p className="catalog-blurb">{categoryMeta.blurb}. Prices shown are planning estimates, not live store quotes.</p>
+
+        {filtered.length === 0 ? (
+          <div className="empty-card catalog-empty">
+            <Search size={22} />
+            <h3>No floors match that search</h3>
+            <p>Try a different word or choose “All floors”.</p>
+            <button type="button" className="btn" onClick={() => { setQuery(''); setCategory('all'); }}>
+              Clear filters
+            </button>
+          </div>
+        ) : (
+          <div className="floor-grid" role="radiogroup" aria-label="Flooring products">
+            {filtered.map((p) => (
+              <ProductCard key={p.id} product={p} selected={p.id === product.id} onSelect={() => chooseProduct(p)} />
+            ))}
+          </div>
+        )}
+      </section>
+
+      {/* Right column: takeoff summary */}
+      <aside className="flooring-quote panel">
+        <div className="panel-heading">
+          <div>
+            <p className="eyebrow">Step 3</p>
+            <h2>Your takeoff</h2>
+          </div>
+          <span className="quote-icon"><Calculator size={17} /></span>
+        </div>
+
+        <div className="quote-product">
+          <div className="quote-product-preview">
+            <FloorPreview product={product} />
+          </div>
+          <div>
+            <span className="quote-brand">{product.brand}</span>
+            <strong>{product.name}</strong>
+            <span className="quote-category">{flooringCategoryLabel(product.category)}</span>
+          </div>
+        </div>
+
+        <div className="quote-field">
+          <div className="quote-label-row">
+            <label htmlFor="waste-slider">Waste allowance</label>
+            <span className="waste-value">{wastePct}%</span>
+          </div>
+          <input
+            id="waste-slider"
+            type="range"
+            min={0}
+            max={25}
+            step={1}
+            value={wastePct}
+            onChange={(event) => setWastePct(clamp(Number(event.target.value), 0, 25))}
+          />
+          <div className="range-ends">
+            <span>0%</span>
+            <span>Recommended for this floor: {product.recommendedWaste}%</span>
+            <span>25%</span>
+          </div>
+        </div>
+
+        {activeRooms.length === 0 ? (
+          <div className="quote-empty">
+            <Layers size={24} />
+            <h3>Pick at least one room</h3>
+            <p>Select rooms on the left to calculate the square footage and the number of cases to buy.</p>
+          </div>
+        ) : (
+          <>
+            <div className="takeoff-equation" aria-live="polite">
+              <div className="takeoff-area">
+                <span>Floor area</span>
+                <strong>{formatSqft(areaSqft, 1)}</strong>
+              </div>
+              <span className="takeoff-op">+</span>
+              <div className="takeoff-area">
+                <span>{wastePct}% waste</span>
+                <strong>{formatSqft(takeoff.wasteSqft, 1)}</strong>
+              </div>
+              <span className="takeoff-op">=</span>
+              <div className="takeoff-area takeoff-area-total">
+                <span>Order area</span>
+                <strong>{formatSqft(takeoff.requiredSqft, 1)}</strong>
+              </div>
+            </div>
+
+            <div className="takeoff-result">
+              <div className="takeoff-result-top">
+                <span>Buy this much</span>
+                <span className="estimate-flag">planning estimate</span>
+              </div>
+              <div className="takeoff-number">
+                <strong>{formatNumber(takeoff.quantity)}</strong>
+                <span>{quantityUnitLabel(product, takeoff.quantity)}</span>
+              </div>
+              <div className="takeoff-result-row">
+                <span>Estimated material cost</span>
+                <strong>{formatCurrency(takeoff.cost)}</strong>
+              </div>
+              <div className="takeoff-result-row">
+                <span>Coverage per {product.saleUnit}</span>
+                <span>{product.coverageLabel}</span>
+              </div>
+              <div className="takeoff-result-row">
+                <span>Coverage you buy</span>
+                <span>{formatSqft(takeoff.purchasedSqft, 1)}</span>
+              </div>
+              <div className="takeoff-result-row muted">
+                <span>Left over after the waste allowance</span>
+                <span>{formatSqft(Math.max(0, takeoff.leftoverSqft), 1)}</span>
+              </div>
+            </div>
+
+            <div className="takeoff-note">
+              <Info size={15} />
+              <p>
+                {product.note ??
+                  'This is a material estimate. Check site measurements, plank direction, cuts and threshold transitions before you order.'}
+              </p>
+            </div>
+          </>
+        )}
+
+        <div className="quote-actions">
+          <button
+            type="button"
+            className="btn btn-primary btn-block btn-large"
+            onClick={applyProduct}
+            disabled={activeRooms.length === 0 || alreadyApplied}
+          >
+            {alreadyApplied ? (
+              <>
+                <Check size={17} />
+                Already applied to these rooms
+              </>
+            ) : (
+              <>
+                Apply {product.shortName}
+                <ArrowRight size={17} />
+              </>
+            )}
+          </button>
+          <button type="button" className="btn btn-block" onClick={onGoTo3D}>
+            See it in 3D
+            <ArrowRight size={15} />
+          </button>
+        </div>
+
+        <a className="quote-store-link" href={product.link} target="_blank" rel="noreferrer noopener">
+          <span>
+            <ExternalLink size={15} />
+            View {product.brand} at Home Depot
+          </span>
+          <ArrowRight size={15} />
+        </a>
+
+        <p className="quote-disclaimer">
+          Prices, coverage and stock are estimates and can change. Confirm the exact SKU, dye lot and return policy at
+          Home Depot before you buy.
+        </p>
+      </aside>
+    </div>
+  );
+}

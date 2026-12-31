@@ -1,1 +1,170 @@
-aW1wb3J0IHsgQXJyb3dSaWdodCwgQm94LCBGb290cHJpbnRzLCBJbmZvLCBNYXAsIE9yYml0LCBSZWN0YW5nbGVIb3Jpem9udGFsLCBSb3RhdGUzZCB9IGZyb20gJ2x1Y2lkZS1yZWFjdCc7CmltcG9ydCB0eXBlIHsgQ2FtZXJhUHJlc2V0IH0gZnJvbSAnLi9TY2VuZTNEJzsKaW1wb3J0IHR5cGUgeyBQcm9qZWN0IH0gZnJvbSAnLi4vdHlwZXMnOwppbXBvcnQgeyBnZXRGbG9vcmluZ1Byb2R1Y3QgfSBmcm9tICcuLi9kYXRhL3Byb2R1Y3RzJzsKaW1wb3J0IHsgZm9ybWF0QXJlYSwgZm9ybWF0U3FmdCwgZm9ybWF0TnVtYmVyIH0gZnJvbSAnLi4vbGliL2Zvcm1hdCc7CmltcG9ydCB7IFNRRlRfUEVSX00yIH0gZnJvbSAnLi4vbGliL2Zvcm1hdCc7CmltcG9ydCB7IHRvdGFsUm9vbUFyZWFNMiB9IGZyb20gJy4uL2xpYi9yb29tcyc7CmltcG9ydCB7IGlzV2luZG93TGlrZSB9IGZyb20gJy4uL2xpYi9nZW9tZXRyeSc7CgpleHBvcnQgY29uc3QgQ0FNRVJBX1BSRVNFVFM6IHsgaWQ6IENhbWVyYVByZXNldDsgbGFiZWw6IHN0cmluZzsgZGVzY3JpcHRpb246IHN0cmluZzsgaWNvbjogUmVhY3QuUmVhY3ROb2RlIH1bXSA9IFsKICB7IGlkOiAnb3JiaXQnLCBsYWJlbDogJ09yYml0JywgZGVzY3JpcHRpb246ICdGcmVlIDNEIG9yYml0IGFyb3VuZCB0aGUgaG91c2UnLCBpY29uOiA8T3JiaXQgc2l6ZT17MTd9IC8+IH0sCiAgeyBpZDogJ3RvcCcsIGxhYmVsOiAnVG9wJywgZGVzY3JpcHRpb246ICdTdHJhaWdodC1kb3duIGZsb29yIHBsYW4gdmlldycsIGljb246IDxNYXAgc2l6ZT17MTd9IC8+IH0sCiAgeyBpZDogJ2Zyb250JywgbGFiZWw6ICdGcm9udCcsIGRlc2NyaXB0aW9uOiAnRXllLWxldmVsIHZpZXcgZnJvbSB0aGUgZnJvbnQnLCBpY29uOiA8UmVjdGFuZ2xlSG9yaXpvbnRhbCBzaXplPXsxN30gLz4gfSwKICB7IGlkOiAnY29ybmVyJywgbGFiZWw6ICdDb3JuZXInLCBkZXNjcmlwdGlvbjogJ1RocmVlLXF1YXJ0ZXIgdmlldyBmb3IgY2xpZW50cycsIGljb246IDxSb3RhdGUzZCBzaXplPXsxN30gLz4gfSwKICB7IGlkOiAnd2FsaycsIGxhYmVsOiAnV2Fsa3Rocm91Z2gnLCBkZXNjcmlwdGlvbjogJ0ZpcnN0LXBlcnNvbiB3YWxrIHdpdGggVyBBIFMgRCcsIGljb246IDxGb290cHJpbnRzIHNpemU9ezE3fSAvPiB9LApdOwoKZXhwb3J0IGZ1bmN0aW9uIFRocmVlU2lkZWJhcih7CiAgcHJlc2V0LAogIG9uUHJlc2V0LAogIG9uT3BlblBsYW4sCn06IHsKICBwcmVzZXQ6IENhbWVyYVByZXNldDsKICBvblByZXNldDogKHByZXNldDogQ2FtZXJhUHJlc2V0KSA9PiB2b2lkOwogIG9uT3BlblBsYW46ICgpID0+IHZvaWQ7Cn0pIHsKICByZXR1cm4gKAogICAgPGFzaWRlIGNsYXNzTmFtZT0ic2lkZWJhciB0aHJlZS1zaWRlYmFyIj4KICAgICAgPHNlY3Rpb24gY2xhc3NOYW1lPSJzaWRlYmFyLXNlY3Rpb24iPgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJzZWN0aW9uLWhlYWQiPgogICAgICAgICAgPGgyPkNhbWVyYTwvaDI+CiAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9InNlY3Rpb24ta2lja2VyIj5WaWV3czwvc3Bhbj4KICAgICAgICA8L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0idmlldy1vcHRpb25zIj4KICAgICAgICAgIHtDQU1FUkFfUFJFU0VUUy5tYXAoKG9wdGlvbikgPT4gKAogICAgICAgICAgICA8YnV0dG9uCiAgICAgICAgICAgICAga2V5PXtvcHRpb24uaWR9CiAgICAgICAgICAgICAgdHlwZT0iYnV0dG9uIgogICAgICAgICAgICAgIGNsYXNzTmFtZT17YHZpZXctb3B0aW9uICR7cHJlc2V0ID09PSBvcHRpb24uaWQgPyAnaXMtYWN0aXZlJyA6ICcnfWB9CiAgICAgICAgICAgICAgb25DbGljaz17KCkgPT4gb25QcmVzZXQob3B0aW9uLmlkKX0KICAgICAgICAgICAgPgogICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0idmlldy1vcHRpb24taWNvbiI+e29wdGlvbi5pY29ufTwvc3Bhbj4KICAgICAgICAgICAgICA8c3Bhbj4KICAgICAgICAgICAgICAgIDxzdHJvbmc+e29wdGlvbi5sYWJlbH08L3N0cm9uZz4KICAgICAgICAgICAgICAgIDxzbWFsbD57b3B0aW9uLmRlc2NyaXB0aW9ufTwvc21hbGw+CiAgICAgICAgICAgICAgPC9zcGFuPgogICAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgICkpfQogICAgICAgIDwvZGl2PgogICAgICA8L3NlY3Rpb24+CgogICAgICA8c2VjdGlvbiBjbGFzc05hbWU9InNpZGViYXItc2VjdGlvbiI+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9InNlY3Rpb24taGVhZCI+CiAgICAgICAgICA8aDI+SW4gdGhpcyB2aWV3PC9oMj4KICAgICAgICA8L2Rpdj4KICAgICAgICA8dWwgY2xhc3NOYW1lPSJ0aXAtbGlzdCI+CiAgICAgICAgICA8bGk+RHJhZyB0byBvcmJpdC4gUmlnaHQtZHJhZyB0byBwYW4uIFNjcm9sbCB0byB6b29tLjwvbGk+CiAgICAgICAgICA8bGk+Q2xpY2sgYSBkb29yIGluIE9yYml0LCBUb3AsIEZyb250IG9yIENvcm5lciB0byBvcGVuIGl0LjwvbGk+CiAgICAgICAgICA8bGk+VXNlIDxiPldhbGt0aHJvdWdoPC9iPiB0byBtb3ZlIHJvb20gdG8gcm9vbSBhdCBleWUgaGVpZ2h0LiBEb29ycyBvcGVuIGZvciB5b3UuPC9saT4KICAgICAgICAgIDxsaT5GbG9vcnMgdXNlIHRoZSBmaW5pc2hlcyBjaG9zZW4gaW4gdGhlIHRha2VvZmYgdGFiLjwvbGk+CiAgICAgICAgPC91bD4KICAgICAgPC9zZWN0aW9uPgoKICAgICAgPHNlY3Rpb24gY2xhc3NOYW1lPSJzaWRlYmFyLXNlY3Rpb24iPgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJzaWRlYmFyLWN0YSI+CiAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9InNpZGViYXItY3RhLWljb24iPjxCb3ggc2l6ZT17MTh9IC8+PC9zcGFuPgogICAgICAgICAgPGgzPkNoYW5nZSB0aGUgbGF5b3V0PzwvaDM+CiAgICAgICAgICA8cD5Nb3ZlIGEgd2FsbCBvciBhZGQgYSB3aW5kb3csIHRoZW4gY29tZSBiYWNrLiBUaGUgM0QgdmlldyBmb2xsb3dzIHlvdXIgcGxhbi48L3A+CiAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3NOYW1lPSJidG4gYnRuLWJsb2NrIiBvbkNsaWNrPXtvbk9wZW5QbGFufT4KICAgICAgICAgICAgRWRpdCBpbiBwbGFuCiAgICAgICAgICAgIDxBcnJvd1JpZ2h0IHNpemU9ezE1fSAvPgogICAgICAgICAgPC9idXR0b24+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvc2VjdGlvbj4KICAgICAgPGRpdiBjbGFzc05hbWU9InNpZGViYXItZm9vdCI+CiAgICAgICAgPEluZm8gc2l6ZT17MTR9IC8+CiAgICAgICAgPHNwYW4+VGhlIDNEIHNjZW5lIGlzIGJ1aWx0IGZyb20geW91ciB3YWxscywgb3BlbmluZ3MgYW5kIGZ1cm5pdHVyZSBpbiByZWFsIHRpbWUuPC9zcGFuPgogICAgICA8L2Rpdj4KICAgIDwvYXNpZGU+CiAgKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIFRocmVlSW5mb1BhbmVsKHsKICBwcm9qZWN0LAogIG9uT3BlbkZsb29yaW5nLAogIG9uT3BlblBsYW4sCn06IHsKICBwcm9qZWN0OiBQcm9qZWN0OwogIG9uT3BlbkZsb29yaW5nOiAoKSA9PiB2b2lkOwogIG9uT3BlblBsYW46ICgpID0+IHZvaWQ7Cn0pIHsKICBjb25zdCB0b3RhbEFyZWEgPSB0b3RhbFJvb21BcmVhTTIocHJvamVjdC5yb29tcyk7CiAgY29uc3QgZG9vcnMgPSBwcm9qZWN0Lm9wZW5pbmdzLmZpbHRlcigobykgPT4gby50eXBlICE9PSAnb3BlbmluZycgJiYgIWlzV2luZG93TGlrZShvLnR5cGUpKS5sZW5ndGg7CiAgY29uc3Qgd2luZG93cyA9IHByb2plY3Qub3BlbmluZ3MuZmlsdGVyKChvKSA9PiBpc1dpbmRvd0xpa2Uoby50eXBlKSkubGVuZ3RoOwogIGNvbnN0IHNvcnRlZFJvb21zID0gWy4uLnByb2plY3Qucm9vbXNdLnNvcnQoKGEsIGIpID0+IGIuYXJlYU0yIC0gYS5hcmVhTTIpOwoKICByZXR1cm4gKAogICAgPGFzaWRlIGNsYXNzTmFtZT0iaW5zcGVjdG9yIHRocmVlLWluZm8iPgogICAgICA8ZGl2IGNsYXNzTmFtZT0iaW5zcGVjdG9yLWhlYWQiPgogICAgICAgIDxzcGFuIGNsYXNzTmFtZT0iaW5zcGVjdG9yLWljb24iPjxCb3ggc2l6ZT17MTh9IC8+PC9zcGFuPgogICAgICAgIDxkaXY+CiAgICAgICAgICA8aDI+SW4gdGhpcyBtb2RlbDwvaDI+CiAgICAgICAgICA8cCBjbGFzc05hbWU9Imluc3BlY3Rvci1zdWIiPkxpdmUgZnJvbSB5b3VyIHBsYW4gYW5kIGZpbmlzaGVzPC9wPgogICAgICAgIDwvZGl2PgogICAgICA8L2Rpdj4KICAgICAgPGRpdiBjbGFzc05hbWU9Imluc3BlY3Rvci1ib2R5Ij4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ic3RhdC1ncmlkIj4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJzdGF0LWNhcmQiPgogICAgICAgICAgICA8c3Bhbj5Sb29tczwvc3Bhbj4KICAgICAgICAgICAgPHN0cm9uZz57cHJvamVjdC5yb29tcy5sZW5ndGh9PC9zdHJvbmc+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJzdGF0LWNhcmQiPgogICAgICAgICAgICA8c3Bhbj5GbG9vciBhcmVhPC9zcGFuPgogICAgICAgICAgICA8c3Ryb25nPntmb3JtYXRTcWZ0KHRvdGFsQXJlYSAqIFNRRlRfUEVSX00yLCAwKX08L3N0cm9uZz4KICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9InN0YXQtY2FyZCI+CiAgICAgICAgICAgIDxzcGFuPkRvb3JzPC9zcGFuPgogICAgICAgICAgICA8c3Ryb25nPntkb29yc308L3N0cm9uZz4KICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9InN0YXQtY2FyZCI+CiAgICAgICAgICAgIDxzcGFuPldpbmRvd3M8L3NwYW4+CiAgICAgICAgICAgIDxzdHJvbmc+e3dpbmRvd3N9PC9zdHJvbmc+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICA8L2Rpdj4KCiAgICAgICAge3NvcnRlZFJvb21zLmxlbmd0aCA+IDAgJiYgKAogICAgICAgICAgPGRpdiBjbGFzc05hbWU9Im1vZGVsLXJvb21zIj4KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9InNlY3Rpb24tbWluaWhlYWQiPlJvb21zICZhbXA7IGZpbmlzaGVzPC9kaXY+CiAgICAgICAgICAgIHtzb3J0ZWRSb29tcy5tYXAoKHJvb20pID0+IHsKICAgICAgICAgICAgICBjb25zdCBwcm9kdWN0ID0gZ2V0Rmxvb3JpbmdQcm9kdWN0KHJvb20uZmxvb3JpbmdJZCk7CiAgICAgICAgICAgICAgcmV0dXJuICgKICAgICAgICAgICAgICAgIDxkaXYga2V5PXtyb29tLmlkfSBjbGFzc05hbWU9Im1vZGVsLXJvb20taXRlbSI+CiAgICAgICAgICAgICAgICAgIDxzcGFuCiAgICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPSJtb2RlbC1yb29tLXN3YXRjaCIKICAgICAgICAgICAgICAgICAgICBzdHlsZT17eyBiYWNrZ3JvdW5kOiBgbGluZWFyLWdyYWRpZW50KDEzNWRlZywgJHtwcm9kdWN0LnBhbGV0dGVbMF19LCAke3Byb2R1Y3QucGFsZXR0ZVsyXX0pYCB9fQogICAgICAgICAgICAgICAgICAvPgogICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9Im1vZGVsLXJvb20tbWFpbiI+CiAgICAgICAgICAgICAgICAgICAgPHN0cm9uZz57cm9vbS5uYW1lfTwvc3Ryb25nPgogICAgICAgICAgICAgICAgICAgIDxzbWFsbD57cHJvZHVjdC5zaG9ydE5hbWV9PC9zbWFsbD4KICAgICAgICAgICAgICAgICAgPC9zcGFuPgogICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9Im1vZGVsLXJvb20tYXJlYSI+e2Zvcm1hdEFyZWEocm9vbS5hcmVhTTIsIHByb2plY3QuYXJlYVVuaXQpfTwvc3Bhbj4KICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICk7CiAgICAgICAgICAgIH0pfQogICAgICAgICAgPC9kaXY+CiAgICAgICAgKX0KCiAgICAgICAgPGRpdiBjbGFzc05hbWU9ImluZm8tY2FsbG91dCI+CiAgICAgICAgICA8SW5mbyBzaXplPXsxNX0gLz4KICAgICAgICAgIDxwPgogICAgICAgICAgICB7cHJvamVjdC5yb29tcy5sZW5ndGggPiAwCiAgICAgICAgICAgICAgPyAnVGhlIHdhbGt0aHJvdWdoIHN0YXJ0cyBpbiB5b3VyIGxhcmdlc3Qgcm9vbS4gV2FsbHMsIGZlbmNlcyBhbmQgY2xvc2VkIGRvb3JzIHN0b3AgeW91OyBvcGVuIGRvb3JzIGFuZCBwYXNzYWdlcyBsZXQgeW91IHRocm91Z2guJwogICAgICAgICAgICAgIDogJ0Nsb3NlIHdhbGxzIGFyb3VuZCBhIHNwYWNlIGluIHRoZSBQbGFuIHRhYiB0byB3YWxrIGluc2lkZSBpdCBhbmQgdG8gZ2V0IGZsb29yIGFyZWFzLid9CiAgICAgICAgICA8L3A+CiAgICAgICAgPC9kaXY+CgogICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBjbGFzc05hbWU9ImJ0biBidG4tcHJpbWFyeSBidG4tYmxvY2siIG9uQ2xpY2s9e29uT3BlbkZsb29yaW5nfT4KICAgICAgICAgIE9wZW4gZmxvb3JpbmcgdGFrZW9mZgogICAgICAgICAgPEFycm93UmlnaHQgc2l6ZT17MTZ9IC8+CiAgICAgICAgPC9idXR0b24+CiAgICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIGNsYXNzTmFtZT0iYnRuIGJ0bi1ibG9jayIgb25DbGljaz17b25PcGVuUGxhbn0+CiAgICAgICAgICBFZGl0IHdhbGxzIGluIHBsYW4KICAgICAgICA8L2J1dHRvbj4KICAgICAgICA8cCBjbGFzc05hbWU9Imluc3BlY3Rvci1ub3RlIj4KICAgICAgICAgIEZ1cm5pdHVyZSBhbmQgZml4dHVyZXMgYXJlIGJ1aWx0IGZyb20gc2ltcGxlIDNEIHNoYXBlcy4gVGhleSBzaG93IHNjYWxlIGFuZCBsYXlvdXQ7IHRoZXkgYXJlIG5vdCBjYXRhbG9nIG1vZGVscy4KICAgICAgICA8L3A+CiAgICAgIDwvZGl2PgogICAgPC9hc2lkZT4KICApOwp9Cg==
+import { ArrowRight, Box, Footprints, Info, Map, Orbit, RectangleHorizontal, Rotate3d } from 'lucide-react';
+import type { CameraPreset } from './Scene3D';
+import type { Project } from '../types';
+import { getFlooringProduct } from '../data/products';
+import { formatArea, formatSqft, formatNumber } from '../lib/format';
+import { SQFT_PER_M2 } from '../lib/format';
+import { totalRoomAreaM2 } from '../lib/rooms';
+import { isWindowLike } from '../lib/geometry';
+
+export const CAMERA_PRESETS: { id: CameraPreset; label: string; description: string; icon: React.ReactNode }[] = [
+  { id: 'orbit', label: 'Orbit', description: 'Free 3D orbit around the house', icon: <Orbit size={17} /> },
+  { id: 'top', label: 'Top', description: 'Straight-down floor plan view', icon: <Map size={17} /> },
+  { id: 'front', label: 'Front', description: 'Eye-level view from the front', icon: <RectangleHorizontal size={17} /> },
+  { id: 'corner', label: 'Corner', description: 'Three-quarter view for clients', icon: <Rotate3d size={17} /> },
+  { id: 'walk', label: 'Walkthrough', description: 'First-person walk with W A S D', icon: <Footprints size={17} /> },
+];
+
+export function ThreeSidebar({
+  preset,
+  onPreset,
+  onOpenPlan,
+}: {
+  preset: CameraPreset;
+  onPreset: (preset: CameraPreset) => void;
+  onOpenPlan: () => void;
+}) {
+  return (
+    <aside className="sidebar three-sidebar">
+      <section className="sidebar-section">
+        <div className="section-head">
+          <h2>Camera</h2>
+          <span className="section-kicker">Views</span>
+        </div>
+        <div className="view-options">
+          {CAMERA_PRESETS.map((option) => (
+            <button
+              key={option.id}
+              type="button"
+              className={`view-option ${preset === option.id ? 'is-active' : ''}`}
+              onClick={() => onPreset(option.id)}
+            >
+              <span className="view-option-icon">{option.icon}</span>
+              <span>
+                <strong>{option.label}</strong>
+                <small>{option.description}</small>
+              </span>
+            </button>
+          ))}
+        </div>
+      </section>
+
+      <section className="sidebar-section">
+        <div className="section-head">
+          <h2>In this view</h2>
+        </div>
+        <ul className="tip-list">
+          <li>Drag to orbit. Right-drag to pan. Scroll to zoom.</li>
+          <li>Click a door in Orbit, Top, Front or Corner to open it.</li>
+          <li>Use <b>Walkthrough</b> to move room to room at eye height. Doors open for you.</li>
+          <li>Floors use the finishes chosen in the takeoff tab.</li>
+        </ul>
+      </section>
+
+      <section className="sidebar-section">
+        <div className="sidebar-cta">
+          <span className="sidebar-cta-icon"><Box size={18} /></span>
+          <h3>Change the layout?</h3>
+          <p>Move a wall or add a window, then come back. The 3D view follows your plan.</p>
+          <button type="button" className="btn btn-block" onClick={onOpenPlan}>
+            Edit in plan
+            <ArrowRight size={15} />
+          </button>
+        </div>
+      </section>
+      <div className="sidebar-foot">
+        <Info size={14} />
+        <span>The 3D scene is built from your walls, openings and furniture in real time.</span>
+      </div>
+    </aside>
+  );
+}
+
+export function ThreeInfoPanel({
+  project,
+  onOpenFlooring,
+  onOpenPlan,
+}: {
+  project: Project;
+  onOpenFlooring: () => void;
+  onOpenPlan: () => void;
+}) {
+  const totalArea = totalRoomAreaM2(project.rooms);
+  const doors = project.openings.filter((o) => o.type !== 'opening' && !isWindowLike(o.type)).length;
+  const windows = project.openings.filter((o) => isWindowLike(o.type)).length;
+  const sortedRooms = [...project.rooms].sort((a, b) => b.areaM2 - a.areaM2);
+
+  return (
+    <aside className="inspector three-info">
+      <div className="inspector-head">
+        <span className="inspector-icon"><Box size={18} /></span>
+        <div>
+          <h2>In this model</h2>
+          <p className="inspector-sub">Live from your plan and finishes</p>
+        </div>
+      </div>
+      <div className="inspector-body">
+        <div className="stat-grid">
+          <div className="stat-card">
+            <span>Rooms</span>
+            <strong>{project.rooms.length}</strong>
+          </div>
+          <div className="stat-card">
+            <span>Floor area</span>
+            <strong>{formatSqft(totalArea * SQFT_PER_M2, 0)}</strong>
+          </div>
+          <div className="stat-card">
+            <span>Doors</span>
+            <strong>{doors}</strong>
+          </div>
+          <div className="stat-card">
+            <span>Windows</span>
+            <strong>{windows}</strong>
+          </div>
+        </div>
+
+        {sortedRooms.length > 0 && (
+          <div className="model-rooms">
+            <div className="section-minihead">Rooms &amp; finishes</div>
+            {sortedRooms.map((room) => {
+              const product = getFlooringProduct(room.flooringId);
+              return (
+                <div key={room.id} className="model-room-item">
+                  <span
+                    className="model-room-swatch"
+                    style={{ background: `linear-gradient(135deg, ${product.palette[0]}, ${product.palette[2]})` }}
+                  />
+                  <span className="model-room-main">
+                    <strong>{room.name}</strong>
+                    <small>{product.shortName}</small>
+                  </span>
+                  <span className="model-room-area">{formatArea(room.areaM2, project.areaUnit)}</span>
+                </div>
+              );
+            })}
+          </div>
+        )}
+
+        <div className="info-callout">
+          <Info size={15} />
+          <p>
+            {project.rooms.length > 0
+              ? 'The walkthrough starts in your largest room. Walls, fences and closed doors stop you; open doors and passages let you through.'
+              : 'Close walls around a space in the Plan tab to walk inside it and to get floor areas.'}
+          </p>
+        </div>
+
+        <button type="button" className="btn btn-primary btn-block" onClick={onOpenFlooring}>
+          Open flooring takeoff
+          <ArrowRight size={16} />
+        </button>
+        <button type="button" className="btn btn-block" onClick={onOpenPlan}>
+          Edit walls in plan
+        </button>
+        <p className="inspector-note">
+          Furniture and fixtures are built from simple 3D shapes. They show scale and layout; they are not catalog models.
+        </p>
+      </div>
+    </aside>
+  );
+}

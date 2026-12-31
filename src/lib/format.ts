@@ -1,1 +1,98 @@
-aW1wb3J0IHR5cGUgeyBBcmVhVW5pdCwgVW5pdHMgfSBmcm9tICcuLi90eXBlcyc7CgpleHBvcnQgY29uc3QgU1FGVF9QRVJfTTIgPSAxMC43NjM5MTA0MTY3OwpleHBvcnQgY29uc3QgQ01fUEVSX0lOQ0ggPSAyLjU0OwpleHBvcnQgY29uc3QgQ01fUEVSX0ZPT1QgPSAzMC40ODsKCmV4cG9ydCBmdW5jdGlvbiBjbGFtcCh2YWx1ZTogbnVtYmVyLCBtaW46IG51bWJlciwgbWF4OiBudW1iZXIpOiBudW1iZXIgewogIHJldHVybiBNYXRoLm1pbihtYXgsIE1hdGgubWF4KG1pbiwgdmFsdWUpKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHJvdW5kKHZhbHVlOiBudW1iZXIsIGRpZ2l0cyA9IDApOiBudW1iZXIgewogIGNvbnN0IGZhY3RvciA9IDEwICoqIGRpZ2l0czsKICByZXR1cm4gTWF0aC5yb3VuZCh2YWx1ZSAqIGZhY3RvcikgLyBmYWN0b3I7Cn0KCi8qKiBDb252ZXJ0IGEgbGVuZ3RoIGluIGNtIHRvIGZlZXQgYW5kIGluY2hlcy4gKi8KZXhwb3J0IGZ1bmN0aW9uIGNtVG9GdEluKGNtOiBudW1iZXIpOiB7IGZ0OiBudW1iZXI7IGluY2hlczogbnVtYmVyIH0gewogIGNvbnN0IHRvdGFsSW5jaGVzID0gTWF0aC5tYXgoMCwgTWF0aC5yb3VuZChjbSAvIENNX1BFUl9JTkNIKSk7CiAgcmV0dXJuIHsgZnQ6IE1hdGguZmxvb3IodG90YWxJbmNoZXMgLyAxMiksIGluY2hlczogdG90YWxJbmNoZXMgJSAxMiB9Owp9CgpleHBvcnQgZnVuY3Rpb24gZnRJblRvQ20oZnQ6IG51bWJlciwgaW5jaGVzOiBudW1iZXIpOiBudW1iZXIgewogIHJldHVybiAoTWF0aC5tYXgoMCwgZnQpICogMTIgKyBNYXRoLm1heCgwLCBpbmNoZXMpKSAqIENNX1BFUl9JTkNIOwp9CgpleHBvcnQgZnVuY3Rpb24gZm9ybWF0RmVldEluY2hlcyhjbTogbnVtYmVyKTogc3RyaW5nIHsKICBjb25zdCB7IGZ0LCBpbmNoZXMgfSA9IGNtVG9GdEluKGNtKTsKICByZXR1cm4gYCR7ZnR9JyAke2luY2hlc30iYDsKfQoKZXhwb3J0IGZ1bmN0aW9uIGZvcm1hdE1ldHJpYyhjbTogbnVtYmVyKTogc3RyaW5nIHsKICBpZiAoY20gPj0gMTAwKSB7CiAgICBjb25zdCBtID0gY20gLyAxMDA7CiAgICByZXR1cm4gYCR7bS50b0ZpeGVkKG0gPj0gMTAgPyAxIDogMil9IG1gOwogIH0KICByZXR1cm4gYCR7TWF0aC5yb3VuZChjbSl9IGNtYDsKfQoKZXhwb3J0IGZ1bmN0aW9uIGZvcm1hdExlbmd0aChjbTogbnVtYmVyLCB1bml0czogVW5pdHMpOiBzdHJpbmcgewogIHJldHVybiB1bml0cyA9PT0gJ2ltcGVyaWFsJyA/IGZvcm1hdEZlZXRJbmNoZXMoY20pIDogZm9ybWF0TWV0cmljKGNtKTsKfQoKLyoqIENvbXBhY3QgbGVuZ3RoIGZvciB0aGUgcGxhbiwgd2l0aCB0eXBvZ3JhcGhpYyBwcmltZSBtYXJrcy4gKi8KZXhwb3J0IGZ1bmN0aW9uIGZvcm1hdExlbmd0aENvbXBhY3QoY206IG51bWJlciwgdW5pdHM6IFVuaXRzKTogc3RyaW5nIHsKICBpZiAodW5pdHMgPT09ICdpbXBlcmlhbCcpIHsKICAgIGNvbnN0IHsgZnQsIGluY2hlcyB9ID0gY21Ub0Z0SW4oY20pOwogICAgcmV0dXJuIGAke2Z0feKAsiAke2luY2hlc33igLNgOwogIH0KICBpZiAoY20gPj0gMTAwKSByZXR1cm4gYCR7KGNtIC8gMTAwKS50b0ZpeGVkKDIpfSBtYDsKICByZXR1cm4gYCR7TWF0aC5yb3VuZChjbSl9IGNtYDsKfQoKZXhwb3J0IGZ1bmN0aW9uIGZvcm1hdEFyZWEoYXJlYU0yOiBudW1iZXIsIGFyZWFVbml0OiBBcmVhVW5pdCk6IHN0cmluZyB7CiAgaWYgKGFyZWFVbml0ID09PSAnbTInKSB7CiAgICByZXR1cm4gYCR7bmV3IEludGwuTnVtYmVyRm9ybWF0KCdlbi1VUycsIHsKICAgICAgbWluaW11bUZyYWN0aW9uRGlnaXRzOiAxLAogICAgICBtYXhpbXVtRnJhY3Rpb25EaWdpdHM6IDEsCiAgICB9KS5mb3JtYXQoYXJlYU0yKX0gbcKyYDsKICB9CiAgY29uc3Qgc3FmdCA9IGFyZWFNMiAqIFNRRlRfUEVSX00yOwogIHJldHVybiBgJHtuZXcgSW50bC5OdW1iZXJGb3JtYXQoJ2VuLVVTJywgeyBtYXhpbXVtRnJhY3Rpb25EaWdpdHM6IDAgfSkuZm9ybWF0KHNxZnQpfSBzcSBmdGA7Cn0KCmV4cG9ydCBmdW5jdGlvbiBmb3JtYXRTcWZ0KHNxZnQ6IG51bWJlciwgbWF4aW11bUZyYWN0aW9uRGlnaXRzID0gMCk6IHN0cmluZyB7CiAgcmV0dXJuIGAke25ldyBJbnRsLk51bWJlckZvcm1hdCgnZW4tVVMnLCB7CiAgICBtaW5pbXVtRnJhY3Rpb25EaWdpdHM6IDAsCiAgICBtYXhpbXVtRnJhY3Rpb25EaWdpdHMsCiAgfSkuZm9ybWF0KHNxZnQpfSBzcSBmdGA7Cn0KCmV4cG9ydCBmdW5jdGlvbiBmb3JtYXRDdXJyZW5jeSh2YWx1ZTogbnVtYmVyKTogc3RyaW5nIHsKICByZXR1cm4gbmV3IEludGwuTnVtYmVyRm9ybWF0KCdlbi1VUycsIHsKICAgIHN0eWxlOiAnY3VycmVuY3knLAogICAgY3VycmVuY3k6ICdVU0QnLAogICAgbWF4aW11bUZyYWN0aW9uRGlnaXRzOiB2YWx1ZSA+PSAxMDAgPyAwIDogMiwKICB9KS5mb3JtYXQodmFsdWUpOwp9CgpleHBvcnQgZnVuY3Rpb24gZm9ybWF0TnVtYmVyKHZhbHVlOiBudW1iZXIsIGRpZ2l0cyA9IDApOiBzdHJpbmcgewogIHJldHVybiBuZXcgSW50bC5OdW1iZXJGb3JtYXQoJ2VuLVVTJywgewogICAgbWF4aW11bUZyYWN0aW9uRGlnaXRzOiBkaWdpdHMsCiAgICBtaW5pbXVtRnJhY3Rpb25EaWdpdHM6IGRpZ2l0cywKICB9KS5mb3JtYXQodmFsdWUpOwp9CgpleHBvcnQgZnVuY3Rpb24gZm9ybWF0RGF0ZVN0YW1wKCk6IHN0cmluZyB7CiAgY29uc3Qgbm93ID0gbmV3IERhdGUoKTsKICBjb25zdCB5ID0gbm93LmdldEZ1bGxZZWFyKCk7CiAgY29uc3QgbSA9IFN0cmluZyhub3cuZ2V0TW9udGgoKSArIDEpLnBhZFN0YXJ0KDIsICcwJyk7CiAgY29uc3QgZCA9IFN0cmluZyhub3cuZ2V0RGF0ZSgpKS5wYWRTdGFydCgyLCAnMCcpOwogIHJldHVybiBgJHt5fS0ke219LSR7ZH1gOwp9CgpleHBvcnQgZnVuY3Rpb24gY29tcGFzc0xhYmVsKGRlZ3JlZXM6IG51bWJlcik6IHN0cmluZyB7CiAgY29uc3QgbmFtZXMgPSBbJ05vcnRoJywgJ05vcnRoLUVhc3QnLCAnRWFzdCcsICdTb3V0aC1FYXN0JywgJ1NvdXRoJywgJ1NvdXRoLVdlc3QnLCAnV2VzdCcsICdOb3J0aC1XZXN0J107CiAgY29uc3QgaW5kZXggPSBNYXRoLnJvdW5kKCgoZGVncmVlcyAlIDM2MCkgKyAzNjApICUgMzYwIC8gNDUpICUgODsKICByZXR1cm4gbmFtZXNbaW5kZXhdOwp9Cg==
+import type { AreaUnit, Units } from '../types';
+
+export const SQFT_PER_M2 = 10.7639104167;
+export const CM_PER_INCH = 2.54;
+export const CM_PER_FOOT = 30.48;
+
+export function clamp(value: number, min: number, max: number): number {
+  return Math.min(max, Math.max(min, value));
+}
+
+export function round(value: number, digits = 0): number {
+  const factor = 10 ** digits;
+  return Math.round(value * factor) / factor;
+}
+
+/** Convert a length in cm to feet and inches. */
+export function cmToFtIn(cm: number): { ft: number; inches: number } {
+  const totalInches = Math.max(0, Math.round(cm / CM_PER_INCH));
+  return { ft: Math.floor(totalInches / 12), inches: totalInches % 12 };
+}
+
+export function ftInToCm(ft: number, inches: number): number {
+  return (Math.max(0, ft) * 12 + Math.max(0, inches)) * CM_PER_INCH;
+}
+
+export function formatFeetInches(cm: number): string {
+  const { ft, inches } = cmToFtIn(cm);
+  return `${ft}' ${inches}"`;
+}
+
+export function formatMetric(cm: number): string {
+  if (cm >= 100) {
+    const m = cm / 100;
+    return `${m.toFixed(m >= 10 ? 1 : 2)} m`;
+  }
+  return `${Math.round(cm)} cm`;
+}
+
+export function formatLength(cm: number, units: Units): string {
+  return units === 'imperial' ? formatFeetInches(cm) : formatMetric(cm);
+}
+
+/** Compact length for the plan, with typographic prime marks. */
+export function formatLengthCompact(cm: number, units: Units): string {
+  if (units === 'imperial') {
+    const { ft, inches } = cmToFtIn(cm);
+    return `${ft}′ ${inches}″`;
+  }
+  if (cm >= 100) return `${(cm / 100).toFixed(2)} m`;
+  return `${Math.round(cm)} cm`;
+}
+
+export function formatArea(areaM2: number, areaUnit: AreaUnit): string {
+  if (areaUnit === 'm2') {
+    return `${new Intl.NumberFormat('en-US', {
+      minimumFractionDigits: 1,
+      maximumFractionDigits: 1,
+    }).format(areaM2)} m²`;
+  }
+  const sqft = areaM2 * SQFT_PER_M2;
+  return `${new Intl.NumberFormat('en-US', { maximumFractionDigits: 0 }).format(sqft)} sq ft`;
+}
+
+export function formatSqft(sqft: number, maximumFractionDigits = 0): string {
+  return `${new Intl.NumberFormat('en-US', {
+    minimumFractionDigits: 0,
+    maximumFractionDigits,
+  }).format(sqft)} sq ft`;
+}
+
+export function formatCurrency(value: number): string {
+  return new Intl.NumberFormat('en-US', {
+    style: 'currency',
+    currency: 'USD',
+    maximumFractionDigits: value >= 100 ? 0 : 2,
+  }).format(value);
+}
+
+export function formatNumber(value: number, digits = 0): string {
+  return new Intl.NumberFormat('en-US', {
+    maximumFractionDigits: digits,
+    minimumFractionDigits: digits,
+  }).format(value);
+}
+
+export function formatDateStamp(): string {
+  const now = new Date();
+  const y = now.getFullYear();
+  const m = String(now.getMonth() + 1).padStart(2, '0');
+  const d = String(now.getDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
+}
+
+export function compassLabel(degrees: number): string {
+  const names = ['North', 'North-East', 'East', 'South-East', 'South', 'South-West', 'West', 'North-West'];
+  const index = Math.round(((degrees % 360) + 360) % 360 / 45) % 8;
+  return names[index];
+}

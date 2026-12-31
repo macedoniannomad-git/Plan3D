@@ -1,1 +1,12 @@
-aW1wb3J0IHsgU3RyaWN0TW9kZSB9IGZyb20gJ3JlYWN0JzsKaW1wb3J0IHsgY3JlYXRlUm9vdCB9IGZyb20gJ3JlYWN0LWRvbS9jbGllbnQnOwppbXBvcnQgJ0Bmb250c291cmNlLXZhcmlhYmxlL21hbnJvcGUnOwppbXBvcnQgJ0Bmb250c291cmNlLXZhcmlhYmxlL2ZyYXVuY2VzJzsKaW1wb3J0ICcuL2luZGV4LmNzcyc7CmltcG9ydCBBcHAgZnJvbSAnLi9BcHAnOwoKY3JlYXRlUm9vdChkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgncm9vdCcpISkucmVuZGVyKAogIDxTdHJpY3RNb2RlPgogICAgPEFwcCAvPgogIDwvU3RyaWN0TW9kZT4sCik7Cg==
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import '@fontsource-variable/manrope';
+import '@fontsource-variable/fraunces';
+import './index.css';
+import App from './App';
+
+createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+);

@@ -1,1 +1,311 @@
-aW1wb3J0IHR5cGUgeyBQb2ludCwgUm9vbSwgV2FsbCB9IGZyb20gJy4uL3R5cGVzJzsKaW1wb3J0IHsgREVGQVVMVF9GTE9PUklOR19JRCB9IGZyb20gJy4uL2RhdGEvcHJvZHVjdHMnOwppbXBvcnQgeyBkaXN0IH0gZnJvbSAnLi9nZW9tZXRyeSc7CgpleHBvcnQgaW50ZXJmYWNlIFJhd1Jvb20gewogIHBvbHlnb246IFBvaW50W107CiAgYXJlYU0yOiBudW1iZXI7CiAgY2VudHJvaWQ6IFBvaW50Owp9CgpmdW5jdGlvbiBncmlkS2V5KHg6IG51bWJlciwgeTogbnVtYmVyKTogc3RyaW5nIHsKICByZXR1cm4gYCR7eH0sJHt5fWA7Cn0KCmZ1bmN0aW9uIHNpbXBsaWZ5TG9vcChsb29wOiBQb2ludFtdKTogUG9pbnRbXSB7CiAgY29uc3QgbiA9IGxvb3AubGVuZ3RoOwogIGlmIChuIDwgMykgcmV0dXJuIGxvb3A7CiAgY29uc3Qgb3V0OiBQb2ludFtdID0gW107CiAgZm9yIChsZXQgaSA9IDA7IGkgPCBuOyBpICs9IDEpIHsKICAgIGNvbnN0IHByZXYgPSBsb29wWyhpIC0gMSArIG4pICUgbl07CiAgICBjb25zdCBjdXIgPSBsb29wW2ldOwogICAgY29uc3QgbmV4dCA9IGxvb3BbKGkgKyAxKSAlIG5dOwogICAgY29uc3QgY3Jvc3MgPSAoY3VyLnggLSBwcmV2LngpICogKG5leHQueSAtIGN1ci55KSAtIChjdXIueSAtIHByZXYueSkgKiAobmV4dC54IC0gY3VyLngpOwogICAgaWYgKE1hdGguYWJzKGNyb3NzKSA+IDFlLTkpIG91dC5wdXNoKGN1cik7CiAgfQogIHJldHVybiBvdXQ7Cn0KCmZ1bmN0aW9uIGxvb3BBcmVhKGxvb3A6IFBvaW50W10pOiBudW1iZXIgewogIGxldCBhcmVhID0gMDsKICBmb3IgKGxldCBpID0gMDsgaSA8IGxvb3AubGVuZ3RoOyBpICs9IDEpIHsKICAgIGNvbnN0IGEgPSBsb29wW2ldOwogICAgY29uc3QgYiA9IGxvb3BbKGkgKyAxKSAlIGxvb3AubGVuZ3RoXTsKICAgIGFyZWEgKz0gYS54ICogYi55IC0gYi54ICogYS55OwogIH0KICByZXR1cm4gTWF0aC5hYnMoYXJlYSkgLyAyOwp9CgovKioKICogRmluZHMgZW5jbG9zZWQgcm9vbXMgYnkgcmFzdGVyaXNpbmcgdGhlIHdhbGxzIG9uIGEgc21hbGwgZ3JpZCBhbmQgZmxvb2QtZmlsbGluZy4KICogRG9vcnMgYW5kIHdpbmRvd3MgY291bnQgYXMgcGFydCBvZiB0aGUgd2FsbCwgc28gZWFjaCByb29tIHN0YXlzIG1lYXN1cmFibGUuCiAqIEZlbmNlcyBhcmUgaWdub3JlZC4KICovCmV4cG9ydCBmdW5jdGlvbiBkZXRlY3RSYXdSb29tcyh3YWxsczogV2FsbFtdKTogUmF3Um9vbVtdIHsKICBjb25zdCByZWFsV2FsbHMgPSB3YWxscy5maWx0ZXIoKHcpID0+IHcua2luZCA9PT0gJ3dhbGwnKTsKICBpZiAocmVhbFdhbGxzLmxlbmd0aCA8IDMpIHJldHVybiBbXTsKCiAgbGV0IG1pblggPSBJbmZpbml0eTsKICBsZXQgbWluWSA9IEluZmluaXR5OwogIGxldCBtYXhYID0gLUluZmluaXR5OwogIGxldCBtYXhZID0gLUluZmluaXR5OwogIGZvciAoY29uc3QgdyBvZiByZWFsV2FsbHMpIHsKICAgIG1pblggPSBNYXRoLm1pbihtaW5YLCB3LngxLCB3LngyKTsKICAgIG1pblkgPSBNYXRoLm1pbihtaW5ZLCB3LnkxLCB3LnkyKTsKICAgIG1heFggPSBNYXRoLm1heChtYXhYLCB3LngxLCB3LngyKTsKICAgIG1heFkgPSBNYXRoLm1heChtYXhZLCB3LnkxLCB3LnkyKTsKICB9CgogIGNvbnN0IHBhZCA9IDQ1OwogIGNvbnN0IHNwYW5YID0gbWF4WCAtIG1pblggKyBwYWQgKiAyOwogIGNvbnN0IHNwYW5ZID0gbWF4WSAtIG1pblkgKyBwYWQgKiAyOwogIGxldCBjZWxsID0gNTsKICBpZiAoTWF0aC5tYXgoc3BhblgsIHNwYW5ZKSAvIGNlbGwgPiA0MjApIGNlbGwgPSA4OwogIGlmIChNYXRoLm1heChzcGFuWCwgc3BhblkpIC8gY2VsbCA+IDUyMCkgY2VsbCA9IDEwOwogIGlmIChNYXRoLm1heChzcGFuWCwgc3BhblkpIC8gY2VsbCA+IDUyMCkgcmV0dXJuIFtdOwoKICBjb25zdCBveCA9IG1pblggLSBwYWQ7CiAgY29uc3Qgb3kgPSBtaW5ZIC0gcGFkOwogIGNvbnN0IG54ID0gTWF0aC5jZWlsKHNwYW5YIC8gY2VsbCk7CiAgY29uc3QgbnkgPSBNYXRoLmNlaWwoc3BhblkgLyBjZWxsKTsKICBjb25zdCB0b3RhbCA9IG54ICogbnk7CiAgaWYgKHRvdGFsID4gNDIwMDAwKSByZXR1cm4gW107CgogIC8vIDAgPSBmcmVlLCAxID0gd2FsbCwgMiA9IG91dHNpZGUsIDMrID0gcm9vbSBjb21wb25lbnQKICBjb25zdCBncmlkID0gbmV3IFVpbnQ4QXJyYXkodG90YWwpOwogIGNvbnN0IGF0ID0gKHg6IG51bWJlciwgeTogbnVtYmVyKTogbnVtYmVyID0+ICh4IDwgMCB8fCB5IDwgMCB8fCB4ID49IG54IHx8IHkgPj0gbnkgPyAtMSA6IGdyaWRbeSAqIG54ICsgeF0pOwoKICBmb3IgKGNvbnN0IHcgb2YgcmVhbFdhbGxzKSB7CiAgICBjb25zdCByYWRpdXMgPSBNYXRoLm1heCh3LnRoaWNrbmVzcyAvIDIgKyAwLjUsIDMpOwogICAgY29uc3QgZ3gwID0gTWF0aC5tYXgoMCwgTWF0aC5mbG9vcigoTWF0aC5taW4ody54MSwgdy54MikgLSByYWRpdXMgLSBveCkgLyBjZWxsKSk7CiAgICBjb25zdCBneDEgPSBNYXRoLm1pbihueCAtIDEsIE1hdGguZmxvb3IoKE1hdGgubWF4KHcueDEsIHcueDIpICsgcmFkaXVzIC0gb3gpIC8gY2VsbCkpOwogICAgY29uc3QgZ3kwID0gTWF0aC5tYXgoMCwgTWF0aC5mbG9vcigoTWF0aC5taW4ody55MSwgdy55MikgLSByYWRpdXMgLSBveSkgLyBjZWxsKSk7CiAgICBjb25zdCBneTEgPSBNYXRoLm1pbihueSAtIDEsIE1hdGguZmxvb3IoKE1hdGgubWF4KHcueTEsIHcueTIpICsgcmFkaXVzIC0gb3kpIC8gY2VsbCkpOwogICAgY29uc3QgZHggPSB3LngyIC0gdy54MTsKICAgIGNvbnN0IGR5ID0gdy55MiAtIHcueTE7CiAgICBjb25zdCBsZW4yID0gZHggKiBkeCArIGR5ICogZHkgfHwgMTsKICAgIGZvciAobGV0IGd5ID0gZ3kwOyBneSA8PSBneTE7IGd5ICs9IDEpIHsKICAgICAgY29uc3QgcHkgPSBveSArIChneSArIDAuNSkgKiBjZWxsOwogICAgICBmb3IgKGxldCBneCA9IGd4MDsgZ3ggPD0gZ3gxOyBneCArPSAxKSB7CiAgICAgICAgY29uc3QgcHggPSBveCArIChneCArIDAuNSkgKiBjZWxsOwogICAgICAgIGxldCB0ID0gKChweCAtIHcueDEpICogZHggKyAocHkgLSB3LnkxKSAqIGR5KSAvIGxlbjI7CiAgICAgICAgdCA9IE1hdGgubWF4KDAsIE1hdGgubWluKDEsIHQpKTsKICAgICAgICBjb25zdCBxeCA9IHcueDEgKyB0ICogZHg7CiAgICAgICAgY29uc3QgcXkgPSB3LnkxICsgdCAqIGR5OwogICAgICAgIGlmIChNYXRoLmh5cG90KHB4IC0gcXgsIHB5IC0gcXkpIDw9IHJhZGl1cykgewogICAgICAgICAgZ3JpZFtneSAqIG54ICsgZ3hdID0gMTsKICAgICAgICB9CiAgICAgIH0KICAgIH0KICB9CgogIGNvbnN0IHF1ZXVlID0gbmV3IEludDMyQXJyYXkodG90YWwpOwogIGxldCBoZWFkID0gMDsKICBsZXQgdGFpbCA9IDA7CiAgY29uc3QgcHVzaE91dHNpZGUgPSAoaW5kZXg6IG51bWJlcikgPT4gewogICAgaWYgKGdyaWRbaW5kZXhdICE9PSAxICYmIGdyaWRbaW5kZXhdICE9PSAyKSB7CiAgICAgIGdyaWRbaW5kZXhdID0gMjsKICAgICAgcXVldWVbdGFpbCsrXSA9IGluZGV4OwogICAgfQogIH07CiAgZm9yIChsZXQgeCA9IDA7IHggPCBueDsgeCArPSAxKSB7CiAgICBwdXNoT3V0c2lkZSh4KTsKICAgIHB1c2hPdXRzaWRlKChueSAtIDEpICogbnggKyB4KTsKICB9CiAgZm9yIChsZXQgeSA9IDA7IHkgPCBueTsgeSArPSAxKSB7CiAgICBwdXNoT3V0c2lkZSh5ICogbngpOwogICAgcHVzaE91dHNpZGUoeSAqIG54ICsgbnggLSAxKTsKICB9CiAgd2hpbGUgKGhlYWQgPCB0YWlsKSB7CiAgICBjb25zdCBpbmRleCA9IHF1ZXVlW2hlYWQrK107CiAgICBjb25zdCB4ID0gaW5kZXggJSBueDsKICAgIGNvbnN0IHkgPSAoaW5kZXggLSB4KSAvIG54OwogICAgaWYgKHggPiAwKSBwdXNoT3V0c2lkZShpbmRleCAtIDEpOwogICAgaWYgKHggPCBueCAtIDEpIHB1c2hPdXRzaWRlKGluZGV4ICsgMSk7CiAgICBpZiAoeSA+IDApIHB1c2hPdXRzaWRlKGluZGV4IC0gbngpOwogICAgaWYgKHkgPCBueSAtIDEpIHB1c2hPdXRzaWRlKGluZGV4ICsgbngpOwogIH0KICB2b2lkIGF0OwoKICBjb25zdCByYXdSb29tczogUmF3Um9vbVtdID0gW107CiAgY29uc3QgY2VsbEFyZWFNMiA9IChjZWxsICogY2VsbCkgLyAxMDAwMDsKICBsZXQgY2lkID0gMzsKCiAgZm9yIChsZXQgc3kgPSAxOyBzeSA8IG55IC0gMTsgc3kgKz0gMSkgewogICAgZm9yIChsZXQgc3ggPSAxOyBzeCA8IG54IC0gMTsgc3ggKz0gMSkgewogICAgICBjb25zdCBzdGFydEluZGV4ID0gc3kgKiBueCArIHN4OwogICAgICBpZiAoZ3JpZFtzdGFydEluZGV4XSAhPT0gMCkgY29udGludWU7CiAgICAgIGNvbnN0IGN1cnJlbnRJZCA9IGNpZDsKICAgICAgY2lkICs9IDE7CiAgICAgIGhlYWQgPSAwOwogICAgICB0YWlsID0gMDsKICAgICAgZ3JpZFtzdGFydEluZGV4XSA9IGN1cnJlbnRJZDsKICAgICAgcXVldWVbdGFpbCsrXSA9IHN0YXJ0SW5kZXg7CiAgICAgIGNvbnN0IGNlbGxzOiBudW1iZXJbXSA9IFtdOwogICAgICB3aGlsZSAoaGVhZCA8IHRhaWwpIHsKICAgICAgICBjb25zdCBpbmRleCA9IHF1ZXVlW2hlYWQrK107CiAgICAgICAgY2VsbHMucHVzaChpbmRleCk7CiAgICAgICAgY29uc3QgeCA9IGluZGV4ICUgbng7CiAgICAgICAgY29uc3QgeSA9IChpbmRleCAtIHgpIC8gbng7CiAgICAgICAgY29uc3QgdHJ5Q2VsbCA9IChueDI6IG51bWJlciwgbnkyOiBudW1iZXIpID0+IHsKICAgICAgICAgIGlmIChueDIgPCAwIHx8IG55MiA8IDAgfHwgbngyID49IG54IHx8IG55MiA+PSBueSkgcmV0dXJuOwogICAgICAgICAgY29uc3QgbmkgPSBueTIgKiBueCArIG54MjsKICAgICAgICAgIGlmIChncmlkW25pXSA9PT0gMCkgewogICAgICAgICAgICBncmlkW25pXSA9IGN1cnJlbnRJZDsKICAgICAgICAgICAgcXVldWVbdGFpbCsrXSA9IG5pOwogICAgICAgICAgfQogICAgICAgIH07CiAgICAgICAgdHJ5Q2VsbCh4IC0gMSwgeSk7CiAgICAgICAgdHJ5Q2VsbCh4ICsgMSwgeSk7CiAgICAgICAgdHJ5Q2VsbCh4LCB5IC0gMSk7CiAgICAgICAgdHJ5Q2VsbCh4LCB5ICsgMSk7CiAgICAgIH0KCiAgICAgIGNvbnN0IGFyZWFNMiA9IGNlbGxzLmxlbmd0aCAqIGNlbGxBcmVhTTI7CiAgICAgIGlmIChhcmVhTTIgPCAwLjkpIGNvbnRpbnVlOwoKICAgICAgLy8gQm91bmRhcnkgZWRnZXMsIHdpbmRpbmcgY2xvY2t3aXNlIGFyb3VuZCBlYWNoIHJvb20gaW4gc2NyZWVuIGNvb3JkaW5hdGVzLgogICAgICBjb25zdCBlZGdlcyA9IG5ldyBNYXA8c3RyaW5nLCBQb2ludFtdPigpOwogICAgICBjb25zdCBhZGRFZGdlID0gKGE6IFBvaW50LCBiOiBQb2ludCkgPT4gewogICAgICAgIGNvbnN0IGtleSA9IGdyaWRLZXkoYS54LCBhLnkpOwogICAgICAgIGNvbnN0IGxpc3QgPSBlZGdlcy5nZXQoa2V5KTsKICAgICAgICBpZiAobGlzdCkgbGlzdC5wdXNoKGIpOwogICAgICAgIGVsc2UgZWRnZXMuc2V0KGtleSwgW2JdKTsKICAgICAgfTsKICAgICAgZm9yIChjb25zdCBpbmRleCBvZiBjZWxscykgewogICAgICAgIGNvbnN0IHggPSBpbmRleCAlIG54OwogICAgICAgIGNvbnN0IHkgPSAoaW5kZXggLSB4KSAvIG54OwogICAgICAgIGlmIChhdCh4LCB5IC0gMSkgIT09IGN1cnJlbnRJZCkgYWRkRWRnZSh7IHgsIHkgfSwgeyB4OiB4ICsgMSwgeSB9KTsKICAgICAgICBpZiAoYXQoeCArIDEsIHkpICE9PSBjdXJyZW50SWQpIGFkZEVkZ2UoeyB4OiB4ICsgMSwgeSB9LCB7IHg6IHggKyAxLCB5OiB5ICsgMSB9KTsKICAgICAgICBpZiAoYXQoeCwgeSArIDEpICE9PSBjdXJyZW50SWQpIGFkZEVkZ2UoeyB4OiB4ICsgMSwgeTogeSArIDEgfSwgeyB4LCB5OiB5ICsgMSB9KTsKICAgICAgICBpZiAoYXQoeCAtIDEsIHkpICE9PSBjdXJyZW50SWQpIGFkZEVkZ2UoeyB4LCB5OiB5ICsgMSB9LCB7IHgsIHkgfSk7CiAgICAgIH0KICAgICAgY29uc3QgdXNlZCA9IG5ldyBTZXQ8c3RyaW5nPigpOwogICAgICBsZXQgYmVzdExvb3A6IFBvaW50W10gPSBbXTsKICAgICAgbGV0IGJlc3RBcmVhID0gMDsKICAgICAgZm9yIChjb25zdCBbc3RhcnRLZXksIG91dHNdIG9mIGVkZ2VzKSB7CiAgICAgICAgZm9yIChjb25zdCBmaXJzdCBvZiBvdXRzKSB7CiAgICAgICAgICBjb25zdCBmaXJzdEtleSA9IGAke3N0YXJ0S2V5fT4ke2dyaWRLZXkoZmlyc3QueCwgZmlyc3QueSl9YDsKICAgICAgICAgIGlmICh1c2VkLmhhcyhmaXJzdEtleSkpIGNvbnRpbnVlOwogICAgICAgICAgY29uc3QgW3N4U3RyLCBzeVN0cl0gPSBzdGFydEtleS5zcGxpdCgnLCcpOwogICAgICAgICAgY29uc3Qgc3RhcnQ6IFBvaW50ID0geyB4OiBOdW1iZXIoc3hTdHIpLCB5OiBOdW1iZXIoc3lTdHIpIH07CiAgICAgICAgICBjb25zdCBsb29wOiBQb2ludFtdID0gW3N0YXJ0XTsKICAgICAgICAgIGxldCBwcmV2S2V5ID0gc3RhcnRLZXk7CiAgICAgICAgICBsZXQgY3VycmVudCA9IGZpcnN0OwogICAgICAgICAgdXNlZC5hZGQoZmlyc3RLZXkpOwogICAgICAgICAgbGV0IGd1YXJkID0gMDsKICAgICAgICAgIHdoaWxlICghKGN1cnJlbnQueCA9PT0gc3RhcnQueCAmJiBjdXJyZW50LnkgPT09IHN0YXJ0LnkpICYmIGd1YXJkIDwgdG90YWwgKyAxMCkgewogICAgICAgICAgICBndWFyZCArPSAxOwogICAgICAgICAgICBsb29wLnB1c2goY3VycmVudCk7CiAgICAgICAgICAgIGNvbnN0IGN1cnJlbnRLZXkgPSBncmlkS2V5KGN1cnJlbnQueCwgY3VycmVudC55KTsKICAgICAgICAgICAgY29uc3QgbmV4dExpc3QgPSBlZGdlcy5nZXQoY3VycmVudEtleSk7CiAgICAgICAgICAgIGlmICghbmV4dExpc3QpIGJyZWFrOwogICAgICAgICAgICBsZXQgbmV4dDogUG9pbnQgfCB1bmRlZmluZWQ7CiAgICAgICAgICAgIGZvciAoY29uc3QgY2FuZGlkYXRlIG9mIG5leHRMaXN0KSB7CiAgICAgICAgICAgICAgY29uc3Qga2V5ID0gYCR7Y3VycmVudEtleX0+JHtncmlkS2V5KGNhbmRpZGF0ZS54LCBjYW5kaWRhdGUueSl9YDsKICAgICAgICAgICAgICBpZiAoIXVzZWQuaGFzKGtleSkpIHsKICAgICAgICAgICAgICAgIHVzZWQuYWRkKGtleSk7CiAgICAgICAgICAgICAgICBuZXh0ID0gY2FuZGlkYXRlOwogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmICghbmV4dCkgYnJlYWs7CiAgICAgICAgICAgIHByZXZLZXkgPSBjdXJyZW50S2V5OwogICAgICAgICAgICBjdXJyZW50ID0gbmV4dDsKICAgICAgICAgIH0KICAgICAgICAgIHZvaWQgcHJldktleTsKICAgICAgICAgIGlmIChsb29wLmxlbmd0aCA+PSAzKSB7CiAgICAgICAgICAgIGNvbnN0IGEgPSBsb29wQXJlYShsb29wKTsKICAgICAgICAgICAgaWYgKGEgPiBiZXN0QXJlYSkgewogICAgICAgICAgICAgIGJlc3RBcmVhID0gYTsKICAgICAgICAgICAgICBiZXN0TG9vcCA9IGxvb3A7CiAgICAgICAgICAgIH0KICAgICAgICAgIH0KICAgICAgICB9CiAgICAgIH0KICAgICAgaWYgKGJlc3RMb29wLmxlbmd0aCA8IDMpIGNvbnRpbnVlOwogICAgICBjb25zdCBzaW1wbGlmaWVkID0gc2ltcGxpZnlMb29wKGJlc3RMb29wKTsKICAgICAgaWYgKHNpbXBsaWZpZWQubGVuZ3RoIDwgMykgY29udGludWU7CgogICAgICBjb25zdCBwb2x5Z29uID0gc2ltcGxpZmllZC5tYXAoKHApID0+ICh7CiAgICAgICAgeDogb3ggKyBwLnggKiBjZWxsLAogICAgICAgIHk6IG95ICsgcC55ICogY2VsbCwKICAgICAgfSkpOwogICAgICBsZXQgc3VtWCA9IDA7CiAgICAgIGxldCBzdW1ZID0gMDsKICAgICAgZm9yIChjb25zdCBpbmRleCBvZiBjZWxscykgewogICAgICAgIGNvbnN0IHggPSBpbmRleCAlIG54OwogICAgICAgIGNvbnN0IHkgPSAoaW5kZXggLSB4KSAvIG54OwogICAgICAgIHN1bVggKz0gb3ggKyAoeCArIDAuNSkgKiBjZWxsOwogICAgICAgIHN1bVkgKz0gb3kgKyAoeSArIDAuNSkgKiBjZWxsOwogICAgICB9CiAgICAgIHJhd1Jvb21zLnB1c2goewogICAgICAgIHBvbHlnb24sCiAgICAgICAgYXJlYU0yLAogICAgICAgIGNlbnRyb2lkOiB7IHg6IHN1bVggLyBjZWxscy5sZW5ndGgsIHk6IHN1bVkgLyBjZWxscy5sZW5ndGggfSwKICAgICAgfSk7CiAgICB9CiAgfQoKICByYXdSb29tcy5zb3J0KChhLCBiKSA9PiBiLmFyZWFNMiAtIGEuYXJlYU0yKTsKICByZXR1cm4gcmF3Um9vbXM7Cn0KCmxldCByb29tU2VxdWVuY2UgPSAwOwoKZnVuY3Rpb24gbmV4dFJvb21JZCgpOiBzdHJpbmcgewogIHJvb21TZXF1ZW5jZSArPSAxOwogIHJldHVybiBgcm9vbS0ke0RhdGUubm93KCkudG9TdHJpbmcoMzYpfS0ke3Jvb21TZXF1ZW5jZS50b1N0cmluZygzNil9YDsKfQoKLyoqCiAqIEtlZXBzIHJvb20gbmFtZXMgYW5kIGZsb29yIGNob2ljZXMgd2hlbiB3YWxscyBtb3ZlLiBBIHJvb20gaXMgbWF0Y2hlZCB0byB0aGUKICogbmVhcmVzdCByb29tIGZyb20gdGhlIHByZXZpb3VzIGxheW91dC4KICovCmV4cG9ydCBmdW5jdGlvbiByZWNvbmNpbGVSb29tcyhwcmV2Um9vbXM6IFJvb21bXSwgcmF3Um9vbXM6IFJhd1Jvb21bXSk6IFJvb21bXSB7CiAgY29uc3QgdW51c2VkID0gbmV3IFNldChwcmV2Um9vbXMubWFwKChyKSA9PiByLmlkKSk7CiAgY29uc3QgcHJldkJ5SWQgPSBuZXcgTWFwKHByZXZSb29tcy5tYXAoKHIpID0+IFtyLmlkLCByXSkpOwoKICBsZXQgaGlnaGVzdE51bWJlciA9IHByZXZSb29tcy5sZW5ndGg7CiAgZm9yIChjb25zdCByb29tIG9mIHByZXZSb29tcykgewogICAgY29uc3QgbWF0Y2ggPSAvXlJvb20gKFxkKykkLy5leGVjKHJvb20ubmFtZSk7CiAgICBpZiAobWF0Y2gpIGhpZ2hlc3ROdW1iZXIgPSBNYXRoLm1heChoaWdoZXN0TnVtYmVyLCBOdW1iZXIobWF0Y2hbMV0pKTsKICB9CiAgbGV0IG5leHROdW1iZXIgPSBoaWdoZXN0TnVtYmVyICsgMTsKCiAgcmV0dXJuIHJhd1Jvb21zLm1hcCgocmF3KSA9PiB7CiAgICBsZXQgYmVzdDogUm9vbSB8IG51bGwgPSBudWxsOwogICAgbGV0IGJlc3REaXN0YW5jZSA9IEluZmluaXR5OwogICAgZm9yIChjb25zdCBpZCBvZiB1bnVzZWQpIHsKICAgICAgY29uc3QgY2FuZGlkYXRlID0gcHJldkJ5SWQuZ2V0KGlkKTsKICAgICAgaWYgKCFjYW5kaWRhdGUpIGNvbnRpbnVlOwogICAgICBjb25zdCBkaXN0YW5jZSA9IGRpc3QoY2FuZGlkYXRlLmNlbnRyb2lkLCByYXcuY2VudHJvaWQpOwogICAgICBjb25zdCBsaW1pdCA9IE1hdGgubWF4KDE0MCwgTWF0aC5zcXJ0KHJhdy5hcmVhTTIpICogMzIpOwogICAgICBpZiAoZGlzdGFuY2UgPCBiZXN0RGlzdGFuY2UgJiYgZGlzdGFuY2UgPD0gbGltaXQpIHsKICAgICAgICBiZXN0RGlzdGFuY2UgPSBkaXN0YW5jZTsKICAgICAgICBiZXN0ID0gY2FuZGlkYXRlOwogICAgICB9CiAgICB9CiAgICBpZiAoYmVzdCkgewogICAgICB1bnVzZWQuZGVsZXRlKGJlc3QuaWQpOwogICAgICByZXR1cm4gewogICAgICAgIC4uLnJhdywKICAgICAgICBpZDogYmVzdC5pZCwKICAgICAgICBuYW1lOiBiZXN0Lm5hbWUsCiAgICAgICAgZmxvb3JpbmdJZDogYmVzdC5mbG9vcmluZ0lkLAogICAgICB9OwogICAgfQogICAgY29uc3QgbmFtZSA9IGBSb29tICR7bmV4dE51bWJlcn1gOwogICAgbmV4dE51bWJlciArPSAxOwogICAgcmV0dXJuIHsKICAgICAgLi4ucmF3LAogICAgICBpZDogbmV4dFJvb21JZCgpLAogICAgICBuYW1lLAogICAgICBmbG9vcmluZ0lkOiBERUZBVUxUX0ZMT09SSU5HX0lELAogICAgfTsKICB9KTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHRvdGFsUm9vbUFyZWFNMihyb29tczogUm9vbVtdKTogbnVtYmVyIHsKICByZXR1cm4gcm9vbXMucmVkdWNlKChzdW0sIHJvb20pID0+IHN1bSArIHJvb20uYXJlYU0yLCAwKTsKfQo=
+import type { Point, Room, Wall } from '../types';
+import { DEFAULT_FLOORING_ID } from '../data/products';
+import { dist } from './geometry';
+
+export interface RawRoom {
+  polygon: Point[];
+  areaM2: number;
+  centroid: Point;
+}
+
+function gridKey(x: number, y: number): string {
+  return `${x},${y}`;
+}
+
+function simplifyLoop(loop: Point[]): Point[] {
+  const n = loop.length;
+  if (n < 3) return loop;
+  const out: Point[] = [];
+  for (let i = 0; i < n; i += 1) {
+    const prev = loop[(i - 1 + n) % n];
+    const cur = loop[i];
+    const next = loop[(i + 1) % n];
+    const cross = (cur.x - prev.x) * (next.y - cur.y) - (cur.y - prev.y) * (next.x - cur.x);
+    if (Math.abs(cross) > 1e-9) out.push(cur);
+  }
+  return out;
+}
+
+function loopArea(loop: Point[]): number {
+  let area = 0;
+  for (let i = 0; i < loop.length; i += 1) {
+    const a = loop[i];
+    const b = loop[(i + 1) % loop.length];
+    area += a.x * b.y - b.x * a.y;
+  }
+  return Math.abs(area) / 2;
+}
+
+/**
+ * Finds enclosed rooms by rasterising the walls on a small grid and flood-filling.
+ * Doors and windows count as part of the wall, so each room stays measurable.
+ * Fences are ignored.
+ */
+export function detectRawRooms(walls: Wall[]): RawRoom[] {
+  const realWalls = walls.filter((w) => w.kind === 'wall');
+  if (realWalls.length < 3) return [];
+
+  let minX = Infinity;
+  let minY = Infinity;
+  let maxX = -Infinity;
+  let maxY = -Infinity;
+  for (const w of realWalls) {
+    minX = Math.min(minX, w.x1, w.x2);
+    minY = Math.min(minY, w.y1, w.y2);
+    maxX = Math.max(maxX, w.x1, w.x2);
+    maxY = Math.max(maxY, w.y1, w.y2);
+  }
+
+  const pad = 45;
+  const spanX = maxX - minX + pad * 2;
+  const spanY = maxY - minY + pad * 2;
+  let cell = 5;
+  if (Math.max(spanX, spanY) / cell > 420) cell = 8;
+  if (Math.max(spanX, spanY) / cell > 520) cell = 10;
+  if (Math.max(spanX, spanY) / cell > 520) return [];
+
+  const ox = minX - pad;
+  const oy = minY - pad;
+  const nx = Math.ceil(spanX / cell);
+  const ny = Math.ceil(spanY / cell);
+  const total = nx * ny;
+  if (total > 420000) return [];
+
+  // 0 = free, 1 = wall, 2 = outside, 3+ = room component
+  const grid = new Uint8Array(total);
+  const at = (x: number, y: number): number => (x < 0 || y < 0 || x >= nx || y >= ny ? -1 : grid[y * nx + x]);
+
+  for (const w of realWalls) {
+    const radius = Math.max(w.thickness / 2 + 0.5, 3);
+    const gx0 = Math.max(0, Math.floor((Math.min(w.x1, w.x2) - radius - ox) / cell));
+    const gx1 = Math.min(nx - 1, Math.floor((Math.max(w.x1, w.x2) + radius - ox) / cell));
+    const gy0 = Math.max(0, Math.floor((Math.min(w.y1, w.y2) - radius - oy) / cell));
+    const gy1 = Math.min(ny - 1, Math.floor((Math.max(w.y1, w.y2) + radius - oy) / cell));
+    const dx = w.x2 - w.x1;
+    const dy = w.y2 - w.y1;
+    const len2 = dx * dx + dy * dy || 1;
+    for (let gy = gy0; gy <= gy1; gy += 1) {
+      const py = oy + (gy + 0.5) * cell;
+      for (let gx = gx0; gx <= gx1; gx += 1) {
+        const px = ox + (gx + 0.5) * cell;
+        let t = ((px - w.x1) * dx + (py - w.y1) * dy) / len2;
+        t = Math.max(0, Math.min(1, t));
+        const qx = w.x1 + t * dx;
+        const qy = w.y1 + t * dy;
+        if (Math.hypot(px - qx, py - qy) <= radius) {
+          grid[gy * nx + gx] = 1;
+        }
+      }
+    }
+  }
+
+  const queue = new Int32Array(total);
+  let head = 0;
+  let tail = 0;
+  const pushOutside = (index: number) => {
+    if (grid[index] !== 1 && grid[index] !== 2) {
+      grid[index] = 2;
+      queue[tail++] = index;
+    }
+  };
+  for (let x = 0; x < nx; x += 1) {
+    pushOutside(x);
+    pushOutside((ny - 1) * nx + x);
+  }
+  for (let y = 0; y < ny; y += 1) {
+    pushOutside(y * nx);
+    pushOutside(y * nx + nx - 1);
+  }
+  while (head < tail) {
+    const index = queue[head++];
+    const x = index % nx;
+    const y = (index - x) / nx;
+    if (x > 0) pushOutside(index - 1);
+    if (x < nx - 1) pushOutside(index + 1);
+    if (y > 0) pushOutside(index - nx);
+    if (y < ny - 1) pushOutside(index + nx);
+  }
+  void at;
+
+  const rawRooms: RawRoom[] = [];
+  const cellAreaM2 = (cell * cell) / 10000;
+  let cid = 3;
+
+  for (let sy = 1; sy < ny - 1; sy += 1) {
+    for (let sx = 1; sx < nx - 1; sx += 1) {
+      const startIndex = sy * nx + sx;
+      if (grid[startIndex] !== 0) continue;
+      const currentId = cid;
+      cid += 1;
+      head = 0;
+      tail = 0;
+      grid[startIndex] = currentId;
+      queue[tail++] = startIndex;
+      const cells: number[] = [];
+      while (head < tail) {
+        const index = queue[head++];
+        cells.push(index);
+        const x = index % nx;
+        const y = (index - x) / nx;
+        const tryCell = (nx2: number, ny2: number) => {
+          if (nx2 < 0 || ny2 < 0 || nx2 >= nx || ny2 >= ny) return;
+          const ni = ny2 * nx + nx2;
+          if (grid[ni] === 0) {
+            grid[ni] = currentId;
+            queue[tail++] = ni;
+          }
+        };
+        tryCell(x - 1, y);
+        tryCell(x + 1, y);
+        tryCell(x, y - 1);
+        tryCell(x, y + 1);
+      }
+
+      const areaM2 = cells.length * cellAreaM2;
+      if (areaM2 < 0.9) continue;
+
+      // Boundary edges, winding clockwise around each room in screen coordinates.
+      const edges = new Map<string, Point[]>();
+      const addEdge = (a: Point, b: Point) => {
+        const key = gridKey(a.x, a.y);
+        const list = edges.get(key);
+        if (list) list.push(b);
+        else edges.set(key, [b]);
+      };
+      for (const index of cells) {
+        const x = index % nx;
+        const y = (index - x) / nx;
+        if (at(x, y - 1) !== currentId) addEdge({ x, y }, { x: x + 1, y });
+        if (at(x + 1, y) !== currentId) addEdge({ x: x + 1, y }, { x: x + 1, y: y + 1 });
+        if (at(x, y + 1) !== currentId) addEdge({ x: x + 1, y: y + 1 }, { x, y: y + 1 });
+        if (at(x - 1, y) !== currentId) addEdge({ x, y: y + 1 }, { x, y });
+      }
+      const used = new Set<string>();
+      let bestLoop: Point[] = [];
+      let bestArea = 0;
+      for (const [startKey, outs] of edges) {
+        for (const first of outs) {
+          const firstKey = `${startKey}>${gridKey(first.x, first.y)}`;
+          if (used.has(firstKey)) continue;
+          const [sxStr, syStr] = startKey.split(',');
+          const start: Point = { x: Number(sxStr), y: Number(syStr) };
+          const loop: Point[] = [start];
+          let prevKey = startKey;
+          let current = first;
+          used.add(firstKey);
+          let guard = 0;
+          while (!(current.x === start.x && current.y === start.y) && guard < total + 10) {
+            guard += 1;
+            loop.push(current);
+            const currentKey = gridKey(current.x, current.y);
+            const nextList = edges.get(currentKey);
+            if (!nextList) break;
+            let next: Point | undefined;
+            for (const candidate of nextList) {
+              const key = `${currentKey}>${gridKey(candidate.x, candidate.y)}`;
+              if (!used.has(key)) {
+                used.add(key);
+                next = candidate;
+                break;
+              }
+            }
+            if (!next) break;
+            prevKey = currentKey;
+            current = next;
+          }
+          void prevKey;
+          if (loop.length >= 3) {
+            const a = loopArea(loop);
+            if (a > bestArea) {
+              bestArea = a;
+              bestLoop = loop;
+            }
+          }
+        }
+      }
+      if (bestLoop.length < 3) continue;
+      const simplified = simplifyLoop(bestLoop);
+      if (simplified.length < 3) continue;
+
+      const polygon = simplified.map((p) => ({
+        x: ox + p.x * cell,
+        y: oy + p.y * cell,
+      }));
+      let sumX = 0;
+      let sumY = 0;
+      for (const index of cells) {
+        const x = index % nx;
+        const y = (index - x) / nx;
+        sumX += ox + (x + 0.5) * cell;
+        sumY += oy + (y + 0.5) * cell;
+      }
+      rawRooms.push({
+        polygon,
+        areaM2,
+        centroid: { x: sumX / cells.length, y: sumY / cells.length },
+      });
+    }
+  }
+
+  rawRooms.sort((a, b) => b.areaM2 - a.areaM2);
+  return rawRooms;
+}
+
+let roomSequence = 0;
+
+function nextRoomId(): string {
+  roomSequence += 1;
+  return `room-${Date.now().toString(36)}-${roomSequence.toString(36)}`;
+}
+
+/**
+ * Keeps room names and floor choices when walls move. A room is matched to the
+ * nearest room from the previous layout.
+ */
+export function reconcileRooms(prevRooms: Room[], rawRooms: RawRoom[]): Room[] {
+  const unused = new Set(prevRooms.map((r) => r.id));
+  const prevById = new Map(prevRooms.map((r) => [r.id, r]));
+
+  let highestNumber = prevRooms.length;
+  for (const room of prevRooms) {
+    const match = /^Room (\d+)$/.exec(room.name);
+    if (match) highestNumber = Math.max(highestNumber, Number(match[1]));
+  }
+  let nextNumber = highestNumber + 1;
+
+  return rawRooms.map((raw) => {
+    let best: Room | null = null;
+    let bestDistance = Infinity;
+    for (const id of unused) {
+      const candidate = prevById.get(id);
+      if (!candidate) continue;
+      const distance = dist(candidate.centroid, raw.centroid);
+      const limit = Math.max(140, Math.sqrt(raw.areaM2) * 32);
+      if (distance < bestDistance && distance <= limit) {
+        bestDistance = distance;
+        best = candidate;
+      }
+    }
+    if (best) {
+      unused.delete(best.id);
+      return {
+        ...raw,
+        id: best.id,
+        name: best.name,
+        flooringId: best.flooringId,
+      };
+    }
+    const name = `Room ${nextNumber}`;
+    nextNumber += 1;
+    return {
+      ...raw,
+      id: nextRoomId(),
+      name,
+      flooringId: DEFAULT_FLOORING_ID,
+    };
+  });
+}
+
+export function totalRoomAreaM2(rooms: Room[]): number {
+  return rooms.reduce((sum, room) => sum + room.areaM2, 0);
+}
